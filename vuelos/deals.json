@@ -1,6 +1,6 @@
 {
- "generated_at": 1795903444.6601274,
- "generated_at_str": "28/11/2026 16:04",
+ "generated_at": 1795907043.3964956,
+ "generated_at_str": "28/11/2026 17:04",
  "origins": [
   "MEX",
   "GDL",
@@ -50,7 +50,7 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-municipio-de-tulum-20270126-4ccde5be/"
   },
   {
-   "id": "11cb947e24947485b5c83e18cb4691fa",
+   "id": "4f781d093afc37a05f1c53ba1e718ad4",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -60,34 +60,14 @@
    "airline_title": "Volaris",
    "logo": "https://pics.avs.io/600/136/Y4.png",
    "logo_tipo": "",
-   "price": 1143.0,
+   "price": 1043.0,
    "currency": "MXN",
-   "departure_at": "2026-12-15T08:25:00-06:00",
+   "departure_at": "2027-01-09T06:30:00-06:00",
    "return_at": "",
    "duration": 137,
-   "link": "https://www.aviasales.com/search/MEX1512CUN1?t=Y417973231001797334920000137TLCCUN_11cb947e24947485b5c83e18cb4691fa_4749&search_date=28112026&expected_price_uuid=01a223f9-1d53-8040-a175-e134209aeab4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9tUdYUMRCx3WyeCWXQuYAw&expected_price_source=share&expected_price_currency=mxn&expected_price=1143",
+   "link": "https://www.aviasales.com/search/MEX0901CUN1?t=Y417994762001799488020000137TLCCUN_4f781d093afc37a05f1c53ba1e718ad4_4334&search_date=28112026&expected_price_uuid=01a2245b-cc14-8030-ae47-b97a840c8f6f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8FwYJhLgYiEPhPpOODB-Mw&expected_price_source=share&expected_price_currency=mxn&expected_price=1043",
    "title": "Flight deals from Mexico City to Cancun",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20261215-11cb947e/"
-  },
-  {
-   "id": "9431c7533a9bf61c0416e202e13e87af",
-   "kind": "flight",
-   "origin": "GDL",
-   "origin_name": "Guadalajara",
-   "destination": "CUN",
-   "destination_name": "Cancún",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 2446.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-06T17:44:00-06:00",
-   "return_at": "",
-   "duration": 161,
-   "link": "https://www.aviasales.com/search/GDL0601CUN1?t=VB17992574401799270700000161GDLCUN_9431c7533a9bf61c0416e202e13e87af_10166&search_date=28112026&expected_price_uuid=01a2231c-ee76-8030-af9c-1915cf5f747a&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=8gLAsTg13tVn65R946T3dA&expected_price_source=share&expected_price_currency=mxn&expected_price=2446",
-   "title": "Flight deals from Guadalajara to Cancun",
-   "micro": "/oferta/vuelos/vuelo-guadalajara-cancun-20270106-9431c753/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270109-4f781d09/"
   },
   {
    "id": "f346298d0e2ab2076551a697862a244b",

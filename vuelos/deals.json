@@ -1,6 +1,6 @@
 {
- "generated_at": 1795950275.6564329,
- "generated_at_str": "29/11/2026 05:04",
+ "generated_at": 1795953844.067565,
+ "generated_at_str": "29/11/2026 06:04",
  "origins": [
   "MEX",
   "GDL",
@@ -50,26 +50,6 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ixtapa-20261203-fae8485c/"
   },
   {
-   "id": "bbaab32b19526498db72b54e0d07c87a",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "CUN",
-   "destination_name": "Cancún",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 2002.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-09T17:47:00-06:00",
-   "return_at": "",
-   "duration": 133,
-   "link": "https://www.aviasales.com/search/MEX0901CUN1?t=VB17995168201799528400000133TLCCUN_bbaab32b19526498db72b54e0d07c87a_8323&search_date=29112026&expected_price_uuid=01a22621-aa27-8030-a49f-69a17cce7e08&static_fare_key=TY%7CP1%7CH0%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=-GX-4sSIC5i5zEQJgyjDQQ&expected_price_source=share&expected_price_currency=mxn&expected_price=2002",
-   "title": "Flight deals from Mexico City to Cancun",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270109-bbaab32b/"
-  },
-  {
    "id": "954c0c7d22cc26abe5cf746945024b9d",
    "kind": "flight",
    "origin": "MEX",
@@ -110,24 +90,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-habana-20270319-dce1e6ea/"
   },
   {
-   "id": "def2bfc59e148de7bd14a6913cf037b5",
+   "id": "8c6acd486ae9ee8bc1aae623dcd5be2b",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "SAO",
-   "destination_name": "São Paulo",
-   "airline": "DM",
-   "airline_title": "Arajet",
-   "logo": "https://pics.avs.io/600/232/DM.png",
-   "logo_tipo": "lockup",
-   "price": 6716.0,
+   "destination": "HKG",
+   "destination_name": "Hong Kong",
+   "airline": "YP",
+   "airline_title": "Air Premia",
+   "logo": "https://pics.avs.io/600/150/YP.png",
+   "logo_tipo": "",
+   "price": 9703.0,
    "currency": "MXN",
-   "departure_at": "2027-06-01T23:36:00-05:00",
+   "departure_at": "2027-02-18T19:40:00-06:00",
    "return_at": "",
-   "duration": 1194,
-   "link": "https://www.aviasales.com/search/MEX0106SAO1?t=DM18118929601811975400001194NLUPUJGRU_def2bfc59e148de7bd14a6913cf037b5_27913&search_date=29112026&expected_price_uuid=01a225d2-66ad-8030-e15b-69764a4dc04d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5HNEvgTYCwZEuUKTwwVjIQ&expected_price_source=share&expected_price_currency=mxn&expected_price=6716",
-   "title": "Flight deals from Mexico City to Sao Paulo",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-sao-paulo-20270601-def2bfc5/"
+   "duration": 3025,
+   "link": "https://www.aviasales.com/search/MEX1802HKG1?t=YP18029796001803211500003025MEXLAXICNHKG_8c6acd486ae9ee8bc1aae623dcd5be2b_40603&search_date=29112026&expected_price_uuid=01a22715-22b6-8030-2a14-ed43b2c3b3f2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Fkdu13miW50zkwJDBDd9_A&expected_price_source=share&expected_price_currency=mxn&expected_price=9703",
+   "title": "Flight deals from Mexico City to Hong Kong",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-hong-kong-20270218-8c6acd48/"
   },
   {
    "id": "a9fe0b37fc1c7af1bf659db0b0c54e29",
@@ -170,7 +150,27 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-pekin-20270301-1d4a3fd7/"
   },
   {
-   "id": "49a64cd6ade0735828ada66e0a2cd959",
+   "id": "34d4867fe98044349482938c32bf4f43",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "SHA",
+   "destination_name": "Shanghái",
+   "airline": "PR",
+   "airline_title": "Philippine Airlines",
+   "logo": "https://pics.avs.io/600/150/PR.png",
+   "logo_tipo": "",
+   "price": 11811.0,
+   "currency": "MXN",
+   "departure_at": "2027-02-17T05:30:00-06:00",
+   "return_at": "",
+   "duration": 1750,
+   "link": "https://www.aviasales.com/search/MEX1702SHA1?t=PR18028422001802997600001750MEXLAXMNLPVG_34d4867fe98044349482938c32bf4f43_49421&search_date=29112026&expected_price_uuid=01a2270f-47d8-8030-eb58-102e3984297d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=muMtgqP-0__ZLxCDj4IRPw&expected_price_source=share&expected_price_currency=mxn&expected_price=11811",
+   "title": "Flight deals from Mexico City to Shanghai",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-shanghai-20270217-34d4867f/"
+  },
+  {
+   "id": "57238ae28c94cec1ced96336e5c10b63",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -180,14 +180,14 @@
    "airline_title": "Aeromexico",
    "logo": "https://pics.avs.io/600/106/AM.png",
    "logo_tipo": "",
-   "price": 22157.0,
+   "price": 16796.0,
    "currency": "MXN",
-   "departure_at": "2027-01-23T22:20:00-06:00",
+   "departure_at": "2027-04-18T17:05:00-05:00",
    "return_at": "",
-   "duration": 1030,
-   "link": "https://www.aviasales.com/search/MEX2301IST1?t=AM18007428001800837000001030MEXCDGIST_49a64cd6ade0735828ada66e0a2cd959_92714&search_date=29112026&expected_price_uuid=01a2267d-89e6-8030-2481-99fa83a5f1e7&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=2LKYH048SKVLv7AJ5yivCQ&expected_price_source=share&expected_price_currency=mxn&expected_price=22157",
+   "duration": 1120,
+   "link": "https://www.aviasales.com/search/MEX1804IST1?t=AM18080679001808167500001120MEXCDGIST_57238ae28c94cec1ced96336e5c10b63_70281&search_date=29112026&expected_price_uuid=01a226f5-e5f8-8030-eac1-4fe4c07ad56c&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=1Qr7tmsPjn-wjTT71Ds8cQ&expected_price_source=share&expected_price_currency=mxn&expected_price=16796",
    "title": "Flight deals from Mexico City to Istanbul",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270123-49a64cd6/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270418-57238ae2/"
   }
  ]
 }

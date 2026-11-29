@@ -1,6 +1,6 @@
 {
- "generated_at": 1795964644.271772,
- "generated_at_str": "29/11/2026 09:04",
+ "generated_at": 1795968244.3848221,
+ "generated_at_str": "29/11/2026 10:04",
  "origins": [
   "MEX",
   "GDL",
@@ -150,7 +150,27 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-shanghai-20270217-34d4867f/"
   },
   {
-   "id": "57238ae28c94cec1ced96336e5c10b63",
+   "id": "87f238257ff41ee6262f327054c6296c",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "HKT",
+   "destination_name": "Phuket",
+   "airline": "PR",
+   "airline_title": "Philippine Airlines",
+   "logo": "https://pics.avs.io/600/150/PR.png",
+   "logo_tipo": "",
+   "price": 12393.0,
+   "currency": "MXN",
+   "departure_at": "2027-03-08T20:45:00-06:00",
+   "return_at": "",
+   "duration": 2800,
+   "link": "https://www.aviasales.com/search/MEX0803HKT1?t=PR18045387001804753500002800MEXLAXMNLBKKHKT_87f238257ff41ee6262f327054c6296c_51857&search_date=29112026&expected_price_uuid=01a227f3-3df7-8040-a73f-136679088d90&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DYnI_erYyXEWyAR0Mt6wJg&expected_price_source=share&expected_price_currency=mxn&expected_price=12393",
+   "title": "Flight deals from Mexico City to Phuket",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-phuket-20270308-87f23825/"
+  },
+  {
+   "id": "73b5148c6e5fba39ab2b9915289db4a1",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -162,12 +182,12 @@
    "logo_tipo": "",
    "price": 16796.0,
    "currency": "MXN",
-   "departure_at": "2027-04-18T17:05:00-05:00",
+   "departure_at": "2027-03-08T22:05:00-06:00",
    "return_at": "",
-   "duration": 1120,
-   "link": "https://www.aviasales.com/search/MEX1804IST1?t=AM18080679001808167500001120MEXCDGIST_57238ae28c94cec1ced96336e5c10b63_70281&search_date=29112026&expected_price_uuid=01a226f5-e5f8-8030-eac1-4fe4c07ad56c&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=1Qr7tmsPjn-wjTT71Ds8cQ&expected_price_source=share&expected_price_currency=mxn&expected_price=16796",
+   "duration": 1045,
+   "link": "https://www.aviasales.com/search/MEX0803IST1?t=AM18045435001804638600001045MEXCDGIST_73b5148c6e5fba39ab2b9915289db4a1_70281&search_date=29112026&expected_price_uuid=01a227f4-dded-8040-aec3-7816ea6cffa7&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=_v3kA03w1DveJVdLG7eGZA&expected_price_source=share&expected_price_currency=mxn&expected_price=16796",
    "title": "Flight deals from Mexico City to Istanbul",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270418-57238ae2/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270308-73b5148c/"
   },
   {
    "id": "b6ef51d194371fa4709595fcb5fa5feb",
@@ -208,26 +228,6 @@
    "link": "https://www.aviasales.com/search/MTY1012IST1?t=AM17969271001797017100000960MTYCDGIST_b5ad71040c76b382fc62a19b9f712bbb_81701&search_date=29112026&expected_price_uuid=01a227ba-c151-8040-6119-ddbe9b240f33&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=ljuKZB9Wlo_97tj9W_loGg&expected_price_source=share&expected_price_currency=mxn&expected_price=19525",
    "title": "Flight deals from Monterrey to Istanbul",
    "micro": "/oferta/vuelos/vuelo-monterrey-estambul-20261210-b5ad7104/"
-  },
-  {
-   "id": "34fe9b29ae46303694c1ce7fb6655140",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "BJS",
-   "destination_name": "Pekín",
-   "airline": "CZ",
-   "airline_title": "China Southern Airlines",
-   "logo": "https://pics.avs.io/600/150/CZ.png",
-   "logo_tipo": "",
-   "price": 27544.0,
-   "currency": "MXN",
-   "departure_at": "2026-12-25T01:45:00-06:00",
-   "return_at": "",
-   "duration": 1620,
-   "link": "https://www.aviasales.com/search/MEX2512BJS1?t=CZ17981631001798310700001620MEXSZXPKX_34fe9b29ae46303694c1ce7fb6655140_115256&search_date=29112026&expected_price_uuid=01a226ee-bfcd-8030-ac65-aa1544839388&static_fare_key=TY%7CP1%7CH1%7CL1_2_46%7CCH1%7CR1%7CTBC1&itinerary_key=XJQnWoAXOtdpwf66VvD7ZQ&expected_price_source=share&expected_price_currency=mxn&expected_price=27544",
-   "title": "Flight deals from Mexico City to Beijing",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-pekin-20261225-34fe9b29/"
   }
  ]
 }

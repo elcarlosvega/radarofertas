@@ -1,6 +1,6 @@
 {
- "generated_at": 1795910643.225185,
- "generated_at_str": "28/11/2026 18:04",
+ "generated_at": 1795914243.8974388,
+ "generated_at_str": "28/11/2026 19:04",
  "origins": [
   "MEX",
   "GDL",
@@ -190,24 +190,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-sao-paulo-20270206-cbce377d/"
   },
   {
-   "id": "4f456729e71ea6689888c47fc4a5c876",
+   "id": "0351d5292b41cdd6969aff6a2904466b",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "RIO",
-   "destination_name": "Río de Janeiro",
-   "airline": "DM",
-   "airline_title": "Arajet",
-   "logo": "https://pics.avs.io/600/232/DM.png",
+   "destination": "HAV",
+   "destination_name": "La Habana",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
    "logo_tipo": "lockup",
-   "price": 6495.0,
+   "price": 7368.0,
    "currency": "MXN",
-   "departure_at": "2027-02-18T10:06:00-06:00",
+   "departure_at": "2026-12-26T18:40:00-06:00",
    "return_at": "",
-   "duration": 1594,
-   "link": "https://www.aviasales.com/search/MEX1802RIO1?t=DM18029451601803051600001594NLUPUJGRUCGHGIG_4f456729e71ea6689888c47fc4a5c876_26997&search_date=28112026&expected_price_uuid=01a223ea-9b49-8030-e4fa-c27d7530c04e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=23GCTbtwN8GF2wueGt2jCQ&expected_price_source=share&expected_price_currency=mxn&expected_price=6495",
-   "title": "Flight deals from Mexico City to Rio de Janeiro",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-rio-de-janeiro-20270218-4f456729/"
+   "duration": 400,
+   "link": "https://www.aviasales.com/search/MEX2612HAV1?t=VB17983104001798338000000400MEXMTYHAV_0351d5292b41cdd6969aff6a2904466b_30622&search_date=29112026&expected_price_uuid=01a224be-f284-8030-24c5-a81951aca8c7&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=TSuScUSSBDCP0iLjh3xm8g&expected_price_source=share&expected_price_currency=mxn&expected_price=7368",
+   "title": "Flight deals from Mexico City to Havana",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-habana-20261226-0351d529/"
   },
   {
    "id": "dc64b156c2e72c42febc688b2cf6eb7d",

@@ -1,6 +1,6 @@
 {
- "generated_at": 1795932246.0989354,
- "generated_at_str": "29/11/2026 00:04",
+ "generated_at": 1795935844.9841485,
+ "generated_at_str": "29/11/2026 01:04",
  "origins": [
   "MEX",
   "GDL",
@@ -50,6 +50,26 @@
    "micro": "/oferta/vuelos/vuelo-guadalajara-cancun-20270108-6e643e9f/"
   },
   {
+   "id": "954c0c7d22cc26abe5cf746945024b9d",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "LIM",
+   "destination_name": "Lima",
+   "airline": "DM",
+   "airline_title": "Arajet",
+   "logo": "https://pics.avs.io/600/232/DM.png",
+   "logo_tipo": "lockup",
+   "price": 4608.0,
+   "currency": "MXN",
+   "departure_at": "2027-04-17T10:56:00-05:00",
+   "return_at": "",
+   "duration": 754,
+   "link": "https://www.aviasales.com/search/MEX1704LIM1?t=DM18079593601808008200000754NLUPUJLIM_954c0c7d22cc26abe5cf746945024b9d_19153&search_date=29112026&expected_price_uuid=01a22601-fce4-8030-e50f-e74df9ff7ead&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=tjhIrTnT0UAYpJxY4ZxCpA&expected_price_source=share&expected_price_currency=mxn&expected_price=4608",
+   "title": "Flight deals from Mexico City to Lima",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-lima-20270417-954c0c7d/"
+  },
+  {
    "id": "def2bfc59e148de7bd14a6913cf037b5",
    "kind": "flight",
    "origin": "MEX",
@@ -90,7 +110,7 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-barcelona-20270302-5dc4586d/"
   },
   {
-   "id": "0351d5292b41cdd6969aff6a2904466b",
+   "id": "2833e8565e04015a378af462ee213e50",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -100,14 +120,14 @@
    "airline_title": "Viva Aerobus",
    "logo": "https://pics.avs.io/600/310/VB.png",
    "logo_tipo": "lockup",
-   "price": 7368.0,
+   "price": 7369.0,
    "currency": "MXN",
-   "departure_at": "2026-12-26T18:40:00-06:00",
+   "departure_at": "2027-01-13T06:40:00-06:00",
    "return_at": "",
-   "duration": 400,
-   "link": "https://www.aviasales.com/search/MEX2612HAV1?t=VB17983104001798338000000400MEXMTYHAV_0351d5292b41cdd6969aff6a2904466b_30622&search_date=29112026&expected_price_uuid=01a224be-f284-8030-24c5-a81951aca8c7&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=TSuScUSSBDCP0iLjh3xm8g&expected_price_source=share&expected_price_currency=mxn&expected_price=7368",
+   "duration": 790,
+   "link": "https://www.aviasales.com/search/MEX1301HAV1?t=VB17998224001799873400000790MEXMIDHAV_2833e8565e04015a378af462ee213e50_30628&search_date=29112026&expected_price_uuid=01a225d0-9ca2-8030-a3f9-72033622e87d&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=kxwWc_u0wEK3QnzzMYFtTg&expected_price_source=share&expected_price_currency=mxn&expected_price=7369",
    "title": "Flight deals from Mexico City to Havana",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-habana-20261226-0351d529/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-habana-20270113-2833e856/"
   },
   {
    "id": "aca7a5604fe5526e7b1187b650f35a78",

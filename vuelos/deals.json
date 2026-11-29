@@ -1,6 +1,6 @@
 {
- "generated_at": 1795957445.1784594,
- "generated_at_str": "29/11/2026 07:04",
+ "generated_at": 1795961043.8487713,
+ "generated_at_str": "29/11/2026 08:04",
  "origins": [
   "MEX",
   "GDL",
@@ -70,7 +70,27 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270223-0f4e23f1/"
   },
   {
-   "id": "dce1e6ea168eed35fc9f4a942f24bcff",
+   "id": "4428165f59817713b973e07e719a899a",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "TIJ",
+   "destination_name": "Tijuana",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 1265.0,
+   "currency": "MXN",
+   "departure_at": "2027-02-20T23:19:00-06:00",
+   "return_at": "",
+   "duration": 209,
+   "link": "https://www.aviasales.com/search/MEX2002TIJ1?t=Y418031655401803170880000209NLUTIJ_4428165f59817713b973e07e719a899a_5293&search_date=29112026&expected_price_uuid=01a22739-aca9-8030-ef01-c8af632bede4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Dw0tOyqyGWzR5l6GMAjJ0w&expected_price_source=share&expected_price_currency=mxn&expected_price=1265",
+   "title": "Flight deals from Mexico City to Tijuana",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tijuana-20270220-4428165f/"
+  },
+  {
+   "id": "b5c7dc045a0bca28c6915f93504525bf",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -80,14 +100,14 @@
    "airline_title": "Viva Aerobus",
    "logo": "https://pics.avs.io/600/310/VB.png",
    "logo_tipo": "lockup",
-   "price": 6628.0,
+   "price": 8287.0,
    "currency": "MXN",
-   "departure_at": "2027-03-19T22:05:00-06:00",
+   "departure_at": "2027-01-04T21:05:00-06:00",
    "return_at": "",
-   "duration": 1140,
-   "link": "https://www.aviasales.com/search/MEX1903HAV1?t=VB18054939001805569500001140NLUMTYHAV_dce1e6ea168eed35fc9f4a942f24bcff_27547&search_date=29112026&expected_price_uuid=01a2262d-512b-8040-af50-de1b4e4497d4&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=PlsVdSGmpIjHR6-juYp_Zg&expected_price_source=share&expected_price_currency=mxn&expected_price=6628",
+   "duration": 602,
+   "link": "https://www.aviasales.com/search/MEX0401HAV1?t=VB17990967001799136420000602MEXCUNHAV_b5c7dc045a0bca28c6915f93504525bf_34676&search_date=29112026&expected_price_uuid=01a226d8-da58-8030-e468-b0ad32a404a6&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=e88C2OyCDSYQ5i6WPeH1-A&expected_price_source=share&expected_price_currency=mxn&expected_price=8287",
    "title": "Flight deals from Mexico City to Havana",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-habana-20270319-dce1e6ea/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-habana-20270104-b5c7dc04/"
   },
   {
    "id": "8c6acd486ae9ee8bc1aae623dcd5be2b",
@@ -108,46 +128,6 @@
    "link": "https://www.aviasales.com/search/MEX1802HKG1?t=YP18029796001803211500003025MEXLAXICNHKG_8c6acd486ae9ee8bc1aae623dcd5be2b_40603&search_date=29112026&expected_price_uuid=01a22715-22b6-8030-2a14-ed43b2c3b3f2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Fkdu13miW50zkwJDBDd9_A&expected_price_source=share&expected_price_currency=mxn&expected_price=9703",
    "title": "Flight deals from Mexico City to Hong Kong",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-hong-kong-20270218-8c6acd48/"
-  },
-  {
-   "id": "a9fe0b37fc1c7af1bf659db0b0c54e29",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "TYO",
-   "destination_name": "Tokio",
-   "airline": "ZG",
-   "airline_title": "ZIPAIR",
-   "logo": "https://pics.avs.io/600/150/ZG.png",
-   "logo_tipo": "",
-   "price": 10405.0,
-   "currency": "MXN",
-   "departure_at": "2026-12-04T06:33:00-06:00",
-   "return_at": "",
-   "duration": 2492,
-   "link": "https://www.aviasales.com/search/MEX0412TYO1?t=ZG17963659801796569500002492NLUGDLIAHNRT_a9fe0b37fc1c7af1bf659db0b0c54e29_43245&search_date=29112026&expected_price_uuid=01a22621-4000-8031-2691-aa676c737fea&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-6zT1KZpQOMf8NpZ2jjcdg&expected_price_source=share&expected_price_currency=mxn&expected_price=10405",
-   "title": "Flight deals from Mexico City to Tokyo",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tokio-20261204-a9fe0b37/"
-  },
-  {
-   "id": "1d4a3fd7aa25e6d6b9070ee99594a757",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "BJS",
-   "destination_name": "Pekín",
-   "airline": "PR",
-   "airline_title": "Philippine Airlines",
-   "logo": "https://pics.avs.io/600/150/PR.png",
-   "logo_tipo": "",
-   "price": 11166.0,
-   "currency": "MXN",
-   "departure_at": "2027-03-01T19:40:00-06:00",
-   "return_at": "",
-   "duration": 3015,
-   "link": "https://www.aviasales.com/search/MEX0103BJS1?t=PR18039300001804161300003015MEXLAXMNLPEK_1d4a3fd7aa25e6d6b9070ee99594a757_46408&search_date=29112026&expected_price_uuid=01a22636-3562-8031-6ed1-5e3434fc277e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tg-fzR9Hyvpt78xWcHvigQ&expected_price_source=share&expected_price_currency=mxn&expected_price=11166",
-   "title": "Flight deals from Mexico City to Beijing",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-pekin-20270301-1d4a3fd7/"
   },
   {
    "id": "34d4867fe98044349482938c32bf4f43",
@@ -188,6 +168,26 @@
    "link": "https://www.aviasales.com/search/MEX1804IST1?t=AM18080679001808167500001120MEXCDGIST_57238ae28c94cec1ced96336e5c10b63_70281&search_date=29112026&expected_price_uuid=01a226f5-e5f8-8030-eac1-4fe4c07ad56c&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=1Qr7tmsPjn-wjTT71Ds8cQ&expected_price_source=share&expected_price_currency=mxn&expected_price=16796",
    "title": "Flight deals from Mexico City to Istanbul",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270418-57238ae2/"
+  },
+  {
+   "id": "34fe9b29ae46303694c1ce7fb6655140",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "BJS",
+   "destination_name": "Pekín",
+   "airline": "CZ",
+   "airline_title": "China Southern Airlines",
+   "logo": "https://pics.avs.io/600/150/CZ.png",
+   "logo_tipo": "",
+   "price": 27544.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-25T01:45:00-06:00",
+   "return_at": "",
+   "duration": 1620,
+   "link": "https://www.aviasales.com/search/MEX2512BJS1?t=CZ17981631001798310700001620MEXSZXPKX_34fe9b29ae46303694c1ce7fb6655140_115256&search_date=29112026&expected_price_uuid=01a226ee-bfcd-8030-ac65-aa1544839388&static_fare_key=TY%7CP1%7CH1%7CL1_2_46%7CCH1%7CR1%7CTBC1&itinerary_key=XJQnWoAXOtdpwf66VvD7ZQ&expected_price_source=share&expected_price_currency=mxn&expected_price=27544",
+   "title": "Flight deals from Mexico City to Beijing",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-pekin-20261225-34fe9b29/"
   }
  ]
 }

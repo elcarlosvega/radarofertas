@@ -119,8 +119,8 @@ h1.tag u{text-decoration:none;background:linear-gradient(0deg,rgba(23,201,100,.3
 .fcard .fimg img{max-width:100%;max-height:100%;object-fit:contain}
 .fcard .ftxt{display:flex;flex-direction:column;gap:1px;min-width:0}
 .fcard .fp{font-weight:900;color:var(--green-dk);font-size:.92rem;white-space:nowrap}
-.fcard .fn{font-size:.68rem;line-height:1.25;color:var(--ink);font-weight:650;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.fcard .fs{font-size:.6rem;color:var(--mut)}
+.fcard .fn{font-size:.74rem;line-height:1.25;color:var(--ink);font-weight:650;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fcard .fs{font-size:.7rem;color:var(--mut)}
 .fcard.f1{top:-6px;left:-24px}.fcard.f2{top:6%;right:-30px;animation-delay:1.2s}
 .fcard.f3{bottom:10%;left:-38px;animation-delay:2.1s}.fcard.f4{bottom:-8px;right:-16px;animation-delay:.7s}
 @keyframes float{50%{transform:translateY(-7px)}}
@@ -134,7 +134,10 @@ h1.tag u{text-decoration:none;background:linear-gradient(0deg,rgba(23,201,100,.3
 .sfield{flex:1;display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:12px;padding:0 14px;background:#fbfcfd}
 .sfield svg{flex:none;opacity:.45}
 .sfield input{flex:1;border:0;background:transparent;padding:13px 0;font-size:.95rem;color:var(--ink)}
+/* El contorno del input se quita solo porque el foco se dibuja en la caja
+   completa: asi se ve en el borde de todo el campo, no solo el cursor. */
 .sfield input:focus{outline:none}
+.sfield:focus-within{border-color:var(--green-dk);outline:2px solid var(--green-dk);outline-offset:2px}
 .sortw{display:flex;align-items:center;gap:8px;font-size:.82rem;color:var(--mut);white-space:nowrap}
 .sortw select{border:1px solid var(--line);background:#fff;border-radius:10px;padding:11px 10px;font-size:.85rem;font-weight:650;color:var(--ink)}
 .chips{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
@@ -144,6 +147,9 @@ h1.tag u{text-decoration:none;background:linear-gradient(0deg,rgba(23,201,100,.3
 .chipbtn.on{border-color:var(--green-dk);background:var(--green-soft);color:var(--green-dk);box-shadow:0 0 0 1px var(--green-dk) inset}
 .chipbtn.soon{opacity:.55;cursor:default}
 .chipbtn.soon small{font-size:.62rem;font-weight:800;letter-spacing:.06em;color:var(--mut)}
+.rescount{font-size:.82rem;font-weight:800;color:var(--ink)}
+.rescount:empty{display:none}
+.pstale{background:#eef4ff;border:1px solid #c5d8f7;color:#173a6b;border-radius:12px;padding:10px 14px;font-size:.82rem;font-weight:700;line-height:1.45;margin-bottom:16px}
 /* ---------- MAIN / FEATURED ---------- */
 main{max-width:1200px;margin:0 auto;padding:34px 20px 10px}
 /* ---- Portada del dia: 3 bloques de 3, con el % como protagonista ---- */
@@ -167,7 +173,7 @@ main{max-width:1200px;margin:0 auto;padding:34px 20px 10px}
 .pcard .pst .sd{width:8px;height:8px;border-radius:50%}
 .pcard .pprices{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;margin-top:2px}
 .pcard .ppn{font-size:1.5rem;font-weight:900;letter-spacing:-.03em}
-.pcard .ppo{color:#a3adb8;text-decoration:line-through;font-size:.85rem}
+.pcard .ppo{color:var(--mut);text-decoration:line-through;font-size:.85rem}
 .pcard .psv{color:var(--green-dk);font-weight:800;font-size:.8rem}
 /* Logo de aerolinea: el estandar (caja de proporcion fija, knockout blanco,
    tamanos wordmark/lockup, fallback .aname) vive en /assets/aerologo.css,
@@ -180,7 +186,16 @@ main{max-width:1200px;margin:0 auto;padding:34px 20px 10px}
 .pruta{font-size:1.02rem;font-weight:900;letter-spacing:-.02em}
 @media(max-width:860px){
   .portada{padding:18px 14px 0}
-  .p3{grid-template-columns:1fr;gap:12px}
+  /* En pantallas chicas cada bloque es una fila que se desliza: nueve tarjetas
+     apiladas empujaban el listado casi 5,000 px hacia abajo. */
+  .p3{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:thin;
+     /* el circulo del % sobresale 10 px de la tarjeta: el margen negativo le deja sitio dentro de la fila */
+     padding:12px 4px 8px 12px;margin:-12px -4px 0 -12px;scroll-padding-left:12px}
+  .p3>.pcard{flex:0 0 78%;max-width:340px;scroll-snap-align:start}
+  .pblock{margin-bottom:20px}
+  /* el radar es decorativo: aqui cede el espacio al buscador */
+  .rwrap{display:none}
+  .heroin{padding:26px 20px 40px}
   .phead h2{font-size:1.15rem}
   .pcard .pbig{width:80px;height:80px}
   .pcard .pbig b{font-size:1.6rem}
@@ -200,7 +215,7 @@ main{max-width:1200px;margin:0 auto;padding:34px 20px 10px}
 @keyframes skg{to{background-position:-200% 0}}
 .imgbox img{position:absolute;top:14px;left:14px;width:calc(100% - 28px);height:calc(100% - 28px);object-fit:contain}
 .bpct{position:absolute;top:10px;left:10px;background:var(--green);color:#062812;font-weight:900;font-size:.84rem;padding:5px 9px;border-radius:9px;box-shadow:0 4px 10px rgba(23,201,100,.35)}
-.heart{font-family:inherit;padding:0;position:absolute;top:9px;right:9px;width:30px;height:30px;border-radius:50%;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;cursor:pointer;color:#b9c2cc;font-size:.85rem;z-index:2}
+.heart{font-family:inherit;padding:0;position:absolute;top:9px;right:9px;width:30px;height:30px;border-radius:50%;background:#fff;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--mut);font-size:.85rem;z-index:2}
 .heart.onh{color:#e6295a;border-color:#f3c2d1}
 .cbody{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
 .nm{font-size:.9rem;font-weight:700;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.4em}
@@ -209,7 +224,7 @@ main{max-width:1200px;margin:0 auto;padding:34px 20px 10px}
 .stline .sdot{width:9px;height:9px;border-radius:50%;flex:none}
 .prices{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:2px}
 .pnew{font-size:1.28rem;font-weight:900;letter-spacing:-.02em}
-.pold{color:#a3adb8;text-decoration:line-through;font-size:.82rem}
+.pold{color:var(--mut);text-decoration:line-through;font-size:.82rem}
 .save{font-size:.76rem;color:var(--green-dk);font-weight:800}
 .vbadge{display:inline-block;background:#fff;border:1px solid var(--line);color:#3f4b58;font-size:.64rem;font-weight:700;padding:3px 8px;border-radius:99px;margin-top:6px}
 .sparkw{margin-top:auto;padding-top:9px;border-top:1px dashed #edf0f3}
@@ -295,8 +310,32 @@ footer{border-top:1px solid var(--line);margin-top:48px;background:#fff}
   .grid{grid-template-columns:repeat(2,1fr);gap:10px}
   .cbody{padding:10px 11px 12px}.pnew{font-size:1.08rem}
   .fcard{min-width:120px;max-width:150px}
+  /* portada movil: frase breve y, enseguida, el buscador */
+  .hero .chip,.ctas,.proof{display:none}
+  .heroin{padding:16px 16px 36px}
+  h1.tag{font-size:1.5rem;line-height:1.08;margin:0 0 8px;max-width:none}
+  .lead{font-size:.88rem;line-height:1.4;margin-bottom:0;max-width:none}
+  .searchbox{padding:0 12px}
+  .searchin{padding:10px}
+  .sfield input{font-size:1rem;padding:11px 0}
+  .chips{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px;margin-top:10px}
+  .chipbtn{flex:none;white-space:nowrap}
+  .sortw{justify-content:flex-start}
+  .sortw select{flex:1}
   .foot{grid-template-columns:1fr}
 }
+
+/* pulido 2026-11-29: la etiqueta de descuento vive dentro de la tarjeta */
+.pimgb .pbig{top:12px;left:12px;width:auto;height:auto;min-width:0;border-radius:12px;padding:7px 11px 6px;transform:none;flex-direction:row;align-items:baseline;gap:5px;border:0;box-shadow:0 6px 16px rgba(15,174,85,.32)}
+.pimgb .pbig b{font-size:1.25rem;letter-spacing:-.03em}
+.pimgb .pbig i{font-size:.69rem;letter-spacing:.1em}
+@media(max-width:640px){.pimgb .pbig{top:10px;left:10px;padding:6px 9px 5px}.pimgb .pbig b{font-size:1.08rem}}
+
+/* pulido 2026-11-29 (revisión con Impeccable) */
+input::placeholder{color:#6b7280}
+#livelbl,.stat .lb{font-size:.78rem}
+.cbody .catl{font-size:.75rem}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -350,7 +389,7 @@ footer{border-top:1px solid var(--line);margin-top:48px;background:#fff}
       </div>
       <div class="proof">
         <div class="avs" aria-hidden="true">
-          <span class="av" style="background:#5b8def">CV</span><span class="av" style="background:#17c964">MA</span><span class="av" style="background:#e6a23c">LR</span><span class="av" style="background:#9b6dee">JP</span><span class="av" style="background:#0b0f14">+</span>
+          <span class="av" style="background:#2c64c9">CV</span><span class="av" style="background:#0a7a3d">MA</span><span class="av" style="background:#a8650a">LR</span><span class="av" style="background:#6d3fc9">JP</span><span class="av" style="background:#0b0f14">+</span>
         </div>
         <p>De los creadores de <a href="https://x.com/MexicoMagico" target="_blank" rel="noopener" style="color:inherit"><b>México Mágico ✨</b></a>, una comunidad de <b>+870,000</b> mexicanos 🇲🇽</p>
       </div>
@@ -397,9 +436,10 @@ footer{border-top:1px solid var(--line);margin-top:48px;background:#fff}
 </div>
 
 <noscript><p style="max-width:1200px;margin:20px auto;padding:0 20px">Radar Ofertas MX reúne las mejores ofertas de México, actualizadas cada hora: <a href="/palacio/">ofertas de Palacio de Hierro</a>, <a href="/amazon/">ofertas de Amazon México</a>, <a href="/costco/">ofertas de Costco</a>, <a href="/mercadolibre/">ofertas de Mercado Libre</a> y <a href="/coppel/">ofertas de Coppel</a>. Activa JavaScript para ver las ofertas en vivo.</p></noscript>
-<section class="portada" id="portada">
+<section class="portada" id="portada" data-gen="1796007093">
+  <p class="pstale" id="pstale" role="status" hidden></p>
   <div class="pblock" id="pb-dest">
-    <div class="phead"><h2>Lo mejor de hoy</h2>
+    <div class="phead"><h2 id="pdest-h">Lo mejor de hoy</h2>
       <span class="psub" id="pdest-sub">tres de los mayores descuentos de hoy</span>
       <a class="pall" href="#destacadas">Ver todas las ofertas →</a></div>
     <div class="p3" id="p-dest"><a class="pcard" href="/oferta/liverpool/denon-audifonos-in-ear-ah-c630w-inalambricos-1155591851/"><div class="pimgb"><span class="pbig"><b>-80%</b><i>OFF</i></span><img loading="lazy" src="https://sp610.liverpool.com.mx/i/1155591851.jpg" alt="DENON Audífonos In-Ear Ah-C630W inalámbricos"></div><div class="pbody"><div class="pnm">DENON Audífonos In-Ear Ah-C630W inalámbricos</div><div class="pst"><span class="sd" style="background:#E10098"></span>Liverpool · Audifonos</div><div class="pprices"><span class="ppn">$799</span><span class="ppo">$3,999</span></div><div class="psv">Ahorras $3,200</div></div></a><a class="pcard" href="/oferta/liverpool/belkin-mica-para-tablet-de-10-5-pulgadas-de-cristal-templado-1171988515/"><div class="pimgb"><span class="pbig"><b>-80%</b><i>OFF</i></span><img loading="lazy" src="https://ss637.liverpool.com.mx/lg/1171988515.jpg" alt="BELKIN Mica para tablet de 10.5 pulgadas de cristal templado"></div><div class="pbody"><div class="pnm">BELKIN Mica para tablet de 10.5 pulgadas de cristal templado</div><div class="pst"><span class="sd" style="background:#E10098"></span>Liverpool · Tablets</div><div class="pprices"><span class="ppn">$300</span><span class="ppo">$1,499</span></div><div class="psv">Ahorras $1,199</div></div></a><a class="pcard" href="/oferta/palacio/palma-washingtonia-3-m-en-fibra-de-vidrio-44283467/"><div class="pimgb"><span class="pbig"><b>-70%</b><i>OFF</i></span><img loading="lazy" src="https://www.elpalaciodehierro.com/dw/image/v2/BDKB_PRD/on/demandware.static/-/Sites-palacio-master-catalog/default/dwa6d6da3f/images/44283467/large/44283467_x1.jpg?sw=346&amp;sh=394" alt="Palma Washingtonia 3 m en Fibra de Vidrio"></div><div class="pbody"><div class="pnm">Palma Washingtonia 3 m en Fibra de Vidrio</div><div class="pst"><span class="sd" style="background:#b08d2f"></span>Palacio de Hierro · Hogar</div><div class="pprices"><span class="ppn">$23,247</span><span class="ppo">$77,490</span></div><div class="psv">Ahorras $54,243</div></div></a></div>
@@ -411,8 +451,8 @@ footer{border-top:1px solid var(--line);margin-top:48px;background:#fff}
     <div class="p3" id="p-vuelos"></div>
   </div>
   <div class="pblock" id="pb-parati">
-    <div class="phead"><h2>Selección del día</h2>
-      <span class="psub">al azar entre lo mejor de hoy</span></div>
+    <div class="phead"><h2 id="pparati-h">Selección del día</h2>
+      <span class="psub" id="pparati-sub">al azar entre lo mejor de hoy</span></div>
     <div class="p3" id="p-parati"><a class="pcard" href="/oferta/palacio/mesa-comedor-shesham-ss-250-neel-45031342/"><div class="pimgb"><span class="pbig"><b>-70%</b><i>OFF</i></span><img loading="lazy" src="https://www.elpalaciodehierro.com/dw/image/v2/BDKB_PRD/on/demandware.static/-/Sites-palacio-master-catalog/default/dwae3414a3/images/45031342/large/45031342_x1.jpg?sw=346&amp;sh=394" alt="MESA COMEDOR SHESHAM SS 250 NEEL"></div><div class="pbody"><div class="pnm">MESA COMEDOR SHESHAM SS 250 NEEL</div><div class="pst"><span class="sd" style="background:#b08d2f"></span>Palacio de Hierro · Hogar</div><div class="pprices"><span class="ppn">$17,999.70</span><span class="ppo">$59,999</span></div><div class="psv">Ahorras $41,999.30</div></div></a><a class="pcard" href="/oferta/palacio/falda-midi-de-corte-a-lisa-mujer-45341802/"><div class="pimgb"><span class="pbig"><b>-70%</b><i>OFF</i></span><img loading="lazy" src="https://www.elpalaciodehierro.com/dw/image/v2/BDKB_PRD/on/demandware.static/-/Sites-palacio-master-catalog/default/dw10647a4c/images/45341802/CREMA/large/45341803_x1.jpg?sw=346&amp;sh=394" alt="Falda midi de corte A lisa Mujer"></div><div class="pbody"><div class="pnm">Falda midi de corte A lisa Mujer</div><div class="pst"><span class="sd" style="background:#b08d2f"></span>Palacio de Hierro · Moda Mujer</div><div class="pprices"><span class="ppn">$4,620</span><span class="ppo">$15,400</span></div><div class="psv">Ahorras $10,780</div></div></a><a class="pcard" href="/oferta/palacio/bermuda-lisa-hombre-39738564/"><div class="pimgb"><span class="pbig"><b>-70%</b><i>OFF</i></span><img loading="lazy" src="https://www.elpalaciodehierro.com/dw/image/v2/BDKB_PRD/on/demandware.static/-/Sites-palacio-master-catalog/default/dw6c5a56e4/images/39738564/BEIGE/large/39738570_x1.jpg?sw=346&amp;sh=394" alt="Bermuda lisa Hombre"></div><div class="pbody"><div class="pnm">Bermuda lisa Hombre</div><div class="pst"><span class="sd" style="background:#b08d2f"></span>Palacio de Hierro · Moda Hombre</div><div class="pprices"><span class="ppn">$2,217</span><span class="ppo">$7,390</span></div><div class="psv">Ahorras $5,173</div></div></a></div>
   </div>
 </section>
@@ -420,7 +460,8 @@ footer{border-top:1px solid var(--line);margin-top:48px;background:#fff}
 <main id="destacadas">
   <div class="sechead">
     <h2>Ofertas destacadas</h2>
-    <span class="live"><span class="dotlive"></span> <span id="livelbl">Actualizadas ahora</span></span>
+    <span class="live"><span class="dotlive"></span> <span id="livelbl">Comprobando…</span></span>
+    <span class="rescount" id="rescount" role="status" aria-live="polite"></span>
     <button class="more" id="morebtn" hidden>Ver más ofertas →</button>
   </div>
   <div class="layout">
@@ -527,11 +568,29 @@ function isStale(gen){ if(!gen) return true; return (Date.now() - gen*1000) > ST
 function timeAgo(gen){ if(!gen) return ''; var m=Math.max(0,Math.round((Date.now()-gen*1000)/60000)); return m<60 ? 'hace '+m+' min' : 'hace '+Math.round(m/60)+' h'; }
 const STORE_META = {};  // key -> {ts, when} solo de tiendas frescas
 let ALL = [], RESULTS = [], FILTER = 'all', Q = '', SORT = 'score', SHOWN = PAGE_N;
-/* ?q= en la URL precarga la busqueda (lo usa el SearchAction del schema) */
-try{ const _q0=new URLSearchParams(location.search).get('q');
-  if(_q0){ Q=_q0.trim().toLowerCase(); const _qi=document.getElementById('q'); if(_qi) _qi.value=_q0; } }catch(e){}
+/* Estado inicial UNICO de la vista: busqueda, tienda y orden salen de la URL
+   (?q= &tienda= &orden=) y de ahi se cargan los datos que hagan falta. Antes
+   ?q= solo rellenaba el campo: la busqueda no corria hasta enfocarlo, asi que
+   un enlace compartido abria con cero tarjetas (auditoria 14-nov, hallazgo 07). */
+const ORDENES = ['score','pct','amount','price'];
+(function(){ try{
+  const p=new URLSearchParams(location.search);
+  const q0=(p.get('q')||'').trim(); if(q0){ Q=q0; const qi=$('q'); if(qi) qi.value=q0; }
+  const t0=p.get('tienda'); if(t0 && ALLKEYS.indexOf(t0)>=0) FILTER=t0;
+  const o0=p.get('orden'); if(o0 && ORDENES.indexOf(o0)>=0){ SORT=o0; const so=$('sort'); if(so) so.value=o0; }
+}catch(e){} })();
+/* ...y cada cambio vuelve a la URL, para que compartirla o regresar desde una
+   ficha conserve la misma vista. replaceState: no ensucia el historial. */
+function syncUrl(){ try{
+  const p=new URLSearchParams(location.search);
+  if(Q) p.set('q',Q); else p.delete('q');
+  if(FILTER!=='all') p.set('tienda',FILTER); else p.delete('tienda');
+  if(SORT!=='score') p.set('orden',SORT); else p.delete('orden');
+  const qs=p.toString();
+  history.replaceState(null,'',location.pathname+(qs?'?'+qs:'')+location.hash);
+}catch(e){} }
 // base completa (deals.json) por tienda, cargada bajo demanda y en segundo plano
-const FULLK = {};
+const FULLK = {}, FULLOK = {}, FULLERR = {};
 function dedupe(deals){ const seen=new Map(); for(const d of deals){ const k=((d.name||'').trim().toLowerCase().replace(/\s+/g,' '))+'|'+(d.price_new||0); const p=seen.get(k); if(!p||(d.pct||0)>(p.pct||0)) seen.set(k,d);} return Array.from(seen.values()); }
 function ensureFull(keys){
   keys = keys.filter(k=>STORE_META[k]);  // nunca precargar una tienda caída
@@ -540,8 +599,8 @@ function ensureFull(keys){
     const store = STORES.find(s=>s.key===k); if(!store) return Promise.resolve();
     FULLK[k] = fetch(store.path+'/deals.json?_='+Date.now(),{cache:'no-store'})
       .then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); })
-      .then(data=>{ const deals=dedupe(data.deals||[]); ALL=ALL.filter(d=>d._store!==k); deals.forEach(d=>ALL.push({...d,_store:k})); })
-      .catch(()=>{ delete FULLK[k]; });
+      .then(data=>{ const deals=dedupe(data.deals||[]); ALL=ALL.filter(d=>d._store!==k); deals.forEach(d=>ALL.push({...d,_store:k})); FULLOK[k]=true; delete FULLERR[k]; })
+      .catch(()=>{ delete FULLK[k]; FULLERR[k]=true; });
     return FULLK[k];
   }));
 }
@@ -592,7 +651,10 @@ function isDefaultView(){ return FILTER==='all' && !Q && SORT==='score'; }
 /* URL del micrositio de la oferta. Misma regla que micrositios.slugify()
    en Python: si cambia alla, cambia aqui (los links quedarian en 404). */
 function ofertaSlug(s){s=String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');s=s.replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');if(s.length>70){s=s.slice(0,70);var i=s.lastIndexOf('-');if(i>=0)s=s.slice(0,i);}return s||'oferta';}
-function ofertaUrl(d,store){return '/oferta/'+(store||d._store||'palacio')+'/'+ofertaSlug(d.name)+'-'+d.id+'/';}
+/* Ruta estable por ID: si el feed trae d.page (la ruta donde la ficha YA esta
+   publicada) manda esa; el nombre solo se usa cuando no viene. */
+function ofertaUrl(d,store){ if(d&&typeof d.page==='string'&&/^\/oferta\/[a-z]+\/[A-Za-z0-9][A-Za-z0-9_\-]*\/$/.test(d.page)) return d.page;
+  return '/oferta/'+(store||d._store||'palacio')+'/'+ofertaSlug(d.name)+'-'+d.id+'/';}
 function makeCard(d, i){
   const store = STORES.find(s=>s.key===d._store) || {};
   const card=document.createElement('a'); card.className='card'; card.href=ofertaUrl(d, store.path||d._store);
@@ -641,8 +703,45 @@ function visibleList(){
   }[SORT];
   return list.slice().sort(cmp);
 }
+/* Tiendas cuya base completa hace falta para la vista actual y aun no llega.
+   Buscar, filtrar una tienda u ordenar distinto se resuelve sobre TODAS las
+   ofertas, no sobre el top-12 por tienda que trae la portada. */
+function necesarias(){
+  if(Q) return ALLKEYS;
+  if(FILTER!=='all') return [FILTER];
+  if(SORT!=='score' || SHOWN>PAGE_N) return ALLKEYS;
+  return [];
+}
+function faltan(){ return necesarias().filter(k=>STORE_META[k] && !FULLOK[k] && !FULLERR[k]); }
+function nombreTienda(k){ const s=STORES.find(x=>x.key===k); return s?s.name:k; }
+/* Los bloques editoriales son de todas las tiendas: en cuanto hay una
+   intencion explicita (busqueda, tienda u orden) se retiran, para que entre
+   los controles y sus resultados no quede nada que no les obedezca. */
+let PORTADA_LISTA=false;   // true cuando home.json ya se valido contra las tiendas
+function pintaEditorial(){ const p=$('portada'); if(!p) return;
+  if(!isDefaultView()) p.hidden=true; else if(PORTADA_LISTA) p.hidden=!p.dataset.ok; }
+function pintaConteo(n, cargando){
+  const el=$('rescount'); if(!el) return;
+  if(isDefaultView()){ el.textContent=''; return; }
+  const donde=(Q?' para “'+Q+'”':'')+(FILTER!=='all'?' en '+nombreTienda(FILTER):'');
+  const caidas=necesarias().filter(k=>FULLERR[k]).map(nombreTienda);
+  el.textContent = cargando ? ('Buscando'+donde+'…')
+    : (n.toLocaleString('es-MX')+' resultado'+(n===1?'':'s')+donde+
+       (caidas.length?' · no se pudo cargar '+caidas.join(', '):''));
+}
+function limpiarVista(){
+  Q=''; FILTER='all'; SORT='score'; SHOWN=PAGE_N;
+  const qi=$('q'); if(qi) qi.value=''; const so=$('sort'); if(so) so.value='score';
+  syncChips(); syncUrl(); cargaYpinta();
+}
+function aviso(grid, texto, boton){
+  const em=document.createElement('div'); em.className='err'; em.textContent=texto;
+  if(boton){ const b=document.createElement('button'); b.type='button'; b.textContent=boton; b.addEventListener('click',limpiarVista); em.appendChild(b); }
+  grid.appendChild(em); $('morebtn').hidden=true;
+}
 function render(){
   const grid=$('grid'); grid.innerHTML='';
+  pintaEditorial();
   let list;
   if(isDefaultView()){
     // vista por defecto: las 12 destacadas con diversidad (máx 3/tienda,
@@ -654,21 +753,54 @@ function render(){
   } else {
     list=visibleList();  // la intención del usuario (filtro/orden/búsqueda) manda
   }
-  const _ll=$('livelbl'); if(_ll) _ll.textContent = Q ? (list.length+' resultado'+(list.length===1?'':'s')+' para “'+Q+'”') : 'Actualizadas ahora';
-  if(!list.length){ const em=document.createElement('div'); em.className='err'; em.textContent = Q ? 'Sin resultados para "'+Q+'".' : 'Sin ofertas por ahora.'; grid.appendChild(em); $('morebtn').hidden=true; return; }
+  const cargando=faltan().length>0;
+  pintaConteo(list.length, cargando);
+  if(!list.length){
+    if(cargando){ aviso(grid, Q ? 'Buscando “'+Q+'” en todas las tiendas…' : 'Cargando ofertas…'); return; }
+    if(!isDefaultView()){ aviso(grid, Q ? 'Sin resultados para “'+Q+'”.' : 'Sin resultados con estos filtros.', 'Ver todas las ofertas'); return; }
+    // Sin ninguna tienda con datos recientes no se enseña nada como vigente.
+    const viejas=RESULTS.filter(r=>r&&r.stale);
+    if(viejas.length){
+      const ult=viejas.slice().sort((a,b)=>(b.ts||0)-(a.ts||0))[0];
+      aviso(grid, 'El radar no tiene datos recientes de ninguna tienda'+(ult&&ult.when?' (último barrido: '+ult.when+')':'')+
+        '. Los precios pudieron cambiar, así que por ahora no mostramos ofertas como vigentes.');
+    } else { aviso(grid, 'Sin ofertas por ahora.'); }
+    return;
+  }
   list.slice(0,SHOWN).forEach((d,i)=>grid.appendChild(makeCard(d,i)));
-  $('morebtn').hidden = list.length<=SHOWN;
+  $('morebtn').hidden = list.length<=SHOWN && !cargando;
+}
+/* Carga lo que la vista actual necesita y pinta. Un solo camino para la URL
+   inicial, el teclado, los filtros, el orden y "ver más". */
+function cargaYpinta(){
+  render();
+  if(faltan().length) ensureFull(necesarias()).then(()=>{ render(); updateStats(); });
 }
 
+/* Los filtros se construyen UNA vez por carga de datos; al pulsarlos solo
+   cambian su estado. Antes cada clic vaciaba y recreaba todos los botones y
+   el foco del teclado se iba a <body> (auditoria 14-nov, hallazgo 16). */
+function syncChips(){
+  const box=$('chips');
+  box.querySelectorAll('.chipbtn[data-key]').forEach(b=>{
+    const on=b.dataset.key===FILTER;
+    b.classList.toggle('on',on); b.setAttribute('aria-pressed', on?'true':'false');
+    // en movil la fila se desliza: el filtro activo siempre queda a la vista
+    if(on && box.scrollWidth>box.clientWidth) box.scrollLeft=Math.max(0, b.offsetLeft-box.offsetLeft-12);
+  });
+}
 function buildChips(){
-  const box=$('chips'); box.innerHTML='';
+  const box=$('chips');
+  const act=document.activeElement, foco=(act&&box.contains(act))?act.dataset.key:null;
+  box.innerHTML='';
   const mk=(key,label,accent)=>{
     const b=document.createElement('button'); b.type='button'; b.className='chipbtn'+(FILTER===key?' on':'');
+    b.dataset.key=key;
     b.setAttribute('aria-pressed', FILTER===key?'true':'false');
     if(accent){ const d=document.createElement('span'); d.className='sdot'; d.style.background=accent; b.appendChild(d); }
     else { b.appendChild(document.createTextNode('◉ ')); }
     b.appendChild(document.createTextNode(label));
-    b.addEventListener('click',()=>{ FILTER=key; SHOWN=PAGE_N; buildChips(); render(); if(key!=='all') ensureFull([key]).then(render); });
+    b.addEventListener('click',()=>{ FILTER=key; SHOWN=PAGE_N; syncChips(); syncUrl(); cargaYpinta(); });
     return b;
   };
   box.appendChild(mk('all','Todas las tiendas',null));
@@ -684,6 +816,8 @@ function buildChips(){
     b.innerHTML=(s.short)+'&nbsp;<small>SIN DATOS</small>';
     b.title='Sin actualización reciente'; box.appendChild(b);
   });
+  syncChips();
+  if(foco){ const n=box.querySelector('.chipbtn[data-key="'+foco+'"]'); if(n) n.focus(); }
 }
 
 async function loadStore(store){
@@ -767,7 +901,8 @@ function updateStats(){
   $('scanstat').innerHTML = '<b>'+total.toLocaleString('es-MX')+'</b> ofertas activas';
   // "actualizadas hace X" con el barrido más reciente entre las tiendas frescas
   const newest = Math.max(0,...ok.map(r=>r.ts||0));
-  if(newest) $('livelbl').textContent = 'Actualizadas '+timeAgo(newest);
+  // la etiqueta dice la edad REAL del dato mas reciente; nunca "ahora" de oficio
+  $('livelbl').textContent = newest ? ('Actualizadas '+timeAgo(newest)) : 'Sin actualización reciente';
 }
 
 // init
@@ -821,14 +956,42 @@ function vuelocardHtml(v){
       '<div class="psv">'+(v.return_at?'viaje redondo':'vuelo sencillo')+' desde '+money(v.price)+'</div>'+
     '</div></a>';
 }
+/* Vigencia de la portada del dia. home.json se elige una vez al dia y se
+   refresca cada hora; si ese refresco se detiene, la pagina NO puede seguir
+   diciendo "hoy" ni enseñar precios que nadie ha vuelto a comprobar:
+     - reciente (<= vigencia_h): se pinta tal cual, quitando lo de tiendas
+       que ya no tienen datos frescos;
+     - vieja: solo quedan las ofertas que el radar SIGUE viendo ahora mismo,
+       con su precio de ahora, bajo la fecha real de la seleccion; los vuelos
+       no se muestran (su precio ya no esta comprobado);
+     - un vuelo cuya salida ya paso no aparece nunca. */
+function fechaCorta(ts){ try{ return new Date(ts*1000).toLocaleDateString('es-MX',{day:'numeric',month:'long',timeZone:'America/Mexico_City'}); }catch(e){ return ''; } }
 function pintarPortada(h){
-  if(!h) return;
-  const dest=(h.destacadas||[]), vue=(h.vuelos||[]), pt=(h.para_ti||[]);
-  if(dest.length){ $('p-dest').innerHTML=dest.map(pcardHtml).join(''); $('pb-dest').hidden=false;
-    $('pdest-sub').textContent='tres de los mayores descuentos de hoy'; }
-  if(vue.length){ $('p-vuelos').innerHTML=vue.map(vuelocardHtml).join(''); $('pb-vuelos').hidden=false; }
-  if(pt.length){ $('p-parati').innerHTML=pt.map(pcardHtml).join(''); $('pb-parati').hidden=false; }
-  if(dest.length||vue.length||pt.length){ const _p=$('portada'); _p.hidden=false; _p.dataset.ok='1'; }
+  const sec=$('portada'); if(!sec) return;
+  const bloque=(id,cont,html)=>{ $(cont).innerHTML=html; $(id).hidden=!html; };
+  if(!h){ bloque('pb-dest','p-dest',''); bloque('pb-vuelos','p-vuelos',''); bloque('pb-parati','p-parati',''); delete sec.dataset.ok; PORTADA_LISTA=true; sec.hidden=true; return; }
+  const ahora=Date.now(), horas=Number(h.vigencia_h||6);
+  const vieja=!h.generated_at || (ahora-h.generated_at*1000)>horas*3600*1000;
+  const vivo=new Map(ALL.map(d=>[favKey(d),d]));
+  const filtra=l=>(l||[]).map(d=> vieja ? vivo.get(favKey(d)) : (STORE_META[d._store]?d:null)).filter(Boolean);
+  const dest=filtra(h.destacadas), pt=filtra(h.para_ti);
+  const vue=vieja ? [] : (h.vuelos||[]).filter(v=>{ const t=Date.parse(v.departure_at||''); return !isNaN(t) && t>ahora; });
+  const dia=fechaCorta(h.generated_at||0);
+  $('pdest-h').textContent = vieja ? ('Lo mejor del '+dia) : 'Lo mejor de hoy';
+  $('pdest-sub').textContent = vieja ? 'ofertas de ese día que siguen vigentes, con su precio de ahora'
+    : (dest.length>=3 ? 'tres de los mayores descuentos de hoy' : 'de los mayores descuentos de hoy');
+  $('pparati-h').textContent = vieja ? ('Selección del '+dia) : 'Selección del día';
+  $('pparati-sub').textContent = vieja ? 'las que el radar sigue viendo' : 'al azar entre lo mejor de hoy';
+  bloque('pb-dest','p-dest',dest.map(pcardHtml).join(''));
+  bloque('pb-vuelos','p-vuelos',vue.map(vuelocardHtml).join(''));
+  bloque('pb-parati','p-parati',pt.map(pcardHtml).join(''));
+  const hay=dest.length||vue.length||pt.length;
+  const nota=$('pstale');
+  if(nota){ nota.hidden=!(vieja&&hay);
+    nota.textContent = (vieja&&hay) ? ('La selección diaria no se actualiza desde el '+(h.generated_at_str||dia)+
+      '. Solo se muestran las ofertas de ese día que el radar sigue viendo, con el precio comprobado ahora.') : ''; }
+  if(hay) sec.dataset.ok='1'; else delete sec.dataset.ok;
+  PORTADA_LISTA=true; pintaEditorial();
 }
 /* Chip de "descuentos detectados esta semana".
    El dato lo calcula portada.py sobre los deals.json reales y viaja en
@@ -837,7 +1000,9 @@ function pintarPortada(h){
 function pintarAhorroSemana(doc){
   var el=document.getElementById('ahorrosem'); if(!el) return;
   var m=(doc&&doc.metricas)||{}, v=Number(m.ahorro_semana||0);
-  if(!(v>0)){ el.hidden=true; return; }
+  /* "esta semana" solo se dice con un calculo reciente (misma regla de vigencia) */
+  var t=Number((m.calculado_at)||(doc&&doc.generated_at)||0);
+  if(!(v>0) || !t || (Date.now()-t*1000)>STALE_MS){ el.hidden=true; return; }
   var txt = v>=1e6 ? '$'+(v/1e6).toFixed(1).replace(/\.0$/,'')+' millones'
                    : '$'+Math.round(v).toLocaleString('es-MX');
   el.querySelector('b').textContent=txt;
@@ -846,27 +1011,34 @@ function pintarAhorroSemana(doc){
            'Suma del descuento real de cada una; no incluye las que ya expiraron.';
   el.hidden=false;
 }
-fetch('/home.json?_='+Date.now(),{cache:'no-store'})
-  .then(r=>r.ok?r.json():null)
-  .then(function(doc){ pintarPortada(doc); pintarAhorroSemana(doc); })
-  .catch(()=>{});
+/* La portada prerenderizada trae su fecha (data-gen). Si ya es vieja se
+   oculta de inmediato, antes de comprobar nada: asi no hay un instante en
+   que se lea "Lo mejor de hoy" sobre una seleccion de hace dias. */
+(function(){ const p=$('portada'); if(!p||p.hidden) return;
+  const g=Number(p.dataset.gen||0); if(!g || (Date.now()-g*1000)>STALE_MS) p.hidden=true; })();
+const HOME_P = fetch('/home.json?_='+Date.now(),{cache:'no-store'})
+  .then(r=>r.ok?r.json():null).catch(()=>null);
+HOME_P.then(pintarAhorroSemana);
 
 Promise.all(STORES.map(loadStore)).then(res=>{
   RESULTS=res;
-  if(!res.some(Boolean)){ $('grid').innerHTML='<div class="err">No se pudieron cargar las ofertas ahora. <button onclick="location.reload()">Reintentar</button></div>'; $('scanstat').textContent='sin conexión con el radar'; return; }
-  buildChips(); render(); updateStats(); fillRadarCards(); fillRadarBlips(); fillMinis();
-  // la base completa se baja SOLO con intencion (enfocar la busqueda o "ver
-  // mas"), no de oficio a los 2.5 s: la portada sola vive con los top.json
-  const _precarga=()=>ensureFull(ALLKEYS).then(()=>{ render(); updateStats(); const x=$('st-viralxs'); if(x) x.textContent='en toda la base'; });
-  $('q').addEventListener('focus',_precarga,{once:true});
-  $('morebtn').addEventListener('click',_precarga,{once:true});
+  if(!res.some(Boolean)){ $('grid').innerHTML='<div class="err">No se pudieron cargar las ofertas ahora. <button onclick="location.reload()">Reintentar</button></div>'; $('scanstat').textContent='sin conexión con el radar'; $('livelbl').textContent='Sin conexión con el radar'; pintarPortada(null); return; }
+  // una tienda pedida por URL que hoy no tiene datos frescos no se filtra
+  if(FILTER!=='all' && !STORE_META[FILTER]){ FILTER='all'; syncUrl(); }
+  buildChips(); updateStats(); fillRadarCards(); fillRadarBlips(); fillMinis();
+  // la portada del dia se valida contra las tiendas que SI estan frescas
+  HOME_P.then(pintarPortada);
+  cargaYpinta();   // respeta ?q= / ?tienda= / ?orden= sin pedir un clic extra
+  // precarga al enfocar la búsqueda: cuando se empiece a escribir ya está
+  $('q').addEventListener('focus',()=>ensureFull(ALLKEYS).then(()=>{ render(); updateStats(); const x=$('st-viralxs'); if(x) x.textContent='en toda la base'; }),{once:true});
 });
+let _urlT=0;
 $('q').addEventListener('input',e=>{ Q=e.target.value.trim(); SHOWN=PAGE_N;
-  const _po=$('portada'); if(_po&&_po.dataset.ok) _po.hidden=!!Q;
-  render(); if(Q) ensureFull(ALLKEYS).then(render); });
-$('sort').addEventListener('change',e=>{ SORT=e.target.value; SHOWN=PAGE_N; render(); });
-$('morebtn').addEventListener('click',()=>{ SHOWN+=PAGE_N; render(); ensureFull(FILTER==='all'?ALLKEYS:[FILTER]).then(render); });
-$('trendbtn').addEventListener('click',()=>{ SORT='pct'; $('sort').value='pct'; SHOWN=PAGE_N; render(); document.getElementById('destacadas').scrollIntoView({behavior:'smooth'}); });
+  clearTimeout(_urlT); _urlT=setTimeout(syncUrl,350);
+  cargaYpinta(); });
+$('sort').addEventListener('change',e=>{ SORT=e.target.value; SHOWN=PAGE_N; syncUrl(); cargaYpinta(); });
+$('morebtn').addEventListener('click',()=>{ SHOWN+=PAGE_N; cargaYpinta(); });
+$('trendbtn').addEventListener('click',()=>{ SORT='pct'; $('sort').value='pct'; SHOWN=PAGE_N; syncUrl(); cargaYpinta(); document.getElementById('destacadas').scrollIntoView({behavior:'smooth'}); });
 </script>
 <!-- contador de "ahorradores en línea" (visitantes activos reales, Supabase
      Presence); sin config valida en presencia_config.js no aparece nada -->

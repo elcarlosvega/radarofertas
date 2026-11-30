@@ -437,7 +437,7 @@ input::placeholder{color:#6b7280}
 </div>
 
 <noscript><p style="max-width:1200px;margin:20px auto;padding:0 20px">Radar Ofertas MX reúne las mejores ofertas de México, actualizadas cada hora: <a href="/palacio/">ofertas de Palacio de Hierro</a>, <a href="/amazon/">ofertas de Amazon México</a>, <a href="/costco/">ofertas de Costco</a>, <a href="/mercadolibre/">ofertas de Mercado Libre</a> y <a href="/coppel/">ofertas de Coppel</a>. Activa JavaScript para ver las ofertas en vivo.</p></noscript>
-<section class="portada" id="portada" data-gen="1796047689">
+<section class="portada" id="portada" data-gen="1796051289">
   <p class="pstale" id="pstale" role="status" hidden></p>
   <div class="pblock" id="pb-dest">
     <div class="phead"><h2 id="pdest-h">Lo mejor de hoy</h2>
@@ -533,8 +533,8 @@ input::placeholder{color:#6b7280}
     </div>
   </div>
   <div class="legal">
-    <span>Radar Ofertas MX no es una tienda ni está afiliada oficialmente a las marcas referidas. Los precios y vigencias pueden cambiar sin previo aviso; verifica siempre el precio final en el sitio oficial antes de comprar. Como Afiliado de Amazon, percibo dinero con las compras elegibles. Nuestro canal de Telegram conserva su nombre original, Descuentos Palacio: ahí nació el radar y hoy cubre todas las tiendas del sitio.</span>
-    <span><a href="/como-funciona/">Cómo funciona</a> · <a href="/privacidad/">Privacidad</a> · <a href="/terminos/">Términos</a> · <a href="https://t.me/RadarOfertasMex" target="_blank" rel="noopener">Reportar una oferta</a></span>
+    <span>Radar Ofertas MX no es una tienda ni está afiliada oficialmente a las marcas referidas. Los precios y vigencias pueden cambiar sin previo aviso; verifica siempre el precio final en el sitio oficial antes de comprar. Radar Ofertas MX participa en programas de afiliados (Amazon Afiliados, Awin, Admitad y otros). Si compras desde un enlace podemos recibir una comisión, sin costo extra para ti. Eso no cambia qué ofertas mostramos. Como Afiliado de Amazon, percibo dinero con las compras elegibles. Nuestro canal de Telegram conserva su nombre original, Descuentos Palacio: ahí nació el radar y hoy cubre todas las tiendas del sitio.</span>
+    <span><a href="/acerca/">Quiénes somos</a> · <a href="/como-funciona/">Cómo funciona</a> · <a href="/privacidad/">Privacidad</a> · <a href="/terminos/">Términos</a> · <a href="https://t.me/RadarOfertasMex" target="_blank" rel="noopener">Reportar una oferta</a></span>
     <span>© 2026 Radar Ofertas MX. Todos los derechos reservados.</span>
   </div>
 </footer>
@@ -949,7 +949,9 @@ function vuelocardHtml(v){
     : '')+'<span class="aname"'+(lg?' style="display:none"':'')+'>'+nombre+'</span>';
   /* la tarjeta lleva al micrositio del vuelo si el feed ya lo trae */
   const hrefV=(typeof v.micro==='string'&&/^\/oferta\/[a-z0-9\-\/]+$/.test(v.micro))?v.micro:(safeUrl(v.link)||'/vuelos/');
-  return '<a class="pcard pflight" href="'+esc(hrefV)+'" target="_blank" rel="noopener nofollow">'+
+  /* 30-nov: si sale directo al sitio de venta es enlace de afiliado -> sponsored */
+  const relV=/^https?:/.test(hrefV)?'sponsored noopener nofollow':'noopener nofollow';
+  return '<a class="pcard pflight" href="'+esc(hrefV)+'" target="_blank" rel="'+relV+'">'+
     '<div class="aerologo"><span class="pbig"><b>'+money(v.price)+'</b></span>'+marca+'</div>'+
     '<div class="pbody">'+
       '<div class="pruta">'+esc(ruta)+'</div>'+

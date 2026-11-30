@@ -34,7 +34,7 @@ gtag('config', 'G-6FC3YSTR2X');
 <style>
 :root{
   --bg:#f5f6f8; --card:#fff; --line:#e6e9ee; --ink:#0d1117; --mut:#65707e;
-  --green:#17c964; --green-dk:#0e9f4f; --green-soft:#e7f9ef; --dark:#0b0f14;
+  --green:#17c964; --green-dk:#0a7a3d; --green-soft:#e7f9ef; --dark:#0b0f14;
   --sac:#e47911; --sac2:#ff9900; --sbg:#fbeed8; --spanel:#fbe8cd;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -71,6 +71,8 @@ h1 em{color:var(--sac);font-style:normal}
 .sfield svg{flex:none;opacity:.45}
 .sfield input{flex:1;border:0;background:transparent;padding:13px 0;font-size:.95rem;color:var(--ink)}
 .sfield input:focus{outline:none}
+.sfield:focus-within{border-color:var(--green-dk);outline:2px solid var(--green-dk);outline-offset:2px}
+.stalebar{margin-top:14px;background:#fff7e6;border:1px solid #f0d9a8;color:#7a5a00;border-radius:12px;padding:12px 16px;font-size:.88rem;font-weight:650}
 .sortw{display:flex;align-items:center;gap:8px;font-size:.82rem;color:var(--mut);white-space:nowrap}
 .sortw select{border:1px solid var(--line);background:#fff;border-radius:10px;padding:11px 10px;font-size:.85rem;font-weight:650;color:var(--ink)}
 .cnt{max-width:1200px;margin:0 auto;padding:16px 20px 2px;color:var(--mut);font-size:.82rem}
@@ -86,11 +88,11 @@ h1 em{color:var(--sac);font-style:normal}
 .catl{font-size:.68rem;color:var(--mut)}
 .pr{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;margin-top:2px}
 .pn{font-weight:900;font-size:1.28rem;letter-spacing:-.02em}
-.po{color:#a3adb8;text-decoration:line-through;font-size:.82rem}
+.po{color:var(--mut);text-decoration:line-through;font-size:.82rem}
 .sv{color:var(--green-dk);font-weight:800;font-size:.76rem}
 .sparkw{margin-top:auto;padding-top:9px;border-top:1px dashed #edf0f3}
 .sparkw svg{display:block;width:100%;height:26px}
-.sparkl{display:flex;justify-content:space-between;font-size:.6rem;color:#a3adb8;margin-top:3px}
+.sparkl{display:flex;justify-content:space-between;font-size:.6rem;color:var(--mut);margin-top:3px}
 .go{display:block;text-align:center;background:var(--dark);color:#fff;font-weight:800;font-size:.8rem;padding:10px;border-radius:10px;margin-top:9px}
 .empty{max-width:1200px;margin:0 auto;padding:40px 20px;text-align:center;color:var(--mut)}
 .sk{background:#fff;border:1px solid var(--line);border-radius:16px;height:340px;position:relative;overflow:hidden}
@@ -159,7 +161,7 @@ footer a{color:var(--green-dk);font-weight:700}
     </div>
   </div>
 </div>
-<div class="cnt" id="cnt"></div>
+<div class="cnt" id="cnt" aria-live="polite"></div>
 <div class="grid" id="grid"><!--G1--><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div><!--G2--></div>
 <button class="masbtn" id="masbtn" hidden type="button">Ver más ofertas</button>
 <div class="empty" id="empty" style="display:none"></div>
@@ -183,7 +185,10 @@ var OFERTA_STORE='amazon';
 /* URL del micrositio de la oferta. Misma regla que micrositios.slugify()
    en Python: si cambia alla, cambia aqui (los links quedarian en 404). */
 function ofertaSlug(s){s=String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');s=s.replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');if(s.length>70){s=s.slice(0,70);var i=s.lastIndexOf('-');if(i>=0)s=s.slice(0,i);}return s||'oferta';}
-function ofertaUrl(d,store){return '/oferta/'+(store||d._store||OFERTA_STORE)+'/'+ofertaSlug(d.name)+'-'+d.id+'/';}
+/* Ruta estable por ID: si el feed trae d.page (donde la ficha YA esta
+   publicada) manda esa; el nombre solo se usa cuando no viene. */
+function ofertaUrl(d,store){ if(d&&typeof d.page==='string'&&/^\/oferta\/[a-z]+\/[A-Za-z0-9][A-Za-z0-9_\-]*\/$/.test(d.page)) return d.page;
+  return '/oferta/'+(store||d._store||OFERTA_STORE)+'/'+ofertaSlug(d.name)+'-'+d.id+'/';}
 function cardHtml(d){
   return '<a class="card" href="'+esc(ofertaUrl(d))+'">'+
     '<span class="bpct">-'+Math.round(d.pct||0)+'%</span>'+
@@ -222,6 +227,8 @@ fetch('deals.json?_='+Date.now(),{cache:'no-store'}).then(function(r){return r.j
   if(window.RadarBusqueda)ALL.forEach(function(x){x._tokens=RadarBusqueda.tokensDe(x,OFERTA_STORE);});
   if(window.RadarSecciones)RadarSecciones.montar({deals:ALL,cardHtml:cardHtml,score:score,esc:esc,alFiltrar:function(){MOSTRAR=PAGINA;render();}});
   document.getElementById('sub').textContent=ALL.length.toLocaleString('es-MX')+' ofertas activas · actualizado '+((d&&d.generated_at_str)||'');
+  /* mismo aviso de datos viejos que el resto de las tiendas (umbral: 6 h) */
+  if(d&&d.generated_at&&(Date.now()-d.generated_at*1000)>216e5){var _sb=document.createElement('div');_sb.className='stalebar';_sb.setAttribute('role','status');_sb.innerHTML='⚠ <b>Temporalmente sin actualización.</b> Último dato real: '+esc((d&&d.generated_at_str)||'desconocido')+'. Los precios pueden haber cambiado.';var _h=document.querySelector('.heroin');if(_h)_h.appendChild(_sb);}
   render();
 }).catch(function(){document.getElementById('sub').textContent='No se pudieron cargar las ofertas ahora. Recarga en un momento.';});
 </script>

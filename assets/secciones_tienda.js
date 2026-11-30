@@ -128,15 +128,25 @@
     var hd = document.getElementById('gridhd');
     if (!nav || !secciones.length) return;
     var cmp = cmpDe(sort);
+    /* Los chips se vuelven a pintar en cada cambio: se recuerda cual tenia el
+       foco del teclado para devolverselo (antes el foco caia en <body>). */
+    var act = document.activeElement;
+    var conFoco = (act && nav.contains(act) && act.getAttribute) ? (act.getAttribute('data-cat') || '') : null;
     nav.innerHTML = '<span class="cnlb">Por categoría:</span>' +
-      '<a href="#" data-cat="" class="' + (A.filtro ? '' : 'on') + '">Todas<small>' +
+      '<a href="#" data-cat="" class="' + (A.filtro ? '' : 'on') + '"' + (A.filtro ? '' : ' aria-current="true"') + '>Todas<small>' +
       total.toLocaleString('es-MX') + '</small></a>' +
       secciones.map(function (s) {
         return '<a href="#" data-cat="' + o.esc(s.nombre) + '" class="' +
-          (A.filtro === s.nombre ? 'on' : '') + '">' + o.esc(s.nombre) +
+          (A.filtro === s.nombre ? 'on' : '') + '"' + (A.filtro === s.nombre ? ' aria-current="true"' : '') + '>' + o.esc(s.nombre) +
           '<small>' + s.total.toLocaleString('es-MX') + '</small></a>';
       }).join('');
     nav.hidden = false;
+    if (conFoco !== null) {
+      var eq = nav.querySelectorAll('a[data-cat]');
+      for (var f = 0; f < eq.length; f++) {
+        if ((eq[f].getAttribute('data-cat') || '') === conFoco) { eq[f].focus({ preventScroll: true }); break; }
+      }
+    }
     box.innerHTML = (busqueda || A.filtro) ? '' : secciones.map(function (s) {
       return '<section class="sec" id="sec-' + s.slug + '">' +
         '<div class="sechd"><h2>' + o.esc(s.nombre) + '</h2>' +

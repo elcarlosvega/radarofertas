@@ -29,3 +29,7 @@
 /* paginado: "Ver mas ofertas (N restantes)" bajo la parrilla */
 .masbtn{display:block;margin:18px auto 8px;background:var(--dark);color:#fff;border:0;border-radius:12px;padding:13px 26px;font-weight:800;font-size:.9rem;cursor:pointer}
 .masbtn:hover{opacity:.92}
+/* pulido 2026-11-29 */
+@media(max-width:640px){.cnlb{display:none}}
+input::placeholder{color:#6b7280}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}

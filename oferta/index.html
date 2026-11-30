@@ -65,6 +65,8 @@ p{font-size:.9rem;color:var(--mut);line-height:1.6}
       var deals=(data&&data.deals)||[],d=null,i;
       for(i=0;i<deals.length;i++){ if(String(deals[i].id)===String(id)){d=deals[i];break;} }
       if(!d){ fallback('Esa oferta ya salió del radar. Mira las que están vivas ahora.',store); return; }
+      /* ruta estable por ID: manda la ruta publicada si el feed la trae */
+      if(typeof d.page==='string'&&/^\/oferta\/[a-z]+\/[A-Za-z0-9][A-Za-z0-9_\-]*\/$/.test(d.page)){ location.replace(d.page); return; }
       location.replace('/oferta/'+store+'/'+slugify(d.name)+'-'+d.id+'/');
     })
     .catch(function(){ fallback('No se pudo cargar el listado. Intenta de nuevo.',store); });

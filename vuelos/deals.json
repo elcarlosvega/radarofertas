@@ -1,6 +1,6 @@
 {
- "generated_at": 1796000644.3839464,
- "generated_at_str": "29/11/2026 19:04",
+ "generated_at": 1796004243.8121963,
+ "generated_at_str": "29/11/2026 20:04",
  "origins": [
   "MEX",
   "GDL",
@@ -50,24 +50,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270221-21ee227b/"
   },
   {
-   "id": "1ac54082354a2a0de597b49dae6555ab",
+   "id": "d4c0b89e20310c1053989f1b8801dfcd",
    "kind": "flight",
-   "origin": "GDL",
-   "origin_name": "Guadalajara",
-   "destination": "MEX",
-   "destination_name": "Ciudad de México",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "HOU",
+   "destination_name": "Houston",
    "airline": "VB",
    "airline_title": "Viva Aerobus",
    "logo": "https://pics.avs.io/600/310/VB.png",
    "logo_tipo": "lockup",
-   "price": 1403.0,
+   "price": 3870.0,
    "currency": "MXN",
-   "departure_at": "2026-12-10T16:34:00-06:00",
+   "departure_at": "2027-01-29T06:20:00-06:00",
    "return_at": "",
-   "duration": 79,
-   "link": "https://www.aviasales.com/search/GDL1012MEX1?t=VB17969204401796925180000079GDLNLU_1ac54082354a2a0de597b49dae6555ab_5873&search_date=29112026&expected_price_uuid=01a228c9-a7a5-8030-64bc-8d3d5542571f&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=7HyLZNwc1Kk0VUXZxmz1vQ&expected_price_source=share&expected_price_currency=mxn&expected_price=1403",
-   "title": "Flight deals from Guadalajara to Mexico City",
-   "micro": "/oferta/vuelos/vuelo-guadalajara-ciudad-de-mexico-20261210-1ac54082/"
+   "duration": 130,
+   "link": "https://www.aviasales.com/search/MEX2901HOU1?t=VB18012036001801211400000130MEXIAH_d4c0b89e20310c1053989f1b8801dfcd_16220&search_date=29112026&expected_price_uuid=01a22938-cfd2-8040-60e3-9b125049e79d&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=eaezsOL_juwEI2JKLERosQ&expected_price_source=share&expected_price_currency=mxn&expected_price=3870",
+   "title": "Flight deals from Mexico City to Houston",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-houston-20270129-d4c0b89e/"
   },
   {
    "id": "03d5fa1c0c69db36d285976c6202ea2f",
@@ -88,26 +88,6 @@
    "link": "https://www.aviasales.com/search/MEX2202PUJ1?t=DM18033147601803337800000264NLUPUJ_03d5fa1c0c69db36d285976c6202ea2f_18038&search_date=29112026&expected_price_uuid=01a2290c-a6db-8031-6472-5ba6b3360102&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=YgZI0c-MCGGWOryI18nmfw&expected_price_source=share&expected_price_currency=mxn&expected_price=4302",
    "title": "Flight deals from Mexico City to Punta Cana",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-punta-cana-20270222-03d5fa1c/"
-  },
-  {
-   "id": "fb1f58c2e3ba8c08f4d5fc63b5ca20a9",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "RIO",
-   "destination_name": "Río de Janeiro",
-   "airline": "DM",
-   "airline_title": "Arajet",
-   "logo": "https://pics.avs.io/600/232/DM.png",
-   "logo_tipo": "lockup",
-   "price": 6480.0,
-   "currency": "MXN",
-   "departure_at": "2027-02-18T10:06:00-06:00",
-   "return_at": "",
-   "duration": 1244,
-   "link": "https://www.aviasales.com/search/MEX1802RIO1?t=DM18029451601803030600001244NLUPUJGRUGIG_fb1f58c2e3ba8c08f4d5fc63b5ca20a9_27134&search_date=29112026&expected_price_uuid=01a228a9-0574-8031-20bb-dbac68c494d9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WXxB3bGyAfi2ZE14oUNOEA&expected_price_source=share&expected_price_currency=mxn&expected_price=6480",
-   "title": "Flight deals from Mexico City to Rio de Janeiro",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-rio-de-janeiro-20270218-fb1f58c2/"
   },
   {
    "id": "dbf47a83a06127347d6f9ebb74c3c397",

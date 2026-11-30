@@ -72,6 +72,7 @@ h1 em{color:var(--sac);font-style:normal}
 .sfield svg{flex:none;opacity:.45}
 .sfield input{flex:1;border:0;background:transparent;padding:13px 0;font-size:.95rem;color:var(--ink)}
 .sfield input:focus{outline:none}
+.sfield:focus-within{border-color:var(--green-dk);outline:2px solid var(--green-dk);outline-offset:2px}
 .sortw{display:flex;align-items:center;gap:8px;font-size:.82rem;color:var(--mut);white-space:nowrap}
 .sortw select{border:1px solid var(--line);background:#fff;border-radius:10px;padding:11px 10px;font-size:.85rem;font-weight:650;color:var(--ink)}
 .cnt{max-width:1200px;margin:0 auto;padding:16px 20px 2px;color:var(--mut);font-size:.82rem}
@@ -84,14 +85,14 @@ h1 em{color:var(--sac);font-style:normal}
 .schip{position:absolute;top:12px;right:12px;background:var(--spanel);color:var(--ink);font-weight:800;font-size:.6rem;letter-spacing:.05em;padding:4px 8px;border-radius:99px}
 .cb{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
 .nm{font-size:.9rem;font-weight:700;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.4em}
-.catl{font-size:.68rem;color:var(--mut)}
+.catl{font-size:.75rem;color:var(--mut)}
 .pr{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;margin-top:2px}
 .pn{font-weight:900;font-size:1.28rem;letter-spacing:-.02em}
-.po{color:#a3adb8;text-decoration:line-through;font-size:.82rem}
+.po{color:var(--mut);text-decoration:line-through;font-size:.82rem}
 .sv{color:var(--green-dk);font-weight:800;font-size:.76rem}
 .sparkw{margin-top:auto;padding-top:9px;border-top:1px dashed #edf0f3}
 .sparkw svg{display:block;width:100%;height:26px}
-.sparkl{display:flex;justify-content:space-between;font-size:.6rem;color:#a3adb8;margin-top:3px}
+.sparkl{display:flex;justify-content:space-between;font-size:.6rem;color:var(--mut);margin-top:3px}
 .go{display:block;text-align:center;background:var(--dark);color:#fff;font-weight:800;font-size:.8rem;padding:10px;border-radius:10px;margin-top:9px}
 .empty{max-width:1200px;margin:0 auto;padding:40px 20px;text-align:center;color:var(--mut)}
 .sk{background:#fff;border:1px solid var(--line);border-radius:16px;height:340px;position:relative;overflow:hidden}
@@ -142,7 +143,7 @@ footer a{color:var(--green-dk);font-weight:700}
   <div class="heroin">
     <span class="chip"><span class="sq"></span> RADAR LIVERPOOL <span class="dotlive"></span></span>
     <h1>Ofertas de <em>Liverpool</em> cazadas cada hora.</h1>
-    <div class="sub" id="sub">2,308 ofertas activas · actualizado 29/11/2026 20:13</div>
+    <div class="sub" id="sub">2,299 ofertas activas · actualizado 29/11/2026 21:00</div>
   </div>
 </header>
 <div class="searchbox">
@@ -161,7 +162,7 @@ footer a{color:var(--green-dk);font-weight:700}
     </div>
   </div>
 </div>
-<div class="cnt" id="cnt"></div>
+<div class="cnt" id="cnt" aria-live="polite"></div>
 <div class="grid" id="grid"><a class="card" href="/oferta/liverpool/krups-cafetera-super-automatica-evidence-999702020028/"><span class="bpct">-69%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://sp625.liverpool.com.mx/i/1221531708.jpg" alt="KRUPS Cafetera super automática evidence"></div><div class="cb"><div class="nm">KRUPS Cafetera super automática evidence</div><div class="pr"><span class="pn2">$10,999</span><span class="po2">$34,999</span></div><div class="sv2">Ahorras $24,000</div></div></a><a class="card" href="/oferta/liverpool/hisense-pantalla-smart-tv-qled-de-100-pulgadas-4k-uhd-100qd7n-con-1179938843/"><span class="bpct">-60%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://sp629.liverpool.com.mx/i/1179938843.jpg" alt="HISENSE Pantalla Smart TV QLED de 100 pulgadas 4K/UHD 100QD7N con Google TV"></div><div class="cb"><div class="nm">HISENSE Pantalla Smart TV QLED de 100 pulgadas 4K/UHD 100QD7N con Google TV</div><div class="pr"><span class="pn2">$35,808.99</span><span class="po2">$89,999.99</span></div><div class="sv2">Ahorras $54,191</div></div></a><a class="card" href="/oferta/liverpool/denon-audifonos-in-ear-ah-c630w-inalambricos-1155591851/"><span class="bpct">-80%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://sp610.liverpool.com.mx/i/1155591851.jpg" alt="DENON Audífonos In-Ear Ah-C630W inalámbricos"></div><div class="cb"><div class="nm">DENON Audífonos In-Ear Ah-C630W inalámbricos</div><div class="pr"><span class="pn2">$799</span><span class="po2">$3,999</span></div><div class="sv2">Ahorras $3,200</div></div></a><a class="card" href="/oferta/liverpool/veloci-bicicleta-infantil-rodada-16-1169598513/"><span class="bpct">-74%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://sp424.liverpool.com.mx/i/1169598513.jpg" alt="VELOCI Bicicleta infantil rodada 16"></div><div class="cb"><div class="nm">VELOCI Bicicleta infantil rodada 16</div><div class="pr"><span class="pn2">$1,999</span><span class="po2">$7,648</span></div><div class="sv2">Ahorras $5,649</div></div></a><a class="card" href="/oferta/liverpool/aspiradora-de-mano-bissel-little-green-proheat-750-ml-1124796195/"><span class="bpct">-66%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://sp625.liverpool.com.mx/i/1124796195.jpg" alt="Aspiradora de mano Bissel Little Green Proheat 750 ml"></div><div class="cb"><div class="nm">Aspiradora de mano Bissel Little Green Proheat 750 ml</div><div class="pr"><span class="pn2">$7,411.85</span><span class="po2">$21,957.21</span></div><div class="sv2">Ahorras $14,545.36</div></div></a><a class="card" href="/oferta/liverpool/vaniglam-sala-3-piezas-aria-de-poliestireno-999681611510/"><span class="bpct">-60%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://sp101.liverpool.com.mx/i/1204112351.jpeg" alt="VANIGLAM Sala 3 piezas Aria de poliestireno"></div><div class="cb"><div class="nm">VANIGLAM Sala 3 piezas Aria de poliestireno</div><div class="pr"><span class="pn2">$26,800</span><span class="po2">$66,500</span></div><div class="sv2">Ahorras $39,700</div></div></a><a class="card" href="/oferta/liverpool/vaniglam-sala-3-piezas-danna-de-poliestireno-999681613054/"><span class="bpct">-60%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://sp101.liverpool.com.mx/i/1204111908.jpeg" alt="VANIGLAM Sala 3 piezas Danna de poliestireno"></div><div class="cb"><div class="nm">VANIGLAM Sala 3 piezas Danna de poliestireno</div><div class="pr"><span class="pn2">$26,800</span><span class="po2">$66,500</span></div><div class="sv2">Ahorras $39,700</div></div></a><a class="card" href="/oferta/liverpool/irobot-aspiradora-robot-i5-0-5-litros-1172004993/"><span class="bpct">-66%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://sp625.liverpool.com.mx/i/1172004993.jpg" alt="IROBOT Aspiradora robot i5 0.5 litros"></div><div class="cb"><div class="nm">IROBOT Aspiradora robot i5 0.5 litros</div><div class="pr"><span class="pn2">$6,399</span><span class="po2">$18,999</span></div><div class="sv2">Ahorras $12,600</div></div></a><a class="card" href="/oferta/liverpool/kashbill-horno-electrico-h10-puerta-francesa-30-l-1185609215/"><span class="bpct">-70%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://sp101.liverpool.com.mx/i/1185609215.jpg" alt="KASHBILL Horno eléctrico H10 Puerta francesa 30 L"></div><div class="cb"><div class="nm">KASHBILL Horno eléctrico H10 Puerta francesa 30 L</div><div class="pr"><span class="pn2">$2,999</span><span class="po2">$9,999</span></div><div class="sv2">Ahorras $7,000</div></div></a><a class="card" href="/oferta/liverpool/irobot-aspiradora-robot-roomba-j7-0-5-litros-1125472890/"><span class="bpct">-64%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://sp625.liverpool.com.mx/i/1125472890.jpg" alt="IROBOT Aspiradora robot Roomba J7 0.5 litros"></div><div class="cb"><div class="nm">IROBOT Aspiradora robot Roomba J7 0.5 litros</div><div class="pr"><span class="pn2">$8,999</span><span class="po2">$24,999</span></div><div class="sv2">Ahorras $16,000</div></div></a><a class="card" href="/oferta/liverpool/supra-parrilla-a-gas-lp-empotrable-9932923386/"><span class="bpct">-68%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://sp636.liverpool.com.mx/i/1114099071.jpg" alt="SUPRA Parrilla a gas lp empotrable"></div><div class="cb"><div class="nm">SUPRA Parrilla a gas lp empotrable</div><div class="pr"><span class="pn2">$3,999</span><span class="po2">$12,599</span></div><div class="sv2">Ahorras $8,600</div></div></a><a class="card" href="/oferta/liverpool/xtellar-audifonos-in-ear-7914-inalambricos-con-cancelacion-de-ruido-1192619871/"><span class="bpct">-80%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://sp630.liverpool.com.mx/i/1192619871.jpg" alt="XTELLAR Audífonos In-Ear 7914 inalámbricos con cancelacion de ruido"></div><div class="cb"><div class="nm">XTELLAR Audífonos In-Ear 7914 inalámbricos con cancelacion de ruido</div><div class="pr"><span class="pn2">$499.78</span><span class="po2">$2,499</span></div><div class="sv2">Ahorras $1,999.22</div></div></a></div>
 <button class="masbtn" id="masbtn" hidden type="button">Ver más ofertas</button>
 <div class="empty" id="empty" style="display:none"></div>
@@ -184,7 +185,10 @@ var OFERTA_STORE='liverpool';
 /* URL del micrositio de la oferta. Misma regla que micrositios.slugify()
    en Python: si cambia alla, cambia aqui (los links quedarian en 404). */
 function ofertaSlug(s){s=String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');s=s.replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');if(s.length>70){s=s.slice(0,70);var i=s.lastIndexOf('-');if(i>=0)s=s.slice(0,i);}return s||'oferta';}
-function ofertaUrl(d,store){return '/oferta/'+(store||d._store||OFERTA_STORE)+'/'+ofertaSlug(d.name)+'-'+d.id+'/';}
+/* Ruta estable por ID: si el feed trae d.page (donde la ficha YA esta
+   publicada) manda esa; el nombre solo se usa cuando no viene. */
+function ofertaUrl(d,store){ if(d&&typeof d.page==='string'&&/^\/oferta\/[a-z]+\/[A-Za-z0-9][A-Za-z0-9_\-]*\/$/.test(d.page)) return d.page;
+  return '/oferta/'+(store||d._store||OFERTA_STORE)+'/'+ofertaSlug(d.name)+'-'+d.id+'/';}
 function cardHtml(d){
   return '<a class="card" href="'+esc(ofertaUrl(d))+'">'+
     '<span class="bpct">-'+Math.round(d.pct||0)+'%</span>'+

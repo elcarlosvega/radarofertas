@@ -1,11 +1,11 @@
 {
  "stores": {
   "costco": {
-   "last_attempt": 1796004306.9908772,
+   "last_attempt": 1796007316.5092654,
    "last_complete_sweep": 1796004306.9908772,
-   "items": 990,
-   "status": "ok",
-   "reason": "",
+   "items": 0,
+   "status": "degraded",
+   "reason": "pagina 0 inaccesible: fetch fallo tras 3 intentos: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify f",
    "host": "pc",
    "micro_pages": 3
   },
@@ -72,5 +72,5 @@
    "host": "pc"
   }
  },
- "updated_at": 1796007251.9553354
+ "updated_at": 1796007319.4028685
 }

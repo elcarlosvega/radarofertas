@@ -54,10 +54,10 @@
    "micro_pages": 39
   },
   "elektra": {
-   "last_attempt": 1796123041.5836203,
+   "last_attempt": 1796126641.6039493,
    "items": 0,
    "status": "down",
-   "reason": "<urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiemp",
+   "reason": "HTTP Error 403: Forbidden",
    "host": "pc",
    "last_complete_sweep": 1790053442.3631513,
    "micro_pages": 9
@@ -72,5 +72,5 @@
    "host": "pc"
   }
  },
- "updated_at": 1796126715.9085283
+ "updated_at": 1796126770.8173983
 }

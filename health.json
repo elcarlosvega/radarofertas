@@ -36,13 +36,13 @@
    "micro_pages": 250
   },
   "ml": {
-   "last_attempt": 1796080336.8209548,
-   "last_complete_sweep": 1795457042.8685973,
-   "items": 0,
-   "status": "degraded",
-   "reason": "la API no devolvio ofertas elegibles en ninguna categoria",
+   "last_attempt": 1796083683.997546,
+   "last_complete_sweep": 1796083683.997546,
+   "items": 1,
+   "status": "ok",
+   "reason": "",
    "host": "pc",
-   "micro_pages": 22
+   "micro_pages": 250
   },
   "amazon": {
    "last_attempt": 1796083452.159619,
@@ -72,5 +72,5 @@
    "host": "pc"
   }
  },
- "updated_at": 1796083561.358415
+ "updated_at": 1796083685.6465406
 }

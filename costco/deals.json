@@ -1,6 +1,6 @@
 {
- "generated_at": 1796119513.2972972,
- "generated_at_str": "01/12/2026 04:05",
+ "generated_at": 1796123087.5446029,
+ "generated_at_str": "01/12/2026 05:04",
  "thresholds": {
   "min_pct": 25.0,
   "min_amount": 1500.0
@@ -2216,23 +2216,6 @@
    "h_min": 1064.29
   },
   {
-   "id": "695831",
-   "name": "Versace Eros 200 ml",
-   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Versace-Eros-200-ml/p/695831",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/hba/h33/367525869191198.jpg",
-   "category": "Salud y Belleza",
-   "price_old": 1499.0,
-   "price_new": 1064.29,
-   "pct": 29.0,
-   "amount": 434.71,
-   "starts": "2026-12-01T06:00:00.000Z",
-   "ends": "2026-12-14T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1796108695.5066135,
-   "h_dias": 1,
-   "h_min": 1064.29
-  },
-  {
    "id": "656336",
    "name": "Lacoste Blanc 175 ml",
    "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Lacoste-Blanc-175-ml/p/656336",
@@ -2269,6 +2252,23 @@
    "h_min": 1049.3,
    "h_ayer": 1079.28,
    "h_min7": 1064.29
+  },
+  {
+   "id": "695831",
+   "name": "Versace Eros 200 ml",
+   "url": "https://www.costco.com.mx/Salud-y-Belleza/Fragancias/Fragancias-para-Caballero/Versace-Eros-200-ml/p/695831",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/hba/h33/367525869191198.jpg",
+   "category": "Salud y Belleza",
+   "price_old": 1499.0,
+   "price_new": 1064.29,
+   "pct": 29.0,
+   "amount": 434.71,
+   "starts": "2026-12-01T06:00:00.000Z",
+   "ends": "2026-12-14T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1796108695.5066135,
+   "h_dias": 1,
+   "h_min": 1064.29
   },
   {
    "id": "681772",
@@ -4828,7 +4828,7 @@
    "starts": "2026-12-01T06:00:00.000Z",
    "ends": "2026-12-02T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1796119513.2972972,
+   "first_seen": 1796119523.1104124,
    "h_dias": 87,
    "h_min": 13999.0,
    "h_min7": 13999.0
@@ -4846,7 +4846,7 @@
    "starts": "2026-12-01T06:00:00.000Z",
    "ends": "2026-12-02T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1796119513.2972972,
+   "first_seen": 1796119523.1104124,
    "h_dias": 75,
    "h_min": 13999.0,
    "h_min7": 13999.0
@@ -7134,6 +7134,25 @@
    "h_min7": 2249.25
   },
   {
+   "id": "704765",
+   "name": "Coach 0HC6247U Armazón Oftálmico",
+   "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Coach-0HC6247U-Armazon-Oftalmico/p/704765",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/hb8/h06/471761624825886.jpg",
+   "category": "Optica",
+   "price_old": 2999.0,
+   "price_new": 2249.25,
+   "pct": 25.0,
+   "amount": 749.75,
+   "starts": "2026-11-23T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1795421239.8403583,
+   "h_dias": 51,
+   "h_min": 2249.25,
+   "h_ayer": 2249.25,
+   "h_min7": 2249.25
+  },
+  {
    "id": "700341",
    "name": "Tous STO.00C38.0700.50 Lentes de Sol",
    "url": "https://www.costco.com.mx/Optica/Optica/Lentes-de-Sol/Tous-STO00C38070050-Lentes-de-Sol/p/700341",
@@ -7195,25 +7214,6 @@
    "name": "Coach 0HC6089 Armazón Oftámico",
    "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Coach-0HC6089-Armazon-Oftamico/p/710034",
    "img": "https://www.costco.com.mx/medias/sys_master/products/ha4/he3/483839946457118.jpg",
-   "category": "Optica",
-   "price_old": 2999.0,
-   "price_new": 2249.25,
-   "pct": 25.0,
-   "amount": 749.75,
-   "starts": "2026-11-23T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1795421239.8403583,
-   "h_dias": 51,
-   "h_min": 2249.25,
-   "h_ayer": 2249.25,
-   "h_min7": 2249.25
-  },
-  {
-   "id": "704765",
-   "name": "Coach 0HC6247U Armazón Oftálmico",
-   "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Coach-0HC6247U-Armazon-Oftalmico/p/704765",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/hb8/h06/471761624825886.jpg",
    "category": "Optica",
    "price_old": 2999.0,
    "price_new": 2249.25,
@@ -14770,7 +14770,7 @@
    "starts": "2026-12-01T06:00:00.000Z",
    "ends": "2026-12-02T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1796119513.2972972,
+   "first_seen": 1796119523.1104124,
    "h_dias": 8,
    "h_min": 11999.0,
    "h_min7": 13999.0
@@ -15160,26 +15160,6 @@
    "h_min90": 58799.0
   },
   {
-   "id": "693644",
-   "name": "América, Larson, Colchón Matrimonial",
-   "url": "https://www.costco.com.mx/Muebles/Colchones-y-Box/Matrimonial/America-Larson-Colchon-Matrimonial/p/693644",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h29/hed/381406679007262.jpg",
-   "category": "Muebles",
-   "price_old": 25999.0,
-   "price_new": 22999.0,
-   "pct": 11.5,
-   "amount": 3000.0,
-   "starts": "2026-11-30T06:00:00.000Z",
-   "ends": "2026-12-07T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1796051097.3263772,
-   "h_dias": 120,
-   "h_min": 21999.0,
-   "h_ayer": 22999.0,
-   "h_min7": 22999.0,
-   "h_min90": 21999.0
-  },
-  {
    "id": "696005",
    "name": "Muebles Liz, Regal, Sofá Cama",
    "url": "https://www.costco.com.mx/c/Muebles-Liz-Regal-Sofa-Cama/p/696005",
@@ -15198,6 +15178,26 @@
    "h_ayer": 22999.0,
    "h_min7": 22999.0,
    "h_min90": 22999.0
+  },
+  {
+   "id": "693644",
+   "name": "América, Larson, Colchón Matrimonial",
+   "url": "https://www.costco.com.mx/Muebles/Colchones-y-Box/Matrimonial/America-Larson-Colchon-Matrimonial/p/693644",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h29/hed/381406679007262.jpg",
+   "category": "Muebles",
+   "price_old": 25999.0,
+   "price_new": 22999.0,
+   "pct": 11.5,
+   "amount": 3000.0,
+   "starts": "2026-11-30T06:00:00.000Z",
+   "ends": "2026-12-07T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1796051097.3263772,
+   "h_dias": 120,
+   "h_min": 21999.0,
+   "h_ayer": 22999.0,
+   "h_min7": 22999.0,
+   "h_min90": 21999.0
   },
   {
    "id": "707737",

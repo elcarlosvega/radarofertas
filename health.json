@@ -36,11 +36,11 @@
    "micro_pages": 250
   },
   "ml": {
-   "last_attempt": 1796083683.997546,
+   "last_attempt": 1796087291.723554,
    "last_complete_sweep": 1796083683.997546,
-   "items": 1,
-   "status": "ok",
-   "reason": "",
+   "items": 0,
+   "status": "degraded",
+   "reason": "la API no devolvio ofertas elegibles en ninguna categoria",
    "host": "pc",
    "micro_pages": 250
   },
@@ -72,5 +72,5 @@
    "host": "pc"
   }
  },
- "updated_at": 1796087170.1641805
+ "updated_at": 1796087296.1102493
 }

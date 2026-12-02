@@ -1,6 +1,6 @@
 {
- "generated_at": 1796173442.9189312,
- "generated_at_str": "01/12/2026 19:04",
+ "generated_at": 1796177042.9763103,
+ "generated_at_str": "01/12/2026 20:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,26 +9,6 @@
   "VER"
  ],
  "deals": [
-  {
-   "id": "beb90cfb68ceabaadc60dc864893ed70",
-   "kind": "flight",
-   "origin": "GDL",
-   "origin_name": "Guadalajara",
-   "destination": "TIJ",
-   "destination_name": "Tijuana",
-   "airline": "AM",
-   "airline_title": "Aeromexico",
-   "logo": "https://pics.avs.io/600/106/AM.png",
-   "logo_tipo": "",
-   "price": 1140.0,
-   "currency": "MXN",
-   "departure_at": "2026-12-08T09:16:00-06:00",
-   "return_at": "",
-   "duration": 415,
-   "link": "https://www.aviasales.com/search/GDL0812TIJ1?t=AM17967213601796739060000415GDLMEXTIJ_beb90cfb68ceabaadc60dc864893ed70_4806&search_date=01122026&expected_price_uuid=01a23334-6057-8040-2e59-4aaa963e5c85&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=E85q7bdu4ROOrQH2_BLzlw&expected_price_source=share&expected_price_currency=mxn&expected_price=1140",
-   "title": "Flight deals from Guadalajara to Tijuana",
-   "micro": "/oferta/vuelos/vuelo-guadalajara-tijuana-20261208-beb90cfb/"
-  },
   {
    "id": "521279ab5f40c9fabe1357827fdb1780",
    "kind": "flight",
@@ -50,7 +30,7 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270111-521279ab/"
   },
   {
-   "id": "5af6ea1c8609008429a4fc72b5e7e881",
+   "id": "e72d0e8b74264c44de61a08335e89b64",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -60,14 +40,14 @@
    "airline_title": "Volaris",
    "logo": "https://pics.avs.io/600/136/Y4.png",
    "logo_tipo": "",
-   "price": 2182.0,
+   "price": 1928.0,
    "currency": "MXN",
-   "departure_at": "2026-12-03T20:45:00-06:00",
+   "departure_at": "2026-12-05T05:30:00-06:00",
    "return_at": "",
    "duration": 245,
-   "link": "https://www.aviasales.com/search/MEX0312LAX1?t=Y417963307001796338200000245MEXLAX_5af6ea1c8609008429a4fc72b5e7e881_9197&search_date=01122026&expected_price_uuid=01a23402-5987-8040-215e-70202ab3d7c6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=26r90ZAVE_zOgRUxhR1WlQ&expected_price_source=share&expected_price_currency=mxn&expected_price=2182",
+   "link": "https://www.aviasales.com/search/MEX0512LAX1?t=Y417964486001796456100000245MEXLAX_e72d0e8b74264c44de61a08335e89b64_8120&search_date=02122026&expected_price_uuid=01a23474-ed6b-8040-2aeb-63a704e98d4c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7YL8UYyFuP0KeA4TJm_VZg&expected_price_source=share&expected_price_currency=mxn&expected_price=1928",
    "title": "Flight deals from Mexico City to Los Angeles",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-los-angeles-20261203-5af6ea1c/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-los-angeles-20261205-e72d0e8b/"
   },
   {
    "id": "be8e2a48d07f2287d0763a401d0f2900",

@@ -1,6 +1,6 @@
 {
- "generated_at": 1796177042.9763103,
- "generated_at_str": "01/12/2026 20:04",
+ "generated_at": 1796180643.2999725,
+ "generated_at_str": "01/12/2026 21:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,6 +9,26 @@
   "VER"
  ],
  "deals": [
+  {
+   "id": "9b2ab7944285b2a4bb4fc2bf90ce31f5",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "PVR",
+   "destination_name": "Puerto Vallarta",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 559.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-03T14:20:00-06:00",
+   "return_at": "",
+   "duration": 90,
+   "link": "https://www.aviasales.com/search/MEX0312PVR1?t=Y417963076001796313000000090TLCPVR_9b2ab7944285b2a4bb4fc2bf90ce31f5_2355&search_date=01122026&expected_price_uuid=01a23399-7cf6-8040-2c72-4ea727ad477e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SmnrDR7z0ZsOJESEzlAcxw&expected_price_source=share&expected_price_currency=mxn&expected_price=559",
+   "title": "Flight deals from Mexico City to Puerto Vallarta",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-puerto-vallarta-20261203-9b2ab794/"
+  },
   {
    "id": "521279ab5f40c9fabe1357827fdb1780",
    "kind": "flight",
@@ -40,34 +60,14 @@
    "airline_title": "Volaris",
    "logo": "https://pics.avs.io/600/136/Y4.png",
    "logo_tipo": "",
-   "price": 1928.0,
+   "price": 1929.0,
    "currency": "MXN",
    "departure_at": "2026-12-05T05:30:00-06:00",
    "return_at": "",
    "duration": 245,
-   "link": "https://www.aviasales.com/search/MEX0512LAX1?t=Y417964486001796456100000245MEXLAX_e72d0e8b74264c44de61a08335e89b64_8120&search_date=02122026&expected_price_uuid=01a23474-ed6b-8040-2aeb-63a704e98d4c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7YL8UYyFuP0KeA4TJm_VZg&expected_price_source=share&expected_price_currency=mxn&expected_price=1928",
+   "link": "https://www.aviasales.com/search/MEX0512LAX1?t=Y417964486001796456100000245MEXLAX_e72d0e8b74264c44de61a08335e89b64_8120&search_date=02122026&expected_price_uuid=01a23474-ed6b-8040-2aeb-63a704e98d4c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7YL8UYyFuP0KeA4TJm_VZg&expected_price_source=share&expected_price_currency=mxn&expected_price=1929",
    "title": "Flight deals from Mexico City to Los Angeles",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-los-angeles-20261205-e72d0e8b/"
-  },
-  {
-   "id": "be8e2a48d07f2287d0763a401d0f2900",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "BOG",
-   "destination_name": "Bogotá",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 2795.0,
-   "currency": "MXN",
-   "departure_at": "2026-12-03T09:25:00-06:00",
-   "return_at": "",
-   "duration": 885,
-   "link": "https://www.aviasales.com/search/MEX0312BOG1?t=VB17962899001796346600000885NLUCUNBOG_be8e2a48d07f2287d0763a401d0f2900_11782&search_date=01122026&expected_price_uuid=01a23336-ee52-8040-a6ad-bc151df9b9b6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GP29cfeoBTP8T3nUIbCGew&expected_price_source=share&expected_price_currency=mxn&expected_price=2795",
-   "title": "Flight deals from Mexico City to Bogota",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-bogota-20261203-be8e2a48/"
   },
   {
    "id": "64d249af60a5db49ade9ec15f020fba8",
@@ -88,6 +88,26 @@
    "link": "https://www.aviasales.com/search/MEX0712ONT1?t=Y417966638801796681700000417NLUGDLONT_64d249af60a5db49ade9ec15f020fba8_14390&search_date=01122026&expected_price_uuid=01a233f6-5d21-8040-adb9-69c1e5cb70df&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4luc1o3RfF0lQ8dH8wgiKw&expected_price_source=share&expected_price_currency=mxn&expected_price=3413",
    "title": "Flight deals from Mexico City to Ontario",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ontario-20261207-64d249af/"
+  },
+  {
+   "id": "b03326e1add6e64d1a98973fd9b18ecf",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "PUJ",
+   "destination_name": "Punta Cana",
+   "airline": "DM",
+   "airline_title": "Arajet",
+   "logo": "https://pics.avs.io/600/232/DM.png",
+   "logo_tipo": "lockup",
+   "price": 3744.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-18T16:46:00-06:00",
+   "return_at": "",
+   "duration": 264,
+   "link": "https://www.aviasales.com/search/MEX1801PUJ1?t=DM18002907601800313800000264NLUPUJ_b03326e1add6e64d1a98973fd9b18ecf_15783&search_date=01122026&expected_price_uuid=01a23377-34f3-8030-645e-742960f0e0f2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YgZI0c-MCGGWOryI18nmfw&expected_price_source=share&expected_price_currency=mxn&expected_price=3744",
+   "title": "Flight deals from Mexico City to Punta Cana",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-punta-cana-20270118-b03326e1/"
   },
   {
    "id": "2833e8565e04015a378af462ee213e50",
@@ -208,26 +228,6 @@
    "link": "https://www.aviasales.com/search/GDL1601SEL1?t=AM18001168201800252600001363GDLMEXICN_bb9751083f542f44b968fd2cf381143b_54181&search_date=01122026&expected_price_uuid=01a233e5-e127-8030-a22d-c44cef4de8f8&static_fare_key=TY%7CP0%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=sjouoMiYg_BCyfPPdB9Ecg&expected_price_source=share&expected_price_currency=mxn&expected_price=12852",
    "title": "Flight deals from Guadalajara to Seoul",
    "micro": "/oferta/vuelos/vuelo-guadalajara-seul-20270116-bb975108/"
-  },
-  {
-   "id": "0e199591ed29b5828c983da7450f1bf7",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "HKG",
-   "destination_name": "Hong Kong",
-   "airline": "AM",
-   "airline_title": "Aeromexico",
-   "logo": "https://pics.avs.io/600/106/AM.png",
-   "logo_tipo": "",
-   "price": 19668.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-13T20:05:00-06:00",
-   "return_at": "",
-   "duration": 1630,
-   "link": "https://www.aviasales.com/search/MEX1301HKG1?t=AM17998707001800018900001630MEXICNHKG_0e199591ed29b5828c983da7450f1bf7_82917&search_date=01122026&expected_price_uuid=01a23352-95c5-8040-6b07-39b4bfc0ba9a&static_fare_key=TY%7CP1%7CH0%7CL1_2_0%7CCH0%7CR0%7CTBC1&itinerary_key=U4O5H-36ypJ2gdyXj6RZRg&expected_price_source=share&expected_price_currency=mxn&expected_price=19668",
-   "title": "Flight deals from Mexico City to Hong Kong",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-hong-kong-20270113-0e199591/"
   }
  ]
 }

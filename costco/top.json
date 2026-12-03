@@ -1,7 +1,7 @@
 {
- "generated_at": 1796281490.0576718,
- "generated_at_str": "03/12/2026 01:04",
- "total": 890,
+ "generated_at": 1796285109.3061697,
+ "generated_at_str": "03/12/2026 02:05",
+ "total": 900,
  "deals": [
   {
    "id": "694502",
@@ -15,6 +15,17 @@
    "url": "https://www.costco.com.mx/Electronicos/Pantallas-y-Proyectores/83-pulgadas-y-Mas/Hisense-Pantalla-100-ULED-MiniLed-4K-Fire-TV-100QD7QFM/p/694502"
   },
   {
+   "id": "704455",
+   "name": "TCL Pantalla 75\" Miniled 4K Fire TV 75QM64L",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/hb8/h1a/507762341183518.jpg",
+   "category": "Electronicos",
+   "price_new": 11699.0,
+   "price_old": 18699.0,
+   "pct": 37.4,
+   "amount": 7000.0,
+   "url": "https://www.costco.com.mx/Electronicos/Pantallas-y-Proyectores/65-a-75-pulgadas/TCL-Pantalla-75-Miniled-4K-Fire-TV-75QM64L/p/704455"
+  },
+  {
    "id": "704996",
    "name": "HP OmniBook 3 14-hy0050la Laptop 14\" 2K AMD Ryzen 5 40 8GB 512GB SSD",
    "img": "https://www.costco.com.mx/medias/sys_master/products/h63/h86/524750745206814.jpg",
@@ -24,17 +35,6 @@
    "pct": 37.9,
    "amount": 5500.0,
    "url": "https://www.costco.com.mx/Computadoras-y-Tablets/Computadoras-y-Laptops/Laptops/HP-OmniBook-3-14-hy0050la-Laptop-14-2K-AMD-Ryzen-5-40-8GB-512GB-SSD/p/704996"
-  },
-  {
-   "id": "648091",
-   "name": "ASUS ROG Zephyrus Duo Laptop Gaming 16\" OLED NVIDIA GeForce RTX 5070 Ti Intel Core Ultra 9 386H 32GB 1TB SSD",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/he1/ha2/505006890090526.jpg",
-   "category": "Computadoras y Tablets",
-   "price_new": 66999.0,
-   "price_old": 96999.0,
-   "pct": 30.9,
-   "amount": 30000.0,
-   "url": "https://www.costco.com.mx/Computadoras-y-Tablets/Computadoras-y-Laptops/Laptops/ASUS-ROG-Zephyrus-Duo-Laptop-Gaming-16-OLED-NVIDIA-GeForce-RTX-5070-Ti-Intel-Core-Ultra-9-386H-32GB-1TB-SSD/p/648091"
   },
   {
    "id": "671584",
@@ -81,17 +81,6 @@
    "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Linea-Blanca/Lavadoras-y-Secadoras/LG-Torre-de-Lavado-de-Gas-22Kg22Kg/p/702243"
   },
   {
-   "id": "648096",
-   "name": "ASUS Zenbook Duo 14\" FHD Intel Core Ultra 7 255H 32GB 1TB SSD",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h3b/h07/491490862923806.jpg",
-   "category": "Computadoras y Tablets",
-   "price_new": 35399.0,
-   "price_old": 50399.0,
-   "pct": 29.8,
-   "amount": 15000.0,
-   "url": "https://www.costco.com.mx/Computadoras-y-Tablets/Computadoras-y-Laptops/Laptops/ASUS-Zenbook-Duo-14-FHD-Intel-Core-Ultra-7-255H-32GB-1TB-SSD/p/648096"
-  },
-  {
    "id": "647993",
    "name": "LG Pantalla 100\" QNED Miniled 4K Smart TV 100QNED85BS",
    "img": "https://www.costco.com.mx/medias/sys_master/products/ha7/hcb/486867277119518.jpg",
@@ -134,6 +123,17 @@
    "pct": 29.1,
    "amount": 16000.0,
    "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Linea-Blanca/Lavadoras-y-Secadoras/LG-Torre-de-Lavado-de-Gas-22Kg22Kg/p/668513"
+  },
+  {
+   "id": "704276",
+   "name": "TCL Pantalla 85\" QLED 4K NXTVISION Google TV 85A300W",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/hd1/hf8/507724390957086.jpg",
+   "category": "Electronicos",
+   "price_new": 21499.0,
+   "price_old": 30999.0,
+   "pct": 30.6,
+   "amount": 9500.0,
+   "url": "https://www.costco.com.mx/Electronicos/Pantallas-y-Proyectores/83-pulgadas-y-Mas/TCL-Pantalla-85-QLED-4K-NXTVISION-Google-TV-85A300W/p/704276"
   }
  ]
 }

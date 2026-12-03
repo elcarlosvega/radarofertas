@@ -1,6 +1,6 @@
 {
- "generated_at": 1796267042.8817196,
- "generated_at_str": "02/12/2026 21:04",
+ "generated_at": 1796270642.900312,
+ "generated_at_str": "02/12/2026 22:04",
  "origins": [
   "MEX",
   "GDL",
@@ -68,26 +68,6 @@
    "link": "https://www.aviasales.com/search/MEX0912TQO1?t=VB17968227001796833200000115NLUTQO_eba0854973fe25c9cf63b202f3ec921c_6343&search_date=02122026&expected_price_uuid=01a238e1-7c94-8030-6598-ac54eb7f575d&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=-216nzJ0h6SXambdQJsy1Q&expected_price_source=share&expected_price_currency=mxn&expected_price=1493",
    "title": "Flight deals from Mexico City to Tulum",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-municipio-de-tulum-20261209-eba08549/"
-  },
-  {
-   "id": "1e1a6c7f609470ee3d888f7a75f164cd",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "CUN",
-   "destination_name": "Cancún",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 1610.0,
-   "currency": "MXN",
-   "departure_at": "2026-12-08T17:42:00-06:00",
-   "return_at": "",
-   "duration": 133,
-   "link": "https://www.aviasales.com/search/MEX0812CUN1?t=VB17967517201796763300000133TLCCUN_1e1a6c7f609470ee3d888f7a75f164cd_6844&search_date=02122026&expected_price_uuid=01a238a3-394c-8030-65ff-b7dd7511b6cf&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=bFhvq8tY2kGzLRLq_iTBxQ&expected_price_source=share&expected_price_currency=mxn&expected_price=1610",
-   "title": "Flight deals from Mexico City to Cancun",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20261208-1e1a6c7f/"
   },
   {
    "id": "e72d0e8b74264c44de61a08335e89b64",
@@ -288,6 +268,26 @@
    "link": "https://www.aviasales.com/search/MEX0601SEL1?t=AM17992659001799388600001145MEXICN_1eee233575c095eeb6046400dda8491d_52291&search_date=02122026&expected_price_uuid=01a2390b-911d-8031-2882-5b509e54b6e9&static_fare_key=TY%7CP0%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=3ylSEfNKyOlF26jsHh6iug&expected_price_source=share&expected_price_currency=mxn&expected_price=12304",
    "title": "Flight deals from Mexico City to Seoul",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-seul-20270106-1eee2335/"
+  },
+  {
+   "id": "e632be2aca882c7b0559cfeaf1df4402",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "CMN",
+   "destination_name": "Casablanca",
+   "airline": "AF",
+   "airline_title": "Air France",
+   "logo": "https://pics.avs.io/600/150/AF.png",
+   "logo_tipo": "",
+   "price": 12880.0,
+   "currency": "MXN",
+   "departure_at": "2027-03-03T19:55:00-06:00",
+   "return_at": "",
+   "duration": 1020,
+   "link": "https://www.aviasales.com/search/MEX0303CMN1?t=AF18041037001804186500001020MEXCDGCMN_e632be2aca882c7b0559cfeaf1df4402_54723&search_date=03122026&expected_price_uuid=01a2394e-31ad-8030-e74d-1baaefd18801&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=b-AktUcpkJis5PU-qos8ow&expected_price_source=share&expected_price_currency=mxn&expected_price=12880",
+   "title": "Flight deals from Mexico City to Casablanca",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-casablanca-20270303-e632be2a/"
   },
   {
    "id": "15dc12f08a31add98a0352eb323c432a",

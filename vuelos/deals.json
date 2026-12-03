@@ -1,6 +1,6 @@
 {
- "generated_at": 1796270642.900312,
- "generated_at_str": "02/12/2026 22:04",
+ "generated_at": 1796274242.6768827,
+ "generated_at_str": "02/12/2026 23:04",
  "origins": [
   "MEX",
   "GDL",
@@ -150,26 +150,6 @@
    "micro": "/oferta/vuelos/vuelo-guadalajara-los-angeles-20261205-0ee6bc83/"
   },
   {
-   "id": "030c35e7692458d01b2fef92cacb2a6f",
-   "kind": "flight",
-   "origin": "PBC",
-   "origin_name": "Municipio de Puebla",
-   "destination": "TIJ",
-   "destination_name": "Tijuana",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 2481.0,
-   "currency": "MXN",
-   "departure_at": "2026-12-04T23:57:00-06:00",
-   "return_at": "",
-   "duration": 226,
-   "link": "https://www.aviasales.com/search/PBC0412TIJ1?t=VB17964286201796434980000226PBCTIJ_030c35e7692458d01b2fef92cacb2a6f_10543&search_date=02122026&expected_price_uuid=01a238fa-2c51-8040-6e97-967c44ee72c4&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=ipSqq_p_b7ufuemEqOgUhg&expected_price_source=share&expected_price_currency=mxn&expected_price=2481",
-   "title": "Flight deals from Puebla to Tijuana",
-   "micro": "/oferta/vuelos/vuelo-municipio-de-puebla-tijuana-20261204-030c35e7/"
-  },
-  {
    "id": "da26edc35eec6239d70b1502a9afa71b",
    "kind": "flight",
    "origin": "MEX",
@@ -280,12 +260,12 @@
    "airline_title": "Air France",
    "logo": "https://pics.avs.io/600/150/AF.png",
    "logo_tipo": "",
-   "price": 12880.0,
+   "price": 12878.0,
    "currency": "MXN",
    "departure_at": "2027-03-03T19:55:00-06:00",
    "return_at": "",
    "duration": 1020,
-   "link": "https://www.aviasales.com/search/MEX0303CMN1?t=AF18041037001804186500001020MEXCDGCMN_e632be2aca882c7b0559cfeaf1df4402_54723&search_date=03122026&expected_price_uuid=01a2394e-31ad-8030-e74d-1baaefd18801&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=b-AktUcpkJis5PU-qos8ow&expected_price_source=share&expected_price_currency=mxn&expected_price=12880",
+   "link": "https://www.aviasales.com/search/MEX0303CMN1?t=AF18041037001804186500001020MEXCDGCMN_e632be2aca882c7b0559cfeaf1df4402_54723&search_date=03122026&expected_price_uuid=01a2394e-31ad-8030-e74d-1baaefd18801&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=b-AktUcpkJis5PU-qos8ow&expected_price_source=share&expected_price_currency=mxn&expected_price=12878",
    "title": "Flight deals from Mexico City to Casablanca",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-casablanca-20270303-e632be2a/"
   },

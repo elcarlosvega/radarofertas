@@ -1,6 +1,6 @@
 {
- "generated_at": 1796259842.8214748,
- "generated_at_str": "02/12/2026 19:04",
+ "generated_at": 1796263442.8165271,
+ "generated_at_str": "02/12/2026 20:04",
  "origins": [
   "MEX",
   "GDL",
@@ -90,7 +90,7 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20261208-1e1a6c7f/"
   },
   {
-   "id": "91b01a77e7c636d9bc9b94afe0f663af",
+   "id": "e72d0e8b74264c44de61a08335e89b64",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -100,14 +100,34 @@
    "airline_title": "Volaris",
    "logo": "https://pics.avs.io/600/136/Y4.png",
    "logo_tipo": "",
-   "price": 2383.0,
+   "price": 2152.0,
    "currency": "MXN",
-   "departure_at": "2026-12-06T20:45:00-06:00",
+   "departure_at": "2026-12-05T05:30:00-06:00",
    "return_at": "",
    "duration": 245,
-   "link": "https://www.aviasales.com/search/MEX0612LAX1?t=Y417965899001796597400000245MEXLAX_91b01a77e7c636d9bc9b94afe0f663af_10126&search_date=02122026&expected_price_uuid=01a2391f-69f8-8040-a358-7f40b13ba234&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=26r90ZAVE_zOgRUxhR1WlQ&expected_price_source=share&expected_price_currency=mxn&expected_price=2383",
+   "link": "https://www.aviasales.com/search/MEX0512LAX1?t=Y417964486001796456100000245MEXLAX_e72d0e8b74264c44de61a08335e89b64_9136&search_date=03122026&expected_price_uuid=01a2398d-2109-8040-29b6-2772c8b5154b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7YL8UYyFuP0KeA4TJm_VZg&expected_price_source=share&expected_price_currency=mxn&expected_price=2152",
    "title": "Flight deals from Mexico City to Los Angeles",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-los-angeles-20261206-91b01a77/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-los-angeles-20261205-e72d0e8b/"
+  },
+  {
+   "id": "f346298d0e2ab2076551a697862a244b",
+   "kind": "flight",
+   "origin": "GDL",
+   "origin_name": "Guadalajara",
+   "destination": "ATL",
+   "destination_name": "Atlanta",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 2348.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-13T07:00:00-06:00",
+   "return_at": "",
+   "duration": 210,
+   "link": "https://www.aviasales.com/search/GDL1312ATL1?t=Y417971452001797161400000210GDLATL_f346298d0e2ab2076551a697862a244b_9957&search_date=03122026&expected_price_uuid=01a2394f-b0e5-8030-a5c0-dba52661818f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=K3MXIkPvMi6c9HThCwmmDQ&expected_price_source=share&expected_price_currency=mxn&expected_price=2348",
+   "title": "Flight deals from Guadalajara to Atlanta",
+   "micro": "/oferta/vuelos/vuelo-guadalajara-atlanta-20261213-f346298d/"
   },
   {
    "id": "0ee6bc8339f64ab8425b82159a915144",
@@ -240,12 +260,12 @@
    "airline_title": "Air France",
    "logo": "https://pics.avs.io/600/150/AF.png",
    "logo_tipo": "",
-   "price": 12877.0,
+   "price": 12899.0,
    "currency": "MXN",
    "departure_at": "2027-03-03T19:55:00-06:00",
    "return_at": "",
    "duration": 1020,
-   "link": "https://www.aviasales.com/search/MEX0303CMN1?t=AF18041037001804186500001020MEXCDGCMN_e632be2aca882c7b0559cfeaf1df4402_54723&search_date=03122026&expected_price_uuid=01a2394e-31ad-8030-e74d-1baaefd18801&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=b-AktUcpkJis5PU-qos8ow&expected_price_source=share&expected_price_currency=mxn&expected_price=12877",
+   "link": "https://www.aviasales.com/search/MEX0303CMN1?t=AF18041037001804186500001020MEXCDGCMN_e632be2aca882c7b0559cfeaf1df4402_54723&search_date=03122026&expected_price_uuid=01a2394e-31ad-8030-e74d-1baaefd18801&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=b-AktUcpkJis5PU-qos8ow&expected_price_source=share&expected_price_currency=mxn&expected_price=12899",
    "title": "Flight deals from Mexico City to Casablanca",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-casablanca-20270303-e632be2a/"
   },

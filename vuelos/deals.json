@@ -1,6 +1,6 @@
 {
- "generated_at": 1796346242.7204201,
- "generated_at_str": "03/12/2026 19:04",
+ "generated_at": 1796349842.9366105,
+ "generated_at_str": "03/12/2026 20:04",
  "origins": [
   "MEX",
   "GDL",
@@ -50,6 +50,26 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-municipio-de-tulum-20261208-8117d20e/"
   },
   {
+   "id": "bfc32790bdbd54e7b032c334e8cb64f1",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "CUN",
+   "destination_name": "Cancún",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 1866.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-09T17:42:00-06:00",
+   "return_at": "",
+   "duration": 133,
+   "link": "https://www.aviasales.com/search/MEX0912CUN1?t=VB17968381201796849700000133TLCCUN_bfc32790bdbd54e7b032c334e8cb64f1_7840&search_date=03122026&expected_price_uuid=01a23dd4-b551-8030-6be1-472678db53f5&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=bFhvq8tY2kGzLRLq_iTBxQ&expected_price_source=share&expected_price_currency=mxn&expected_price=1866",
+   "title": "Flight deals from Mexico City to Cancun",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20261209-bfc32790/"
+  },
+  {
    "id": "59098f2f5a8f92a6b3fb7c402d9fb967",
    "kind": "flight",
    "origin": "GDL",
@@ -68,6 +88,26 @@
    "link": "https://www.aviasales.com/search/GDL1012CUN1?t=VB17969243401796937600000161GDLCUN_59098f2f5a8f92a6b3fb7c402d9fb967_9149&search_date=03122026&expected_price_uuid=01a23df5-12b9-8030-212d-1f091675fdff&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=5r-PyK2iPMnUelXz1YYyHA&expected_price_source=share&expected_price_currency=mxn&expected_price=2178",
    "title": "Flight deals from Guadalajara to Cancun",
    "micro": "/oferta/vuelos/vuelo-guadalajara-cancun-20261210-59098f2f/"
+  },
+  {
+   "id": "128b90b57d25fcc502342076289eda9f",
+   "kind": "flight",
+   "origin": "MTY",
+   "origin_name": "Monterrey",
+   "destination": "HOU",
+   "destination_name": "Houston",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 4099.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-14T06:05:00-06:00",
+   "return_at": "",
+   "duration": 90,
+   "link": "https://www.aviasales.com/search/MTY1412HOU1?t=VB17972283001797233700000090MTYIAH_128b90b57d25fcc502342076289eda9f_17223&search_date=04122026&expected_price_uuid=01a23ea1-5653-8030-26c8-1cfda85f7ff7&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=OE0l88PTSP4IrnRq_ri0Sw&expected_price_source=share&expected_price_currency=mxn&expected_price=4099",
+   "title": "Flight deals from Monterrey to Houston",
+   "micro": "/oferta/vuelos/vuelo-monterrey-houston-20261214-128b90b5/"
   },
   {
    "id": "438dce8014c06c3e3c40108e5e159cad",
@@ -108,26 +148,6 @@
    "link": "https://www.aviasales.com/search/GDL0812ONT1?t=Y417967441601796748540000193GDLONT_ad01345736e0eda7b2b814875ff8ecaa_18309&search_date=03122026&expected_price_uuid=01a23dd3-5e33-8040-a1ef-0fdf623eba27&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH1%7CR0%7CTBC1&itinerary_key=_jhcWah9yDdTHAJIC-spKg&expected_price_source=share&expected_price_currency=mxn&expected_price=4358",
    "title": "Flight deals from Guadalajara to Ontario",
    "micro": "/oferta/vuelos/vuelo-guadalajara-ontario-20261208-ad013457/"
-  },
-  {
-   "id": "ca50dfe60793e85ff78c805be7bdbfc0",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "IND",
-   "destination_name": "Indianápolis",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
-   "logo_tipo": "",
-   "price": 5282.0,
-   "currency": "MXN",
-   "departure_at": "2026-12-13T08:00:00-06:00",
-   "return_at": "",
-   "duration": 532,
-   "link": "https://www.aviasales.com/search/MEX1312IND1?t=Y417971488001797184320000532MEXDENIND_ca50dfe60793e85ff78c805be7bdbfc0_22191&search_date=03122026&expected_price_uuid=01a23d36-0396-8030-25d7-8c4d134d42b2&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BpobdFXbrK5fqcDTkxMsCw&expected_price_source=share&expected_price_currency=mxn&expected_price=5282",
-   "title": "Flight deals from Mexico City to Indianapolis",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-indianapolis-20261213-ca50dfe6/"
   },
   {
    "id": "6c6477140ace66e425c6e09c0f6eff66",

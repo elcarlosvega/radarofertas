@@ -1,6 +1,6 @@
 {
- "generated_at": 1796468654.1634886,
- "generated_at_str": "05/12/2026 05:04",
+ "generated_at": 1796472244.6496394,
+ "generated_at_str": "05/12/2026 06:04",
  "origins": [
   "MEX",
   "GDL",
@@ -90,6 +90,26 @@
    "micro": "/oferta/vuelos/vuelo-guadalajara-charlotte-20261206-e6c4a820/"
   },
   {
+   "id": "e8afbfa0371480fe8fbdd1b1ef5ef33f",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "NYC",
+   "destination_name": "Nueva York",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 5416.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-15T19:52:00-06:00",
+   "return_at": "",
+   "duration": 488,
+   "link": "https://www.aviasales.com/search/MEX1512NYC1?t=Y417973643201797397200000488TLCGDLEWR_e8afbfa0371480fe8fbdd1b1ef5ef33f_22840&search_date=05122026&expected_price_uuid=01a245bc-5b1b-8030-2fed-07b230d001f5&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=-OinDg2BVvgo9-ftRud4bA&expected_price_source=share&expected_price_currency=mxn&expected_price=5416",
+   "title": "Flight deals from Mexico City to New York",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-nueva-york-20261215-e8afbfa0/"
+  },
+  {
    "id": "68d10bf4d81cf32ecefcca0f7a4436c4",
    "kind": "flight",
    "origin": "MEX",
@@ -108,6 +128,26 @@
    "link": "https://www.aviasales.com/search/MEX0802SAO1?t=DM18021051601802162400000774NLUPUJGRU_68d10bf4d81cf32ecefcca0f7a4436c4_27105&search_date=05122026&expected_price_uuid=01a244ca-eaeb-8030-acf0-0c78a15fb39d&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=WhmhLGHJMngRR3C0bhaLpA&expected_price_source=share&expected_price_currency=mxn&expected_price=6427",
    "title": "Flight deals from Mexico City to Sao Paulo",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-sao-paulo-20270208-68d10bf4/"
+  },
+  {
+   "id": "0211d4c3cdff35bd286d0eac4a1be825",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "BKK",
+   "destination_name": "Bangkok",
+   "airline": "UA",
+   "airline_title": "United Airlines",
+   "logo": "https://pics.avs.io/600/150/UA.png",
+   "logo_tipo": "",
+   "price": 16896.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-31T17:00:00-06:00",
+   "return_at": "",
+   "duration": 1770,
+   "link": "https://www.aviasales.com/search/MEX3101BKK1?t=UA18014148001801567800001770MEXLAXBKK_0211d4c3cdff35bd286d0eac4a1be825_71252&search_date=05122026&expected_price_uuid=01a245b2-28ba-8030-23ec-94deb1ef073d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=aTRxiaUQl7CkowYzVOllQQ&expected_price_source=share&expected_price_currency=mxn&expected_price=16896",
+   "title": "Flight deals from Mexico City to Bangkok",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-bangkok-20270131-0211d4c3/"
   },
   {
    "id": "7ccdf0e628954e513f21d8ddc8013d4e",

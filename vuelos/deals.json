@@ -1,6 +1,6 @@
 {
- "generated_at": 1796497443.604886,
- "generated_at_str": "05/12/2026 13:04",
+ "generated_at": 1796501043.2210445,
+ "generated_at_str": "05/12/2026 14:04",
  "origins": [
   "MEX",
   "GDL",
@@ -170,24 +170,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-amsterdam-20270305-1ea57bb6/"
   },
   {
-   "id": "5a75b94d8412d90caa2add686abd1e2c",
+   "id": "5861319ecd2e2da6121c0bcd6d184a8b",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "SEL",
-   "destination_name": "Seúl",
-   "airline": "AM",
-   "airline_title": "Aeromexico",
-   "logo": "https://pics.avs.io/600/106/AM.png",
+   "destination": "RAK",
+   "destination_name": "Marrakesh",
+   "airline": "AF",
+   "airline_title": "Air France",
+   "logo": "https://pics.avs.io/600/150/AF.png",
    "logo_tipo": "",
-   "price": 12388.0,
+   "price": 13021.0,
    "currency": "MXN",
-   "departure_at": "2027-01-20T20:05:00-06:00",
+   "departure_at": "2027-03-08T23:05:00-06:00",
    "return_at": "",
-   "duration": 1145,
-   "link": "https://www.aviasales.com/search/MEX2001SEL1?t=AM18004755001800598200001145MEXICN_5a75b94d8412d90caa2add686abd1e2c_52241&search_date=05122026&expected_price_uuid=01a24645-9273-8040-65a8-a67bfeb15087&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=3ylSEfNKyOlF26jsHh6iug&expected_price_source=share&expected_price_currency=mxn&expected_price=12388",
-   "title": "Flight deals from Mexico City to Seoul",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-seul-20270120-5a75b94d/"
+   "duration": 970,
+   "link": "https://www.aviasales.com/search/MEX0803RAK1?t=AF18045471001804626900000970MEXCDGRAK_5861319ecd2e2da6121c0bcd6d184a8b_54909&search_date=05122026&expected_price_uuid=01a2476b-d0a6-8030-a47e-2446065eb67b&static_fare_key=TY%7CP1%7CH0%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=coafTOzEZzA3Wm8ZVN3xNg&expected_price_source=share&expected_price_currency=mxn&expected_price=13021",
+   "title": "Flight deals from Mexico City to Marrakech",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-marrakesh-20270308-5861319e/"
   },
   {
    "id": "379132b7697573cc6d00bf44990e4955",

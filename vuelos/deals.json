@@ -1,6 +1,6 @@
 {
- "generated_at": 1796483043.1546364,
- "generated_at_str": "05/12/2026 09:04",
+ "generated_at": 1796486643.1553867,
+ "generated_at_str": "05/12/2026 10:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,6 +9,26 @@
   "VER"
  ],
  "deals": [
+  {
+   "id": "1f343ab8a8a28b0cb70429a344e5ff9d",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "LAP",
+   "destination_name": "La Paz",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 1449.0,
+   "currency": "MXN",
+   "departure_at": "2027-02-24T18:50:00-06:00",
+   "return_at": "",
+   "duration": 140,
+   "link": "https://www.aviasales.com/search/MEX2402LAP1?t=VB18034950001803499800000140NLULAP_1f343ab8a8a28b0cb70429a344e5ff9d_6109&search_date=05122026&expected_price_uuid=01a246b4-60c2-8031-2857-63a1363521fc&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=y0-rjX2p7Ja4_-K_9RwMnw&expected_price_source=share&expected_price_currency=mxn&expected_price=1449",
+   "title": "Flight deals from Mexico City to La Paz",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-paz-20270224-1f343ab8/"
+  },
   {
    "id": "d8e9f017e11ac4739f019d997e69dbfe",
    "kind": "flight",
@@ -30,24 +50,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20261211-d8e9f017/"
   },
   {
-   "id": "54ea21042233ddfc0ab900e55d36a4af",
+   "id": "b087de5a5ca9924c59214e1658c3c4fa",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "SAT",
-   "destination_name": "San Antonio",
+   "destination": "TIJ",
+   "destination_name": "Tijuana",
    "airline": "VB",
    "airline_title": "Viva Aerobus",
    "logo": "https://pics.avs.io/600/310/VB.png",
    "logo_tipo": "lockup",
-   "price": 3768.0,
+   "price": 2701.0,
    "currency": "MXN",
-   "departure_at": "2027-01-18T12:22:00-06:00",
+   "departure_at": "2026-12-06T15:37:00-06:00",
    "return_at": "",
-   "duration": 388,
-   "link": "https://www.aviasales.com/search/MEX1801SAT1?t=VB18002749201800298200000388NLUMTYSAT_54ea21042233ddfc0ab900e55d36a4af_15890&search_date=05122026&expected_price_uuid=01a24553-8252-8030-2176-6c3dd510e532&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=ViGTnncTSYJ6Ushga5FE9w&expected_price_source=share&expected_price_currency=mxn&expected_price=3768",
-   "title": "Flight deals from Mexico City to San Antonio",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-san-antonio-20270118-54ea2104/"
+   "duration": 305,
+   "link": "https://www.aviasales.com/search/MEX0612TIJ1?t=VB17965714201796582520000305NLUTIJ_b087de5a5ca9924c59214e1658c3c4fa_11392&search_date=05122026&expected_price_uuid=01a246ae-282b-8030-60fe-8ab1b6c8b6f4&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=L59b_0fPfQ-ZeCMM8HVcug&expected_price_source=share&expected_price_currency=mxn&expected_price=2701",
+   "title": "Flight deals from Mexico City to Tijuana",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tijuana-20261206-b087de5a/"
   },
   {
    "id": "c25b3aa205e7dd66d4d9b5c0e7350a9f",
@@ -128,6 +148,26 @@
    "link": "https://www.aviasales.com/search/MEX3101BKK1?t=UA18014148001801567800001770MEXLAXBKK_0211d4c3cdff35bd286d0eac4a1be825_71252&search_date=05122026&expected_price_uuid=01a245b2-28ba-8030-23ec-94deb1ef073d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=aTRxiaUQl7CkowYzVOllQQ&expected_price_source=share&expected_price_currency=mxn&expected_price=16897",
    "title": "Flight deals from Mexico City to Bangkok",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-bangkok-20270131-0211d4c3/"
+  },
+  {
+   "id": "5467b62885e434b79db2c4d50e4398ee",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "MSQ",
+   "destination_name": "Minsk",
+   "airline": "TK",
+   "airline_title": "Turkish Airlines",
+   "logo": "https://pics.avs.io/600/150/TK.png",
+   "logo_tipo": "",
+   "price": 33077.0,
+   "currency": "MXN",
+   "departure_at": "2027-08-19T09:00:00-05:00",
+   "return_at": "",
+   "duration": 1835,
+   "link": "https://www.aviasales.com/search/MEX1908MSQ1?t=TK18186660001818808500001835MEXISTMSQ_5467b62885e434b79db2c4d50e4398ee_139484&search_date=05122026&expected_price_uuid=01a246b2-11eb-8031-2325-05824053ea7e&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=VNEXqd3FXAgBc8zC85Jp2w&expected_price_source=share&expected_price_currency=mxn&expected_price=33077",
+   "title": "Flight deals from Mexico City to Minsk",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-minsk-20270819-5467b628/"
   }
  ]
 }

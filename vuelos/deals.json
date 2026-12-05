@@ -1,6 +1,6 @@
 {
- "generated_at": 1796447043.0905747,
- "generated_at_str": "04/12/2026 23:04",
+ "generated_at": 1796450643.411529,
+ "generated_at_str": "05/12/2026 00:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,6 +9,26 @@
   "VER"
  ],
  "deals": [
+  {
+   "id": "ece60c03207609e846645f3d8ee80da1",
+   "kind": "flight",
+   "origin": "MTY",
+   "origin_name": "Monterrey",
+   "destination": "GDL",
+   "destination_name": "Guadalajara",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 806.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-07T20:44:00-06:00",
+   "return_at": "",
+   "duration": 91,
+   "link": "https://www.aviasales.com/search/MTY0712GDL1?t=Y417966762401796681700000091MTYGDL_ece60c03207609e846645f3d8ee80da1_3401&search_date=05122026&expected_price_uuid=01a24483-3c40-8030-e98c-ad8dadc49f82&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bQTIVKoR2MgrlhsBPaWjeQ&expected_price_source=share&expected_price_currency=mxn&expected_price=806",
+   "title": "Flight deals from Monterrey to Guadalajara",
+   "micro": "/oferta/vuelos/vuelo-monterrey-guadalajara-20261207-ece60c03/"
+  },
   {
    "id": "d5a9d59e2d8e6d94e36b4ead6141edf3",
    "kind": "flight",
@@ -110,6 +130,26 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tijuana-20261209-c7c14976/"
   },
   {
+   "id": "7a5acaa6c1bd0ce0da8581d0a804091f",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "LIM",
+   "destination_name": "Lima",
+   "airline": "DM",
+   "airline_title": "Arajet",
+   "logo": "https://pics.avs.io/600/232/DM.png",
+   "logo_tipo": "lockup",
+   "price": 5060.0,
+   "currency": "MXN",
+   "departure_at": "2027-06-11T16:39:00-05:00",
+   "return_at": "",
+   "duration": 1851,
+   "link": "https://www.aviasales.com/search/MEX1106LIM1?t=DM18127319401812846600001851NLUPUJLIM_7a5acaa6c1bd0ce0da8581d0a804091f_21340&search_date=05122026&expected_price_uuid=01a24406-1baa-8040-a2cd-810a6f453c5e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6BnhMjWALV_oDceJbBptbg&expected_price_source=share&expected_price_currency=mxn&expected_price=5060",
+   "title": "Flight deals from Mexico City to Lima",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-lima-20270611-7a5acaa6/"
+  },
+  {
    "id": "1a27fab0878a58d9407b61b5baea83a3",
    "kind": "flight",
    "origin": "MEX",
@@ -168,26 +208,6 @@
    "link": "https://www.aviasales.com/search/MEX1701SEL1?t=AM18002163001800339000001145MEXICN_97b4f2b46fa4b0df5dcb981533fbdab2_51845&search_date=04122026&expected_price_uuid=01a24356-2bac-8030-2ec7-e140e8eb0375&static_fare_key=TY%7CP0%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=3ylSEfNKyOlF26jsHh6iug&expected_price_source=share&expected_price_currency=mxn&expected_price=12318",
    "title": "Flight deals from Mexico City to Seoul",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-seul-20270117-97b4f2b4/"
-  },
-  {
-   "id": "573db7b0655150d0eadb90959d79536a",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "IST",
-   "destination_name": "Estambul",
-   "airline": "IB",
-   "airline_title": "Iberia",
-   "logo": "https://pics.avs.io/600/150/IB.png",
-   "logo_tipo": "",
-   "price": 12404.0,
-   "currency": "MXN",
-   "departure_at": "2027-04-17T19:05:00-05:00",
-   "return_at": "",
-   "duration": 1085,
-   "link": "https://www.aviasales.com/search/MEX1704IST1?t=IB18079887001808086200001085MEXMADSAW_573db7b0655150d0eadb90959d79536a_52210&search_date=04122026&expected_price_uuid=01a24322-cfa7-8040-6d91-9a9a79c9a019&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=V6m9k1LO6fnPzu1pTbNhrA&expected_price_source=share&expected_price_currency=mxn&expected_price=12404",
-   "title": "Flight deals from Mexico City to Istanbul",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270417-573db7b0/"
   }
  ]
 }

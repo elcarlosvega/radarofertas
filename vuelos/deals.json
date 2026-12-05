@@ -1,6 +1,6 @@
 {
- "generated_at": 1796425444.1414506,
- "generated_at_str": "04/12/2026 17:04",
+ "generated_at": 1796429043.7192607,
+ "generated_at_str": "04/12/2026 18:04",
  "origins": [
   "MEX",
   "GDL",
@@ -88,6 +88,26 @@
    "link": "https://www.aviasales.com/search/MTY0512MEX1?t=VB17965138801796519040000086MTYTLC_72f82392b9321a0eeac863d740360914_7156&search_date=04122026&expected_price_uuid=01a2429f-a107-8040-a083-3a30362e292d&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=SCYoBoj4Il70Xg5qVdfW4Q&expected_price_source=share&expected_price_currency=mxn&expected_price=1700",
    "title": "Flight deals from Monterrey to Mexico City",
    "micro": "/oferta/vuelos/vuelo-monterrey-ciudad-de-mexico-20261205-72f82392/"
+  },
+  {
+   "id": "b928304b25245e088a290bd00ff0ed2c",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "TIJ",
+   "destination_name": "Tijuana",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 1922.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-11T15:37:00-06:00",
+   "return_at": "",
+   "duration": 305,
+   "link": "https://www.aviasales.com/search/MEX1112TIJ1?t=VB17970034201797014520000305NLUTIJ_b928304b25245e088a290bd00ff0ed2c_8090&search_date=04122026&expected_price_uuid=01a24343-a515-8040-6182-6c62874fb3f9&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=L59b_0fPfQ-ZeCMM8HVcug&expected_price_source=share&expected_price_currency=mxn&expected_price=1922",
+   "title": "Flight deals from Mexico City to Tijuana",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tijuana-20261211-b928304b/"
   },
   {
    "id": "e5d4329cabcf9158b8a4c9e6396b3091",
@@ -190,24 +210,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-sao-paulo-20261224-1a27fab0/"
   },
   {
-   "id": "a18b1efa01f4c823b4a9db3593b7eed4",
+   "id": "97b4f2b46fa4b0df5dcb981533fbdab2",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "LPB",
-   "destination_name": "La Paz",
+   "destination": "SEL",
+   "destination_name": "Seúl",
    "airline": "AM",
    "airline_title": "Aeromexico",
    "logo": "https://pics.avs.io/600/106/AM.png",
    "logo_tipo": "",
-   "price": 8426.0,
+   "price": 12318.0,
    "currency": "MXN",
-   "departure_at": "2027-02-20T10:50:00-06:00",
+   "departure_at": "2027-01-17T20:05:00-06:00",
    "return_at": "",
-   "duration": 910,
-   "link": "https://www.aviasales.com/search/MEX2002LPB1?t=AM18031206001803182400000910MEXLIMLPB_a18b1efa01f4c823b4a9db3593b7eed4_35466&search_date=04122026&expected_price_uuid=01a242be-60e9-8031-2098-154985d88857&static_fare_key=TY%7CP1%7CH0%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=CLkF_s5tFk626E0vw2s3DQ&expected_price_source=share&expected_price_currency=mxn&expected_price=8426",
-   "title": "Flight deals from Mexico City to La Paz",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-paz-20270220-a18b1efa/"
+   "duration": 1145,
+   "link": "https://www.aviasales.com/search/MEX1701SEL1?t=AM18002163001800339000001145MEXICN_97b4f2b46fa4b0df5dcb981533fbdab2_51845&search_date=04122026&expected_price_uuid=01a24356-2bac-8030-2ec7-e140e8eb0375&static_fare_key=TY%7CP0%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=3ylSEfNKyOlF26jsHh6iug&expected_price_source=share&expected_price_currency=mxn&expected_price=12318",
+   "title": "Flight deals from Mexico City to Seoul",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-seul-20270117-97b4f2b4/"
   },
   {
    "id": "ab67bd358ba76491f8fa81f1389b0891",
@@ -228,26 +248,6 @@
    "link": "https://www.aviasales.com/search/MEX3012TYO1?t=NH17986113001798718400000885MEXNRT_ab67bd358ba76491f8fa81f1389b0891_81265&search_date=04122026&expected_price_uuid=01a242ee-9591-8031-2fd0-043abe49d2d3&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=--BCPtNwYjICIrIGFt1uvg&expected_price_source=share&expected_price_currency=mxn&expected_price=19307",
    "title": "Flight deals from Mexico City to Tokyo",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tokio-20261230-ab67bd35/"
-  },
-  {
-   "id": "5607f9f1a495c7e40c66c940177c707c",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "IST",
-   "destination_name": "Estambul",
-   "airline": "AM",
-   "airline_title": "Aeromexico",
-   "logo": "https://pics.avs.io/600/106/AM.png",
-   "logo_tipo": "",
-   "price": 22418.0,
-   "currency": "MXN",
-   "departure_at": "2027-02-25T22:20:00-06:00",
-   "return_at": "",
-   "duration": 1030,
-   "link": "https://www.aviasales.com/search/MEX2502IST1?t=AM18035940001803688200001030MEXCDGIST_5607f9f1a495c7e40c66c940177c707c_94358&search_date=04122026&expected_price_uuid=01a24243-c286-8030-e7d5-e36f4fb5437f&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=2LKYH048SKVLv7AJ5yivCQ&expected_price_source=share&expected_price_currency=mxn&expected_price=22418",
-   "title": "Flight deals from Mexico City to Istanbul",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270225-5607f9f1/"
   }
  ]
 }

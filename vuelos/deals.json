@@ -1,6 +1,6 @@
 {
- "generated_at": 1796501043.2210445,
- "generated_at_str": "05/12/2026 14:04",
+ "generated_at": 1796504644.049721,
+ "generated_at_str": "05/12/2026 15:04",
  "origins": [
   "MEX",
   "GDL",
@@ -105,29 +105,9 @@
    "departure_at": "2026-12-15T06:05:00-06:00",
    "return_at": "",
    "duration": 90,
-   "link": "https://www.aviasales.com/search/MTY1512HOU1?t=VB17973147001797320100000090MTYIAH_c25b3aa205e7dd66d4d9b5c0e7350a9f_17422&search_date=05122026&expected_price_uuid=01a2473a-6978-8030-a5c6-aa1d751c8815&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=OE0l88PTSP4IrnRq_ri0Sw&expected_price_source=share&expected_price_currency=mxn&expected_price=4131",
+   "link": "https://www.aviasales.com/search/MTY1512HOU1?t=VB17973147001797320100000090MTYIAH_c25b3aa205e7dd66d4d9b5c0e7350a9f_17422&search_date=05122026&expected_price_uuid=01a247cb-e0e5-8030-a26a-0b613b4778da&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=OE0l88PTSP4IrnRq_ri0Sw&expected_price_source=share&expected_price_currency=mxn&expected_price=4131",
    "title": "Flight deals from Monterrey to Houston",
    "micro": "/oferta/vuelos/vuelo-monterrey-houston-20261215-c25b3aa2/"
-  },
-  {
-   "id": "dabc98761f0c24423d5d2a8875c24c11",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "BUE",
-   "destination_name": "Buenos Aires",
-   "airline": "LA",
-   "airline_title": "LATAM Airlines Group",
-   "logo": "https://pics.avs.io/600/150/LA.png",
-   "logo_tipo": "",
-   "price": 5935.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-05T19:50:00-06:00",
-   "return_at": "",
-   "duration": 710,
-   "link": "https://www.aviasales.com/search/MEX0501BUE1?t=LA17991786001799232000000710MEXSCLEZE_dabc98761f0c24423d5d2a8875c24c11_25026&search_date=05122026&expected_price_uuid=01a24693-22b0-8040-200d-62a14ac63909&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fcY1dl5F1hStibc10DKIyg&expected_price_source=share&expected_price_currency=mxn&expected_price=5935",
-   "title": "Flight deals from Mexico City to Buenos Aires",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-buenos-aires-20270105-dabc9876/"
   },
   {
    "id": "4d7d2fbe6af6a12c72841abea39c5927",
@@ -208,6 +188,26 @@
    "link": "https://www.aviasales.com/search/MTY2101SEL1?t=AM18005739001800684600000945MTYICN_379132b7697573cc6d00bf44990e4955_57753&search_date=05122026&expected_price_uuid=01a24722-943f-8030-ec27-511d562f7496&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=6HN-jJPVU9Bn4pvn1LbPCg&expected_price_source=share&expected_price_currency=mxn&expected_price=13695",
    "title": "Flight deals from Monterrey to Seoul",
    "micro": "/oferta/vuelos/vuelo-monterrey-seul-20270121-379132b7/"
+  },
+  {
+   "id": "4e2e57c3dc88d417e770d8db0d58c5c9",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "IST",
+   "destination_name": "Estambul",
+   "airline": "AM",
+   "airline_title": "Aeromexico",
+   "logo": "https://pics.avs.io/600/106/AM.png",
+   "logo_tipo": "",
+   "price": 17040.0,
+   "currency": "MXN",
+   "departure_at": "2027-06-04T17:05:00-05:00",
+   "return_at": "",
+   "duration": 1000,
+   "link": "https://www.aviasales.com/search/MEX0406IST1?t=AM18121287001812221100001000MEXCDGIST_4e2e57c3dc88d417e770d8db0d58c5c9_71859&search_date=05122026&expected_price_uuid=01a247a7-54db-8031-25c6-44a69822cd10&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=cuVn0LUpwj5omx2lp4u3Cg&expected_price_source=share&expected_price_currency=mxn&expected_price=17040",
+   "title": "Flight deals from Mexico City to Istanbul",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270604-4e2e57c3/"
   },
   {
    "id": "63cb82141151950e7a6cff1d9a3a0ce7",

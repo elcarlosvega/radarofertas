@@ -1,6 +1,6 @@
 {
- "generated_at": 1796573046.479826,
- "generated_at_str": "06/12/2026 10:04",
+ "generated_at": 1796576643.5214233,
+ "generated_at_str": "06/12/2026 11:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,26 +9,6 @@
   "VER"
  ],
  "deals": [
-  {
-   "id": "cd9d56e2a1720606686246b4162ba9f8",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "CUN",
-   "destination_name": "Cancún",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
-   "logo_tipo": "",
-   "price": 1299.0,
-   "currency": "MXN",
-   "departure_at": "2026-12-09T06:30:00-06:00",
-   "return_at": "",
-   "duration": 137,
-   "link": "https://www.aviasales.com/search/MEX0912CUN1?t=Y417967978001796809620000137TLCCUN_cd9d56e2a1720606686246b4162ba9f8_5450&search_date=06122026&expected_price_uuid=01a24acf-5a1d-8030-af0c-cfebd323a365&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8FwYJhLgYiEPhPpOODB-Mw&expected_price_source=share&expected_price_currency=mxn&expected_price=1299",
-   "title": "Flight deals from Mexico City to Cancun",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20261209-cd9d56e2/"
-  },
   {
    "id": "dd648aaf81282e34070d2f2756ffcb8d",
    "kind": "flight",
@@ -148,6 +128,46 @@
    "link": "https://www.aviasales.com/search/MEX1301HAV1?t=VB17998461001799873400000395MEXMIDHAV_8baa2313168da8bf817b7d3bb3c6e827_31780&search_date=06122026&expected_price_uuid=01a24b9e-6215-8031-2735-99bd85aa5d34&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=UnUzbf2bF0wjFZxeqI5tkQ&expected_price_source=share&expected_price_currency=mxn&expected_price=7575",
    "title": "Flight deals from Mexico City to Havana",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-habana-20270113-8baa2313/"
+  },
+  {
+   "id": "76faf29909ed4e76940203633c51302c",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "SAN",
+   "destination_name": "San Diego",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 9004.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-16T12:05:00-06:00",
+   "return_at": "",
+   "duration": 1584,
+   "link": "https://www.aviasales.com/search/MEX1612SAN1?t=Y417974227001797510540001584MEXLASSAN_76faf29909ed4e76940203633c51302c_37775&search_date=06122026&expected_price_uuid=01a24c30-cccc-8030-6057-8013fa358ffb&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=lzv_mo9-OMDhPzvGsZxEZg&expected_price_source=share&expected_price_currency=mxn&expected_price=9004",
+   "title": "Flight deals from Mexico City to San Diego",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-san-diego-20261216-76faf299/"
+  },
+  {
+   "id": "038183e2fe33ae7e5c4befa609b71c3f",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "PAR",
+   "destination_name": "París",
+   "airline": "IB",
+   "airline_title": "Iberia",
+   "logo": "https://pics.avs.io/600/150/IB.png",
+   "logo_tipo": "",
+   "price": 11799.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-18T20:30:00-06:00",
+   "return_at": "",
+   "duration": 935,
+   "link": "https://www.aviasales.com/search/MEX1801PAR1?t=IB18003042001800385500000935MEXMADORY_038183e2fe33ae7e5c4befa609b71c3f_49500&search_date=06122026&expected_price_uuid=01a24c13-adfb-8030-a09d-d86bf1357f43&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Do1xg38Qu6WcByyP8wM0kg&expected_price_source=share&expected_price_currency=mxn&expected_price=11799",
+   "title": "Flight deals from Mexico City to Paris",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-paris-20270118-038183e2/"
   },
   {
    "id": "ab293aff41e1ceecba8f7f247f7f657e",

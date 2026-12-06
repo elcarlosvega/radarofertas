@@ -1,6 +1,6 @@
 {
- "generated_at": 1796540643.785374,
- "generated_at_str": "06/12/2026 01:04",
+ "generated_at": 1796544243.527435,
+ "generated_at_str": "06/12/2026 02:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,26 +9,6 @@
   "VER"
  ],
  "deals": [
-  {
-   "id": "4ccde5bea674627c4a1150a1fbd31cc5",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "TQO",
-   "destination_name": "Municipio de Tulum",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 1107.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-26T13:55:00-06:00",
-   "return_at": "",
-   "duration": 115,
-   "link": "https://www.aviasales.com/search/MEX2601TQO1?t=VB18009717001800982200000115NLUTQO_4ccde5bea674627c4a1150a1fbd31cc5_4668&search_date=06122026&expected_price_uuid=01a248dd-5e38-8030-a388-66caea0aaa27&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=sAY3t1oifAp6xDds6uSj2g&expected_price_source=share&expected_price_currency=mxn&expected_price=1107",
-   "title": "Flight deals from Mexico City to Tulum",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-municipio-de-tulum-20270126-4ccde5be/"
-  },
   {
    "id": "ea3f013432dc8704d127634c32fbc5b1",
    "kind": "flight",
@@ -68,6 +48,26 @@
    "link": "https://www.aviasales.com/search/MEX0912CUN1?t=VB17968381201796849700000133TLCCUN_bfc32790bdbd54e7b032c334e8cb64f1_7016&search_date=06122026&expected_price_uuid=01a2490f-366c-8030-a37d-6188be895b1b&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=bFhvq8tY2kGzLRLq_iTBxQ&expected_price_source=share&expected_price_currency=mxn&expected_price=1664",
    "title": "Flight deals from Mexico City to Cancun",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20261209-bfc32790/"
+  },
+  {
+   "id": "eba0854973fe25c9cf63b202f3ec921c",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "TQO",
+   "destination_name": "Municipio de Tulum",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 1870.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-09T13:25:00-06:00",
+   "return_at": "",
+   "duration": 115,
+   "link": "https://www.aviasales.com/search/MEX0912TQO1?t=VB17968227001796833200000115NLUTQO_eba0854973fe25c9cf63b202f3ec921c_7885&search_date=06122026&expected_price_uuid=01a249c0-1967-8040-251e-0aa2087c9604&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=-216nzJ0h6SXambdQJsy1Q&expected_price_source=share&expected_price_currency=mxn&expected_price=1870",
+   "title": "Flight deals from Mexico City to Tulum",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-municipio-de-tulum-20261209-eba08549/"
   },
   {
    "id": "6e643e9f2b1c4808226cdcec553d05ab",

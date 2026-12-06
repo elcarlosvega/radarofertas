@@ -1,6 +1,6 @@
 {
- "generated_at": 1796522643.7561402,
- "generated_at_str": "05/12/2026 20:04",
+ "generated_at": 1796526243.38534,
+ "generated_at_str": "05/12/2026 21:04",
  "origins": [
   "MEX",
   "GDL",
@@ -110,24 +110,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270206-11962886/"
   },
   {
-   "id": "6976d6a759a7e8f0a36aee1ad26013ce",
+   "id": "ed773456e52402dca3ac1d1ce5084950",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "MIA",
-   "destination_name": "Miami",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "destination": "PTY",
+   "destination_name": "Ciudad de Panamá",
+   "airline": "AM",
+   "airline_title": "Aeromexico",
+   "logo": "https://pics.avs.io/600/106/AM.png",
    "logo_tipo": "",
-   "price": 2175.0,
+   "price": 4316.0,
    "currency": "MXN",
-   "departure_at": "2027-01-17T09:45:00-06:00",
+   "departure_at": "2027-01-01T08:35:00-06:00",
    "return_at": "",
-   "duration": 183,
-   "link": "https://www.aviasales.com/search/MEX1701MIA1?t=Y418001791001800193680000183MEXMIA_6976d6a759a7e8f0a36aee1ad26013ce_9170&search_date=05122026&expected_price_uuid=01a2488c-287e-8040-a337-75d8b91d7c14&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Zwsn7JqY9wzFg-Qh9fao2w&expected_price_source=share&expected_price_currency=mxn&expected_price=2175",
-   "title": "Flight deals from Mexico City to Miami",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-miami-20270117-6976d6a7/"
+   "duration": 238,
+   "link": "https://www.aviasales.com/search/MEX0101PTY1?t=AM17987925001798810380000238MEXPTY_ed773456e52402dca3ac1d1ce5084950_18201&search_date=06122026&expected_price_uuid=01a2490d-2861-8030-6cfc-c9c11eaae8c9&static_fare_key=TY%7CP1%7CH0%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=pkzsQSE3Jow8Sas8ih2Dkg&expected_price_source=share&expected_price_currency=mxn&expected_price=4316",
+   "title": "Flight deals from Mexico City to Panama City",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ciudad-de-panama-20270101-ed773456/"
   },
   {
    "id": "11b9754eaafac919480a589f81eaa626",

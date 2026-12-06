@@ -1,6 +1,6 @@
 {
- "generated_at": 1796519043.666979,
- "generated_at_str": "05/12/2026 19:04",
+ "generated_at": 1796522643.7561402,
+ "generated_at_str": "05/12/2026 20:04",
  "origins": [
   "MEX",
   "GDL",
@@ -70,6 +70,26 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-merida-20270203-38c67c6d/"
   },
   {
+   "id": "4ccde5bea674627c4a1150a1fbd31cc5",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "TQO",
+   "destination_name": "Municipio de Tulum",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 1107.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-26T13:55:00-06:00",
+   "return_at": "",
+   "duration": 115,
+   "link": "https://www.aviasales.com/search/MEX2601TQO1?t=VB18009717001800982200000115NLUTQO_4ccde5bea674627c4a1150a1fbd31cc5_4668&search_date=06122026&expected_price_uuid=01a248dd-5e38-8030-a388-66caea0aaa27&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=sAY3t1oifAp6xDds6uSj2g&expected_price_source=share&expected_price_currency=mxn&expected_price=1107",
+   "title": "Flight deals from Mexico City to Tulum",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-municipio-de-tulum-20270126-4ccde5be/"
+  },
+  {
    "id": "119628861b75da3cb8b76baa4cd37db3",
    "kind": "flight",
    "origin": "MEX",
@@ -110,7 +130,7 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-miami-20270117-6976d6a7/"
   },
   {
-   "id": "c25b3aa205e7dd66d4d9b5c0e7350a9f",
+   "id": "11b9754eaafac919480a589f81eaa626",
    "kind": "flight",
    "origin": "MTY",
    "origin_name": "Monterrey",
@@ -120,14 +140,14 @@
    "airline_title": "Viva Aerobus",
    "logo": "https://pics.avs.io/600/310/VB.png",
    "logo_tipo": "lockup",
-   "price": 4131.0,
+   "price": 4329.0,
    "currency": "MXN",
-   "departure_at": "2026-12-15T06:05:00-06:00",
+   "departure_at": "2026-12-16T16:10:00-06:00",
    "return_at": "",
    "duration": 90,
-   "link": "https://www.aviasales.com/search/MTY1512HOU1?t=VB17973147001797320100000090MTYIAH_c25b3aa205e7dd66d4d9b5c0e7350a9f_17422&search_date=05122026&expected_price_uuid=01a247cb-e0e5-8030-a26a-0b613b4778da&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=OE0l88PTSP4IrnRq_ri0Sw&expected_price_source=share&expected_price_currency=mxn&expected_price=4131",
+   "link": "https://www.aviasales.com/search/MTY1612HOU1?t=VB17974374001797442800000090MTYIAH_11b9754eaafac919480a589f81eaa626_18256&search_date=06122026&expected_price_uuid=01a248b4-9f44-8030-e174-88b2ee1fcad9&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=ye5iXS3b2gnHPUe1m5nHmA&expected_price_source=share&expected_price_currency=mxn&expected_price=4329",
    "title": "Flight deals from Monterrey to Houston",
-   "micro": "/oferta/vuelos/vuelo-monterrey-houston-20261215-c25b3aa2/"
+   "micro": "/oferta/vuelos/vuelo-monterrey-houston-20261216-11b9754e/"
   },
   {
    "id": "55603d567e7d2da0d307ad65ac764cc1",
@@ -150,26 +170,6 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-santiago-de-chile-20261225-55603d56/"
   },
   {
-   "id": "5861319ecd2e2da6121c0bcd6d184a8b",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "RAK",
-   "destination_name": "Marrakesh",
-   "airline": "AF",
-   "airline_title": "Air France",
-   "logo": "https://pics.avs.io/600/150/AF.png",
-   "logo_tipo": "",
-   "price": 13021.0,
-   "currency": "MXN",
-   "departure_at": "2027-03-08T23:05:00-06:00",
-   "return_at": "",
-   "duration": 970,
-   "link": "https://www.aviasales.com/search/MEX0803RAK1?t=AF18045471001804626900000970MEXCDGRAK_5861319ecd2e2da6121c0bcd6d184a8b_54909&search_date=05122026&expected_price_uuid=01a2476b-d0a6-8030-a47e-2446065eb67b&static_fare_key=TY%7CP1%7CH0%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=coafTOzEZzA3Wm8ZVN3xNg&expected_price_source=share&expected_price_currency=mxn&expected_price=13021",
-   "title": "Flight deals from Mexico City to Marrakech",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-marrakesh-20270308-5861319e/"
-  },
-  {
    "id": "80d956deb8202a4232d0b382dca7e8ab",
    "kind": "flight",
    "origin": "MEX",
@@ -190,7 +190,7 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-seul-20270108-80d956de/"
   },
   {
-   "id": "4e2e57c3dc88d417e770d8db0d58c5c9",
+   "id": "15dc12f08a31add98a0352eb323c432a",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -202,12 +202,12 @@
    "logo_tipo": "",
    "price": 17040.0,
    "currency": "MXN",
-   "departure_at": "2027-06-04T17:05:00-05:00",
+   "departure_at": "2027-05-09T16:55:00-05:00",
    "return_at": "",
-   "duration": 1000,
-   "link": "https://www.aviasales.com/search/MEX0406IST1?t=AM18121287001812221100001000MEXCDGIST_4e2e57c3dc88d417e770d8db0d58c5c9_71859&search_date=05122026&expected_price_uuid=01a247a7-54db-8031-25c6-44a69822cd10&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=cuVn0LUpwj5omx2lp4u3Cg&expected_price_source=share&expected_price_currency=mxn&expected_price=17040",
+   "duration": 1010,
+   "link": "https://www.aviasales.com/search/MEX0905IST1?t=AM18098817001809974700001010MEXCDGIST_15dc12f08a31add98a0352eb323c432a_71859&search_date=05122026&expected_price_uuid=01a24885-162b-8031-2eca-3601735fdba8&static_fare_key=TY%7CP0%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=TllNt1CgO1rwMKeYG3n3mQ&expected_price_source=share&expected_price_currency=mxn&expected_price=17040",
    "title": "Flight deals from Mexico City to Istanbul",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270604-4e2e57c3/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270509-15dc12f0/"
   }
  ]
 }

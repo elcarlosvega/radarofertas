@@ -1,6 +1,6 @@
 {
- "generated_at": 1796551443.9196334,
- "generated_at_str": "06/12/2026 04:04",
+ "generated_at": 1796555045.043979,
+ "generated_at_str": "06/12/2026 05:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,6 +9,26 @@
   "VER"
  ],
  "deals": [
+  {
+   "id": "cd9d56e2a1720606686246b4162ba9f8",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "CUN",
+   "destination_name": "Cancún",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 1299.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-09T06:30:00-06:00",
+   "return_at": "",
+   "duration": 137,
+   "link": "https://www.aviasales.com/search/MEX0912CUN1?t=Y417967978001796809620000137TLCCUN_cd9d56e2a1720606686246b4162ba9f8_5450&search_date=06122026&expected_price_uuid=01a24acf-5a1d-8030-af0c-cfebd323a365&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8FwYJhLgYiEPhPpOODB-Mw&expected_price_source=share&expected_price_currency=mxn&expected_price=1299",
+   "title": "Flight deals from Mexico City to Cancun",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20261209-cd9d56e2/"
+  },
   {
    "id": "724520b6349cadb4b4acc7793c9461f2",
    "kind": "flight",
@@ -28,26 +48,6 @@
    "link": "https://www.aviasales.com/search/MEX1902TQO1?t=VB18030432001803053700000115NLUTQO_724520b6349cadb4b4acc7793c9461f2_5899&search_date=06122026&expected_price_uuid=01a24a84-bbe4-8031-6f62-c429db4ad2ec&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=ntlZSpXOee2OtbZhxo9XZA&expected_price_source=share&expected_price_currency=mxn&expected_price=1406",
    "title": "Flight deals from Mexico City to Tulum",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-municipio-de-tulum-20270219-724520b6/"
-  },
-  {
-   "id": "18def67f97e4a363be538b21a339d7c0",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "CUN",
-   "destination_name": "Cancún",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 1601.0,
-   "currency": "MXN",
-   "departure_at": "2026-12-09T20:25:00-06:00",
-   "return_at": "",
-   "duration": 130,
-   "link": "https://www.aviasales.com/search/MEX0912CUN1?t=VB17968479001796859300000130NLUCUN_18def67f97e4a363be538b21a339d7c0_6752&search_date=06122026&expected_price_uuid=01a24a6c-2484-8040-236d-e47bed83b14b&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=Vr_uD2BiDRNQPfl-6eUFlw&expected_price_source=share&expected_price_currency=mxn&expected_price=1601",
-   "title": "Flight deals from Mexico City to Cancun",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20261209-18def67f/"
   },
   {
    "id": "a22fd9f79cdf5fcb99c167f943c18b70",

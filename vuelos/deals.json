@@ -1,6 +1,6 @@
 {
- "generated_at": 1796562244.4295998,
- "generated_at_str": "06/12/2026 07:04",
+ "generated_at": 1796565844.6076887,
+ "generated_at_str": "06/12/2026 08:04",
  "origins": [
   "MEX",
   "GDL",
@@ -70,6 +70,26 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-mexicali-20270604-a22fd9f7/"
   },
   {
+   "id": "b702ae52a7677d9a0378a4b82cadb47b",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "GUA",
+   "destination_name": "Guatemala",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 4292.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-11T18:55:00-06:00",
+   "return_at": "",
+   "duration": 114,
+   "link": "https://www.aviasales.com/search/MEX1101GUA1?t=Y417996937001799700540000114MEXGUA_b702ae52a7677d9a0378a4b82cadb47b_18005&search_date=06122026&expected_price_uuid=01a24af4-ae69-8030-2e47-acdb7d7b55aa&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH1%7CR0%7CTBC1&itinerary_key=cK71aofVtl7V8UW2Xwg63A&expected_price_source=share&expected_price_currency=mxn&expected_price=4292",
+   "title": "Flight deals from Mexico City to Guatemala City",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guatemala-20270111-b702ae52/"
+  },
+  {
    "id": "11b9754eaafac919480a589f81eaa626",
    "kind": "flight",
    "origin": "MTY",
@@ -110,26 +130,6 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-punta-cana-20270507-cb4a4b97/"
   },
   {
-   "id": "1a27fab0878a58d9407b61b5baea83a3",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "SAO",
-   "destination_name": "São Paulo",
-   "airline": "AM",
-   "airline_title": "Aeromexico",
-   "logo": "https://pics.avs.io/600/106/AM.png",
-   "logo_tipo": "",
-   "price": 6361.0,
-   "currency": "MXN",
-   "departure_at": "2026-12-24T20:55:00-06:00",
-   "return_at": "",
-   "duration": 585,
-   "link": "https://www.aviasales.com/search/MEX2412SAO1?t=AM17981457001798191600000585MEXGRU_1a27fab0878a58d9407b61b5baea83a3_26826&search_date=06122026&expected_price_uuid=01a249ea-7d7b-8040-27c4-d3edd780ee1e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7LuUv1LWRrBG7RJI9LaR6w&expected_price_source=share&expected_price_currency=mxn&expected_price=6361",
-   "title": "Flight deals from Mexico City to Sao Paulo",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-sao-paulo-20261224-1a27fab0/"
-  },
-  {
    "id": "37c2c62cf1106846e36dbf92a134eaf6",
    "kind": "flight",
    "origin": "MEX",
@@ -148,26 +148,6 @@
    "link": "https://www.aviasales.com/search/MEX2101MAD1?t=BA18005433001800636900001140MEXMIALHRMAD_37c2c62cf1106846e36dbf92a134eaf6_37775&search_date=06122026&expected_price_uuid=01a24a90-196c-8031-6081-e3de84e2d3b4&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=7Xv_ghem0GOH8N1MuDr0NQ&expected_price_source=share&expected_price_currency=mxn&expected_price=9004",
    "title": "Flight deals from Mexico City to Madrid",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ciudad-de-madrid-20270121-37c2c62c/"
-  },
-  {
-   "id": "42426d761bdac5057ebca7044532be37",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "IST",
-   "destination_name": "Estambul",
-   "airline": "AM",
-   "airline_title": "Aeromexico",
-   "logo": "https://pics.avs.io/600/106/AM.png",
-   "logo_tipo": "",
-   "price": 10832.0,
-   "currency": "MXN",
-   "departure_at": "2026-12-31T17:45:00-06:00",
-   "return_at": "",
-   "duration": 1105,
-   "link": "https://www.aviasales.com/search/MEX3112IST1?t=AM17987391001798837800001105MEXMADSAW_42426d761bdac5057ebca7044532be37_45680&search_date=06122026&expected_price_uuid=01a24a1d-276c-8040-626f-2fed529a6cd7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KkzD24X5oWtkscifBCXUHg&expected_price_source=share&expected_price_currency=mxn&expected_price=10832",
-   "title": "Flight deals from Mexico City to Istanbul",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20261231-42426d76/"
   },
   {
    "id": "25a1cba42294cae685da8204b0330651",

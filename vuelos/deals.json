@@ -1,6 +1,6 @@
 {
- "generated_at": 1796576643.5214233,
- "generated_at_str": "06/12/2026 11:04",
+ "generated_at": 1796580244.4733677,
+ "generated_at_str": "06/12/2026 12:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,6 +9,26 @@
   "VER"
  ],
  "deals": [
+  {
+   "id": "74e41bb67f2a506d79a9a8df1fd29698",
+   "kind": "flight",
+   "origin": "GDL",
+   "origin_name": "Guadalajara",
+   "destination": "CUN",
+   "destination_name": "Cancún",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 1675.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-16T11:50:00-06:00",
+   "return_at": "",
+   "duration": 161,
+   "link": "https://www.aviasales.com/search/GDL1612CUN1?t=Y417974218001797435060000161GDLCUN_74e41bb67f2a506d79a9a8df1fd29698_7027&search_date=06122026&expected_price_uuid=01a24c36-b4c0-8031-2b4d-cef25a85f788&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LFmwC-J3M6GXR2u4LGiWdA&expected_price_source=share&expected_price_currency=mxn&expected_price=1675",
+   "title": "Flight deals from Guadalajara to Cancun",
+   "micro": "/oferta/vuelos/vuelo-guadalajara-cancun-20261216-74e41bb6/"
+  },
   {
    "id": "dd648aaf81282e34070d2f2756ffcb8d",
    "kind": "flight",

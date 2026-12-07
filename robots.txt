@@ -37,9 +37,6 @@ Disallow: /
 User-agent: Amazonbot
 Disallow: /
 
-User-agent: PerplexityBot
-Disallow: /
-
 User-agent: YouBot
 Disallow: /
 
@@ -64,7 +61,13 @@ Disallow: /
 User-agent: Scrapy
 Disallow: /
 
-# --- Todos los demas (Googlebot, Bingbot, DuckDuckBot...): adelante ---
+# --- Buscadores con respuestas de IA que CITAN y enlazan la fuente ---
+# PerplexityBot se desbloqueo el 30-nov-2026: los asistentes de IA son el
+# canal #1 de trafico del sitio (GA4, noviembre) y Perplexity enlaza a la
+# ficha. OAI-SearchBot / ChatGPT-User nunca estuvieron bloqueados. El
+# entrenamiento de modelos sigue prohibido arriba.
+
+# --- Todos los demas (Googlebot, Bingbot, DuckDuckBot, PerplexityBot...): adelante ---
 User-agent: *
 Allow: /
 

@@ -35,5 +35,18 @@ p{font-size:.92rem;color:var(--mut);line-height:1.6;margin-bottom:22px}
     <a href="/coppel/">Coppel</a><a href="/liverpool/">Liverpool</a><a href="/palacio/">Palacio</a><a href="/amazon/">Amazon</a><a href="/costco/">Costco</a><a href="/mercadolibre/">MeLi</a><a href="/vuelos/">Vuelos</a>
   </div>
 </div>
+<script>
+/* Enlace viejo a una ficha (/oferta/<tienda>/...): la oferta ya termino y su
+   pagina se borro. En vez de dejar al visitante aqui, lo mandamos a las
+   ofertas vivas de esa tienda (30-nov-2026). Google sigue viendo el 404. */
+(function(){
+  var m = location.pathname.match(/^\/oferta\/(palacio|amazon|costco|mercadolibre|coppel|liverpool|elektra|vuelos)\//);
+  if (!m) return;
+  var t = m[1], dest = (t === 'elektra') ? '/ofertas/' : '/' + t + '/';
+  var p = document.querySelector('.box p');
+  if (p) p.textContent = 'Esa oferta ya terminó. Te llevamos a las ofertas vivas de hoy…';
+  setTimeout(function(){ location.replace(dest); }, 2500);
+})();
+</script>
 </body>
 </html>

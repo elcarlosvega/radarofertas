@@ -1,6 +1,6 @@
 {
- "generated_at": 1796627042.404683,
- "generated_at_str": "07/12/2026 01:04",
+ "generated_at": 1796630642.833802,
+ "generated_at_str": "07/12/2026 02:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,6 +9,26 @@
   "VER"
  ],
  "deals": [
+  {
+   "id": "ec15f6eea8ba214576d3d99d2897c6be",
+   "kind": "flight",
+   "origin": "GDL",
+   "origin_name": "Guadalajara",
+   "destination": "MEX",
+   "destination_name": "Ciudad de México",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 833.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-17T05:33:00-06:00",
+   "return_at": "",
+   "duration": 82,
+   "link": "https://www.aviasales.com/search/GDL1712MEX1?t=Y417974855801797490500000082GDLMEX_ec15f6eea8ba214576d3d99d2897c6be_3488&search_date=07122026&expected_price_uuid=01a24f44-8a2c-8030-6c6a-1e48ef7a283d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kfI_pPfsLeLydpVtonpbRA&expected_price_source=share&expected_price_currency=mxn&expected_price=833",
+   "title": "Flight deals from Guadalajara to Mexico City",
+   "micro": "/oferta/vuelos/vuelo-guadalajara-ciudad-de-mexico-20261217-ec15f6ee/"
+  },
   {
    "id": "15e6509b87fe5650863faa666c82591b",
    "kind": "flight",
@@ -168,6 +188,26 @@
    "link": "https://www.aviasales.com/search/MEX2412SAO1?t=AM17981457001798191600000585MEXGRU_1a27fab0878a58d9407b61b5baea83a3_26297&search_date=07122026&expected_price_uuid=01a24ecd-ca6b-8040-a2eb-ef0920dc3a4f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7LuUv1LWRrBG7RJI9LaR6w&expected_price_source=share&expected_price_currency=mxn&expected_price=6280",
    "title": "Flight deals from Mexico City to Sao Paulo",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-sao-paulo-20261224-1a27fab0/"
+  },
+  {
+   "id": "2e50387b1b9ee91b7188338d0820143e",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "MAD",
+   "destination_name": "Ciudad de Madrid",
+   "airline": "IB",
+   "airline_title": "Iberia",
+   "logo": "https://pics.avs.io/600/150/IB.png",
+   "logo_tipo": "",
+   "price": 9130.0,
+   "currency": "MXN",
+   "departure_at": "2027-11-18T00:05:00-06:00",
+   "return_at": "",
+   "duration": 605,
+   "link": "https://www.aviasales.com/search/MEX1811MAD1?t=IB18264963001826557800000605MEXMAD_2e50387b1b9ee91b7188338d0820143e_38235&search_date=07122026&expected_price_uuid=01a24f38-5aff-8030-a419-aa1878a7e60e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=F8wMiwVwZOiH3800EVSKPw&expected_price_source=share&expected_price_currency=mxn&expected_price=9130",
+   "title": "Flight deals from Mexico City to Madrid",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ciudad-de-madrid-20271118-2e50387b/"
   },
   {
    "id": "3b15d5a5669e8ded24eaac94d8bf157f",

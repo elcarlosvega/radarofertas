@@ -1,6 +1,6 @@
 {
- "generated_at": 1796688243.7675333,
- "generated_at_str": "07/12/2026 18:04",
+ "generated_at": 1796691843.7429411,
+ "generated_at_str": "07/12/2026 19:04",
  "origins": [
   "MEX",
   "GDL",
@@ -48,26 +48,6 @@
    "link": "https://www.aviasales.com/search/MEX1512CUN1?t=VB17973148201797326400000133TLCCUN_290a864a5b4606347976967e2f5dba5d_6781&search_date=07122026&expected_price_uuid=01a2521b-fe11-8030-23f0-365a2bef00cd&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=bAMToV7aNwVYKT_lelbaGg&expected_price_source=share&expected_price_currency=mxn&expected_price=1615",
    "title": "Flight deals from Mexico City to Cancun",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20261215-290a864a/"
-  },
-  {
-   "id": "d1a8fed77c1d36b9728c9f2eb3da4eff",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "ORL",
-   "destination_name": "Orlando",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
-   "logo_tipo": "",
-   "price": 2855.0,
-   "currency": "MXN",
-   "departure_at": "2026-12-17T11:10:00-06:00",
-   "return_at": "",
-   "duration": 188,
-   "link": "https://www.aviasales.com/search/MEX1712ORL1?t=Y417975058001797520680000188MEXMCO_d1a8fed77c1d36b9728c9f2eb3da4eff_11989&search_date=07122026&expected_price_uuid=01a251cd-97fe-8030-2465-e1a1557fa95f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FkfFJ5XhHehfhmfMRfuiIw&expected_price_source=share&expected_price_currency=mxn&expected_price=2855",
-   "title": "Flight deals from Mexico City to Orlando",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-orlando-20261217-d1a8fed7/"
   },
   {
    "id": "aef023f9ed058659c0b1f02197c7c30d",
@@ -208,6 +188,26 @@
    "link": "https://www.aviasales.com/search/MEX2412HAV1?t=VB17980923001798108500000210NLUHAV_2cd6ffce0f4666398c0f817f8046cc39_37937&search_date=07122026&expected_price_uuid=01a25223-d0f1-8030-281c-6e58376af909&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=ji0KJsA1MazZ4LNt_FRqfQ&expected_price_source=share&expected_price_currency=mxn&expected_price=9033",
    "title": "Flight deals from Mexico City to Havana",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-habana-20261224-2cd6ffce/"
+  },
+  {
+   "id": "0f92bf24ac835727933cc918104b8fcb",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "MVD",
+   "destination_name": "Montevideo",
+   "airline": "LA",
+   "airline_title": "LATAM Airlines Group",
+   "logo": "https://pics.avs.io/600/150/LA.png",
+   "logo_tipo": "",
+   "price": 10111.0,
+   "currency": "MXN",
+   "departure_at": "2027-03-09T19:50:00-06:00",
+   "return_at": "",
+   "duration": 723,
+   "link": "https://www.aviasales.com/search/MEX0903MVD1?t=LA18046218001804675980000723MEXSCLMVD_0f92bf24ac835727933cc918104b8fcb_42465&search_date=07122026&expected_price_uuid=01a251ee-307d-8030-eb6a-f5c7aa337624&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=XrxJXlycyQk__LVca1TpKQ&expected_price_source=share&expected_price_currency=mxn&expected_price=10111",
+   "title": "Flight deals from Mexico City to Montevideo",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-montevideo-20270309-0f92bf24/"
   },
   {
    "id": "d0cd37c42231a2cec51f2046a2df89c9",

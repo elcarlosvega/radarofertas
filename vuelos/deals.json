@@ -1,6 +1,6 @@
 {
- "generated_at": 1796774644.4987655,
- "generated_at_str": "08/12/2026 18:04",
+ "generated_at": 1796778243.7442229,
+ "generated_at_str": "08/12/2026 19:04",
  "origins": [
   "MEX",
   "GDL",
@@ -128,6 +128,26 @@
    "link": "https://www.aviasales.com/search/MEX1003BOG1?t=DM18046983001804756800000915NLUSDQBOG_4b654417b2c4baed836ecfb0aca4b900_18757&search_date=08122026&expected_price_uuid=01a25800-6ea0-8031-6e6c-771d1f08d611&static_fare_key=TY%7CP0%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=4ir9kK_QrnXq1UcZxBGung&expected_price_source=share&expected_price_currency=mxn&expected_price=4500",
    "title": "Flight deals from Mexico City to Bogota",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-bogota-20270310-4b654417/"
+  },
+  {
+   "id": "6f297a86163c2a5bda5763678295c5fa",
+   "kind": "flight",
+   "origin": "GDL",
+   "origin_name": "Guadalajara",
+   "destination": "SLC",
+   "destination_name": "Salt Lake City",
+   "airline": "AM",
+   "airline_title": "Aeromexico",
+   "logo": "https://pics.avs.io/600/106/AM.png",
+   "logo_tipo": "",
+   "price": 5774.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-19T05:46:00-06:00",
+   "return_at": "",
+   "duration": 521,
+   "link": "https://www.aviasales.com/search/GDL1912SLC1?t=AM17976591601797686820000521GDLMEXSLC_6f297a86163c2a5bda5763678295c5fa_24049&search_date=09122026&expected_price_uuid=01a25835-8251-8030-2a02-c9a66446affa&static_fare_key=TY%7CP0%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=YvvEGsEzkrswb90JRbCsEw&expected_price_source=share&expected_price_currency=mxn&expected_price=5774",
+   "title": "Flight deals from Guadalajara to Salt Lake City",
+   "micro": "/oferta/vuelos/vuelo-guadalajara-salt-lake-city-20261219-6f297a86/"
   },
   {
    "id": "3dc9768407f1d8470aa584944cfc67ba",

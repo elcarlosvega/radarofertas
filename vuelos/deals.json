@@ -1,6 +1,6 @@
 {
- "generated_at": 1796864643.3847995,
- "generated_at_str": "09/12/2026 19:04",
+ "generated_at": 1796868243.6400738,
+ "generated_at_str": "09/12/2026 20:04",
  "origins": [
   "MEX",
   "GDL",
@@ -50,24 +50,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270204-4534e884/"
   },
   {
-   "id": "cab9a7ef970ac2a3f4a7cc2e34ccfc1c",
+   "id": "16de1a4dc50677213f84be1647afb7cc",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "TQO",
-   "destination_name": "Municipio de Tulum",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
-   "logo_tipo": "",
-   "price": 1283.0,
+   "destination": "BOG",
+   "destination_name": "Bogotá",
+   "airline": "DM",
+   "airline_title": "Arajet",
+   "logo": "https://pics.avs.io/600/232/DM.png",
+   "logo_tipo": "lockup",
+   "price": 3633.0,
    "currency": "MXN",
-   "departure_at": "2026-12-14T06:33:00-06:00",
+   "departure_at": "2026-12-21T23:34:00-06:00",
    "return_at": "",
-   "duration": 457,
-   "link": "https://www.aviasales.com/search/MEX1412TQO1?t=Y417972299801797261000000457NLUGDLTQO_cab9a7ef970ac2a3f4a7cc2e34ccfc1c_5331&search_date=09122026&expected_price_uuid=01a25c4f-7c8f-8040-29e9-ca4796662c60&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZZHJk3V8DoOvO-r4WexaKw&expected_price_source=share&expected_price_currency=mxn&expected_price=1283",
-   "title": "Flight deals from Mexico City to Tulum",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-municipio-de-tulum-20261214-cab9a7ef/"
+   "duration": 526,
+   "link": "https://www.aviasales.com/search/MEX2112BOG1?t=DM17978960401797931200000526NLUSDQBOG_16de1a4dc50677213f84be1647afb7cc_15083&search_date=10122026&expected_price_uuid=01a25d5e-9c15-8040-601b-e8ad57e02d46&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KYddnMlHB2xP2qfHoLCYdw&expected_price_source=share&expected_price_currency=mxn&expected_price=3633",
+   "title": "Flight deals from Mexico City to Bogota",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-bogota-20261221-16de1a4d/"
   },
   {
    "id": "b0ab70d7cec93c73e68e9a910e3ae85a",
@@ -130,26 +130,6 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-habana-20270101-d2045be4/"
   },
   {
-   "id": "296852411514164d42af5c231f0eb4ea",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "RIO",
-   "destination_name": "Río de Janeiro",
-   "airline": "DM",
-   "airline_title": "Arajet",
-   "logo": "https://pics.avs.io/600/232/DM.png",
-   "logo_tipo": "lockup",
-   "price": 6683.0,
-   "currency": "MXN",
-   "departure_at": "2027-03-09T23:36:00-06:00",
-   "return_at": "",
-   "duration": 1744,
-   "link": "https://www.aviasales.com/search/MEX0903RIO1?t=DM18046353601804750800001744NLUPUJGRUGIG_296852411514164d42af5c231f0eb4ea_27778&search_date=09122026&expected_price_uuid=01a25c58-0f38-8030-2bf6-b39f921f0881&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=h_j4obJfmeTHLj0zduF3uw&expected_price_source=share&expected_price_currency=mxn&expected_price=6683",
-   "title": "Flight deals from Mexico City to Rio de Janeiro",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-rio-de-janeiro-20270309-29685241/"
-  },
-  {
    "id": "9526b09efced8ef9ecc04e6c6c753aa5",
    "kind": "flight",
    "origin": "MEX",
@@ -208,6 +188,26 @@
    "link": "https://www.aviasales.com/search/MTY0301SEL1?t=AC17990010001799259900003415MTYCUNYOWYYZICN_3899b1f025718c5f20cbb9f631a9ec97_73470&search_date=09122026&expected_price_uuid=01a25d1e-c329-8030-ecbb-b013677b99ce&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eELSZA5h5lvJTg1lZUZFzw&expected_price_source=share&expected_price_currency=mxn&expected_price=17677",
    "title": "Flight deals from Monterrey to Seoul",
    "micro": "/oferta/vuelos/vuelo-monterrey-seul-20270103-3899b1f0/"
+  },
+  {
+   "id": "ab3dada87b0501e78a89f7117ca131fe",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "IST",
+   "destination_name": "Estambul",
+   "airline": "TK",
+   "airline_title": "Turkish Airlines",
+   "logo": "https://pics.avs.io/600/150/TK.png",
+   "logo_tipo": "",
+   "price": 24581.0,
+   "currency": "MXN",
+   "departure_at": "2027-03-31T09:00:00-06:00",
+   "return_at": "",
+   "duration": 975,
+   "link": "https://www.aviasales.com/search/MEX3103IST1?t=TK18064836001806574500000975MEXIST_ab3dada87b0501e78a89f7117ca131fe_102153&search_date=09122026&expected_price_uuid=01a25d2e-da88-8030-ef0e-1775e88405ad&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-EQh7Eltri_ihzb-B1PESQ&expected_price_source=share&expected_price_currency=mxn&expected_price=24581",
+   "title": "Flight deals from Mexico City to Istanbul",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270331-ab3dada8/"
   }
  ]
 }

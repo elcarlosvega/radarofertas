@@ -1,6 +1,6 @@
 {
- "generated_at": 1796857443.1994424,
- "generated_at_str": "09/12/2026 17:04",
+ "generated_at": 1796861046.1911116,
+ "generated_at_str": "09/12/2026 18:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,6 +9,26 @@
   "VER"
  ],
  "deals": [
+  {
+   "id": "e278171bacaba75c099d5596370af503",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "MTY",
+   "destination_name": "Monterrey",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 669.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-14T18:30:00-06:00",
+   "return_at": "",
+   "duration": 94,
+   "link": "https://www.aviasales.com/search/MEX1401MTY1?t=Y417999514001799957040000094TLCMTY_e278171bacaba75c099d5596370af503_2780&search_date=09122026&expected_price_uuid=01a25d1a-5560-8030-e241-bd5d64167a54&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=vthz8f0f50PAbCkrRFkEQA&expected_price_source=share&expected_price_currency=mxn&expected_price=669",
+   "title": "Flight deals from Mexico City to Monterrey",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-monterrey-20270114-e278171b/"
+  },
   {
    "id": "1bc455390e4715fb5b37477066e4f0e6",
    "kind": "flight",
@@ -130,26 +150,6 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-rio-de-janeiro-20270309-29685241/"
   },
   {
-   "id": "9526b09efced8ef9ecc04e6c6c753aa5",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "MAD",
-   "destination_name": "Ciudad de Madrid",
-   "airline": "AM",
-   "airline_title": "Aeromexico",
-   "logo": "https://pics.avs.io/600/106/AM.png",
-   "logo_tipo": "",
-   "price": 6873.0,
-   "currency": "MXN",
-   "departure_at": "2026-12-30T17:45:00-06:00",
-   "return_at": "",
-   "duration": 645,
-   "link": "https://www.aviasales.com/search/MEX3012MAD1?t=AM17986527001798716600000645MEXMAD_9526b09efced8ef9ecc04e6c6c753aa5_28561&search_date=09122026&expected_price_uuid=01a25c87-0782-8040-204d-189324822f18&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=I5kxlynQWr6CDxRkctp7SA&expected_price_source=share&expected_price_currency=mxn&expected_price=6873",
-   "title": "Flight deals from Mexico City to Madrid",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ciudad-de-madrid-20261230-9526b09e/"
-  },
-  {
    "id": "cde769fefc12d95bd0ae8110113d40a7",
    "kind": "flight",
    "origin": "MEX",
@@ -168,6 +168,26 @@
    "link": "https://www.aviasales.com/search/MEX2601CCS1?t=CM18009264001800965220000527MEXPTYCCS_cde769fefc12d95bd0ae8110113d40a7_31298&search_date=09122026&expected_price_uuid=01a25c60-c439-8040-aef1-ec2d9508bfd2&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=_edtiIcvtv-HUgypn3IKjg&expected_price_source=share&expected_price_currency=mxn&expected_price=7530",
    "title": "Flight deals from Mexico City to Caracas",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-caracas-20270126-cde769fe/"
+  },
+  {
+   "id": "3899b1f025718c5f20cbb9f631a9ec97",
+   "kind": "flight",
+   "origin": "MTY",
+   "origin_name": "Monterrey",
+   "destination": "SEL",
+   "destination_name": "Seúl",
+   "airline": "AC",
+   "airline_title": "Air Canada",
+   "logo": "https://pics.avs.io/600/78/AC.png",
+   "logo_tipo": "",
+   "price": 17677.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-03T18:30:00-06:00",
+   "return_at": "",
+   "duration": 3415,
+   "link": "https://www.aviasales.com/search/MTY0301SEL1?t=AC17990010001799259900003415MTYCUNYOWYYZICN_3899b1f025718c5f20cbb9f631a9ec97_73470&search_date=09122026&expected_price_uuid=01a25d1e-c329-8030-ecbb-b013677b99ce&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eELSZA5h5lvJTg1lZUZFzw&expected_price_source=share&expected_price_currency=mxn&expected_price=17677",
+   "title": "Flight deals from Monterrey to Seoul",
+   "micro": "/oferta/vuelos/vuelo-monterrey-seul-20270103-3899b1f0/"
   },
   {
    "id": "3b1296126a5401d1122ad7053a19b77d",

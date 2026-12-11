@@ -54,10 +54,10 @@
    "micro_pages": 30
   },
   "elektra": {
-   "last_attempt": 1796961842.3408737,
+   "last_attempt": 1796965441.3989022,
    "items": 0,
    "status": "down",
-   "reason": "The read operation timed out",
+   "reason": "HTTP Error 403: Forbidden",
    "host": "pc",
    "last_complete_sweep": 1790053442.3631513,
    "micro_pages": 9
@@ -72,5 +72,5 @@
    "host": "pc"
   }
  },
- "updated_at": 1796965592.351826
+ "updated_at": 1796965626.6203136
 }

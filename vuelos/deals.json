@@ -1,6 +1,6 @@
 {
- "generated_at": 1796943843.0646925,
- "generated_at_str": "10/12/2026 17:04",
+ "generated_at": 1796947443.581091,
+ "generated_at_str": "10/12/2026 18:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,6 +9,26 @@
   "VER"
  ],
  "deals": [
+  {
+   "id": "74127edf9fe401faf79757d561bd89a5",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "OAX",
+   "destination_name": "Oaxaca de Juárez",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 1262.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-15T18:54:00-06:00",
+   "return_at": "",
+   "duration": 68,
+   "link": "https://www.aviasales.com/search/MEX1512OAX1?t=VB17973608401797364920000068NLUOAX_74127edf9fe401faf79757d561bd89a5_5196&search_date=10122026&expected_price_uuid=01a26232-419c-8040-6db4-fb1e755ff82f&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=gbNcgTAB5mV20RCb8mRp9w&expected_price_source=share&expected_price_currency=mxn&expected_price=1262",
+   "title": "Flight deals from Mexico City to Oaxaca",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-oaxaca-de-juarez-20261215-74127edf/"
+  },
   {
    "id": "a5147cbf3ae8016ef61b6abc9636a614",
    "kind": "flight",
@@ -30,26 +50,6 @@
    "micro": "/oferta/vuelos/vuelo-guadalajara-merida-20270110-a5147cbf/"
   },
   {
-   "id": "8e476b3e3b650587d9ed724044862bab",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "PXM",
-   "destination_name": "Puerto Escondido",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 1537.0,
-   "currency": "MXN",
-   "departure_at": "2026-12-14T15:17:00-06:00",
-   "return_at": "",
-   "duration": 74,
-   "link": "https://www.aviasales.com/search/MEX1412PXM1?t=VB17972614201797265860000074NLUPXM_8e476b3e3b650587d9ed724044862bab_6331&search_date=10122026&expected_price_uuid=01a2613f-f7e8-8040-2d3c-85286f9535f1&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=N5Gb6sVM4IGAGDf39FdjyQ&expected_price_source=share&expected_price_currency=mxn&expected_price=1537",
-   "title": "Flight deals from Mexico City to Puerto Escondido",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-puerto-escondido-20261214-8e476b3e/"
-  },
-  {
    "id": "cab9a7ef970ac2a3f4a7cc2e34ccfc1c",
    "kind": "flight",
    "origin": "MEX",
@@ -68,6 +68,26 @@
    "link": "https://www.aviasales.com/search/MEX1412TQO1?t=Y417972299801797261000000457NLUGDLTQO_cab9a7ef970ac2a3f4a7cc2e34ccfc1c_6426&search_date=10122026&expected_price_uuid=01a26140-0d9f-8040-6d96-cea841a1ce73&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZZHJk3V8DoOvO-r4WexaKw&expected_price_source=share&expected_price_currency=mxn&expected_price=1560",
    "title": "Flight deals from Mexico City to Tulum",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-municipio-de-tulum-20261214-cab9a7ef/"
+  },
+  {
+   "id": "9528ef2f6cd57c99dab45a13b6b56da4",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "CUN",
+   "destination_name": "Cancún",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 1802.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-09T06:17:00-06:00",
+   "return_at": "",
+   "duration": 133,
+   "link": "https://www.aviasales.com/search/MEX0901CUN1?t=VB17994754201799487000000133TLCCUN_9528ef2f6cd57c99dab45a13b6b56da4_7421&search_date=10122026&expected_price_uuid=01a26241-2ec3-8031-6088-66432a8667bf&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=wQHOrEQYvjk9bZfHdgS-Ew&expected_price_source=share&expected_price_currency=mxn&expected_price=1802",
+   "title": "Flight deals from Mexico City to Cancun",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270109-9528ef2f/"
   },
   {
    "id": "49c6000ce6877b346ec7a1c0aa8006af",
@@ -108,26 +128,6 @@
    "link": "https://www.aviasales.com/search/MEX3112MAD1?t=AM17987157001798779300000640MEXMAD_4d7d2fbe6af6a12c72841abea39c5927_28125&search_date=10122026&expected_price_uuid=01a261e3-b667-8040-2525-ca485c9f4963&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=M2sx8cPdEwIMjCHqB_aNvw&expected_price_source=share&expected_price_currency=mxn&expected_price=6829",
    "title": "Flight deals from Mexico City to Madrid",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ciudad-de-madrid-20261231-4d7d2fbe/"
-  },
-  {
-   "id": "e490353922bc820f985f35bc1063a632",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "BUE",
-   "destination_name": "Buenos Aires",
-   "airline": "DM",
-   "airline_title": "Arajet",
-   "logo": "https://pics.avs.io/600/232/DM.png",
-   "logo_tipo": "lockup",
-   "price": 6853.0,
-   "currency": "MXN",
-   "departure_at": "2027-06-06T06:30:00-05:00",
-   "return_at": "",
-   "duration": 1170,
-   "link": "https://www.aviasales.com/search/MEX0606BUE1?t=DM18122634001812344400001170TLCCUNPUJEZE_e490353922bc820f985f35bc1063a632_28222&search_date=10122026&expected_price_uuid=01a26207-75ae-8030-20ae-d4b4e52cc989&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VNkUILYNDc4-skS1rODmeg&expected_price_source=share&expected_price_currency=mxn&expected_price=6853",
-   "title": "Flight deals from Mexico City to Buenos Aires",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-buenos-aires-20270606-e4903539/"
   },
   {
    "id": "432a43407930e0fe87fcf5d2daa47464",

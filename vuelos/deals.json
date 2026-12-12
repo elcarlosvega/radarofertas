@@ -1,6 +1,6 @@
 {
- "generated_at": 1797084243.719188,
- "generated_at_str": "12/12/2026 08:04",
+ "generated_at": 1797087843.0151227,
+ "generated_at_str": "12/12/2026 09:04",
  "origins": [
   "MEX",
   "GDL",
@@ -25,7 +25,7 @@
    "departure_at": "2027-02-08T08:25:00-06:00",
    "return_at": "",
    "duration": 137,
-   "link": "https://www.aviasales.com/search/MEX0802CUN1?t=Y418020751001802086920000137TLCCUN_620b80b528c265c04f2dd5c637582bd6_3196&search_date=12122026&expected_price_uuid=01a26a81-eeee-8030-685f-84f08aa42243&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9tUdYUMRCx3WyeCWXQuYAw&expected_price_source=share&expected_price_currency=mxn&expected_price=764",
+   "link": "https://www.aviasales.com/search/MEX0802CUN1?t=Y418020751001802086920000137TLCCUN_620b80b528c265c04f2dd5c637582bd6_3196&search_date=12122026&expected_price_uuid=01a26aa4-7c9c-8030-ae6b-96a53309170f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9tUdYUMRCx3WyeCWXQuYAw&expected_price_source=share&expected_price_currency=mxn&expected_price=764",
    "title": "Flight deals from Mexico City to Cancun",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270208-620b80b5/"
   },
@@ -50,24 +50,24 @@
    "micro": "/oferta/vuelos/vuelo-monterrey-cancun-20261213-078a961c/"
   },
   {
-   "id": "0edd1705c3dd5289dcbed4b12b3b239e",
+   "id": "ed773456e52402dca3ac1d1ce5084950",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
    "destination": "PTY",
    "destination_name": "Ciudad de Panamá",
-   "airline": "CM",
-   "airline_title": "Copa Airlines",
-   "logo": "https://pics.avs.io/600/150/CM.png",
+   "airline": "AM",
+   "airline_title": "Aeromexico",
+   "logo": "https://pics.avs.io/600/106/AM.png",
    "logo_tipo": "",
-   "price": 4206.0,
+   "price": 3173.0,
    "currency": "MXN",
-   "departure_at": "2026-12-12T15:30:00-06:00",
+   "departure_at": "2027-01-01T08:35:00-06:00",
    "return_at": "",
-   "duration": 230,
-   "link": "https://www.aviasales.com/search/MEX1212PTY1?t=CM17970894001797106800000230MEXPTY_0edd1705c3dd5289dcbed4b12b3b239e_17602&search_date=12122026&expected_price_uuid=01a2693e-f5b3-8031-6999-31ac9656148c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=yVWjXDD7oWBP6LU_XFG4kw&expected_price_source=share&expected_price_currency=mxn&expected_price=4206",
+   "duration": 238,
+   "link": "https://www.aviasales.com/search/MEX0101PTY1?t=AM17987925001798810380000238MEXPTY_ed773456e52402dca3ac1d1ce5084950_13276&search_date=12122026&expected_price_uuid=01a26a5d-ffe0-8040-6d38-564fffcdcafe&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pkzsQSE3Jow8Sas8ih2Dkg&expected_price_source=share&expected_price_currency=mxn&expected_price=3173",
    "title": "Flight deals from Mexico City to Panama City",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ciudad-de-panama-20261212-0edd1705/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ciudad-de-panama-20270101-ed773456/"
   },
   {
    "id": "91929bfeda7caece78b86a381f550d2c",
@@ -130,24 +130,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-sao-paulo-20270301-df9e9c84/"
   },
   {
-   "id": "4f915bea4ad2b48de84796fc3a419dc3",
+   "id": "061a81f01baba23d450b9f86fb063363",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "BUE",
-   "destination_name": "Buenos Aires",
-   "airline": "LA",
-   "airline_title": "LATAM Airlines Group",
-   "logo": "https://pics.avs.io/600/150/LA.png",
+   "destination": "BEG",
+   "destination_name": "Belgrado",
+   "airline": "AM",
+   "airline_title": "Aeromexico",
+   "logo": "https://pics.avs.io/600/106/AM.png",
    "logo_tipo": "",
-   "price": 11191.0,
+   "price": 12709.0,
    "currency": "MXN",
-   "departure_at": "2027-03-30T15:10:00-06:00",
+   "departure_at": "2027-02-09T21:30:00-06:00",
    "return_at": "",
-   "duration": 730,
-   "link": "https://www.aviasales.com/search/MEX3003BUE1?t=LA18064194001806474000000730MEXLIMEZE_4f915bea4ad2b48de84796fc3a419dc3_46828&search_date=12122026&expected_price_uuid=01a2695e-ee06-8031-6ddf-a7e0a26cb25c&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH1%7CR0%7CTBC1&itinerary_key=ygenVC4fFDAA1aJMJGlDPw&expected_price_source=share&expected_price_currency=mxn&expected_price=11191",
-   "title": "Flight deals from Mexico City to Buenos Aires",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-buenos-aires-20270330-4f915bea/"
+   "duration": 2155,
+   "link": "https://www.aviasales.com/search/MEX0902BEG1?t=AM18022086001802363100002155MEXAMSBERBEG_061a81f01baba23d450b9f86fb063363_53180&search_date=12122026&expected_price_uuid=01a26a85-07af-8031-20f6-c831b1647591&static_fare_key=TY%7CP1%7CH0%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=Cz4nCpzxzq05fBBHqpfHoA&expected_price_source=share&expected_price_currency=mxn&expected_price=12709",
+   "title": "Flight deals from Mexico City to Belgrade",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-belgrado-20270209-061a81f0/"
   },
   {
    "id": "73763c8fd85abbac419ef0341a299789",

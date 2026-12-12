@@ -1,6 +1,6 @@
 {
- "generated_at": 1797059043.0692008,
- "generated_at_str": "12/12/2026 01:04",
+ "generated_at": 1797062642.9140906,
+ "generated_at_str": "12/12/2026 02:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,26 +9,6 @@
   "VER"
  ],
  "deals": [
-  {
-   "id": "121ba6c51593ae4178a4e950a922d06b",
-   "kind": "flight",
-   "origin": "MTY",
-   "origin_name": "Monterrey",
-   "destination": "MEX",
-   "destination_name": "Ciudad de México",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 1349.0,
-   "currency": "MXN",
-   "departure_at": "2026-12-12T22:05:00-06:00",
-   "return_at": "",
-   "duration": 86,
-   "link": "https://www.aviasales.com/search/MTY1212MEX1?t=VB17971131001797118260000086MTYTLC_121ba6c51593ae4178a4e950a922d06b_5646&search_date=12122026&expected_price_uuid=01a267ea-17d6-8040-2dbc-4202e0e25b8e&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=VM78rjj2AQbiAoVynOLPng&expected_price_source=share&expected_price_currency=mxn&expected_price=1349",
-   "title": "Flight deals from Monterrey to Mexico City",
-   "micro": "/oferta/vuelos/vuelo-monterrey-ciudad-de-mexico-20261212-121ba6c5/"
-  },
   {
    "id": "e66e7b447859b5dca3ea9272a6ab3a16",
    "kind": "flight",
@@ -48,6 +28,26 @@
    "link": "https://www.aviasales.com/search/MEX1212CUN1?t=VB17971086001797119940000129NLUCUN_e66e7b447859b5dca3ea9272a6ab3a16_8459&search_date=12122026&expected_price_uuid=01a268aa-46d9-8030-eb63-7f248d99f1b3&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=P4GHPp12xhFprVLLjR-now&expected_price_source=share&expected_price_currency=mxn&expected_price=2021",
    "title": "Flight deals from Mexico City to Cancun",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20261212-e66e7b44/"
+  },
+  {
+   "id": "ed773456e52402dca3ac1d1ce5084950",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "PTY",
+   "destination_name": "Ciudad de Panamá",
+   "airline": "AM",
+   "airline_title": "Aeromexico",
+   "logo": "https://pics.avs.io/600/106/AM.png",
+   "logo_tipo": "",
+   "price": 3425.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-01T08:35:00-06:00",
+   "return_at": "",
+   "duration": 238,
+   "link": "https://www.aviasales.com/search/MEX0101PTY1?t=AM17987925001798810380000238MEXPTY_ed773456e52402dca3ac1d1ce5084950_14332&search_date=12122026&expected_price_uuid=01a26920-999e-8031-6a93-18231d541f06&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pkzsQSE3Jow8Sas8ih2Dkg&expected_price_source=share&expected_price_currency=mxn&expected_price=3425",
+   "title": "Flight deals from Mexico City to Panama City",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ciudad-de-panama-20270101-ed773456/"
   },
   {
    "id": "5ac480efe2b4f37551e5343d4ea0a4e4",
@@ -130,6 +130,26 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-habana-20261231-649dc937/"
   },
   {
+   "id": "9526b09efced8ef9ecc04e6c6c753aa5",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "MAD",
+   "destination_name": "Ciudad de Madrid",
+   "airline": "AM",
+   "airline_title": "Aeromexico",
+   "logo": "https://pics.avs.io/600/106/AM.png",
+   "logo_tipo": "",
+   "price": 7772.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-30T17:45:00-06:00",
+   "return_at": "",
+   "duration": 645,
+   "link": "https://www.aviasales.com/search/MEX3012MAD1?t=AM17986527001798716600000645MEXMAD_9526b09efced8ef9ecc04e6c6c753aa5_32520&search_date=12122026&expected_price_uuid=01a26925-623e-8031-2723-03060cf45322&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=I5kxlynQWr6CDxRkctp7SA&expected_price_source=share&expected_price_currency=mxn&expected_price=7772",
+   "title": "Flight deals from Mexico City to Madrid",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ciudad-de-madrid-20261230-9526b09e/"
+  },
+  {
    "id": "8c60460872d5bd4e17ebe60cf1dd0728",
    "kind": "flight",
    "origin": "MEX",
@@ -170,24 +190,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20261231-c8c8ede8/"
   },
   {
-   "id": "5e7d1352f1495a59b04eeb80adc993bf",
+   "id": "4bb6f38974b389d33b89ae7e2112b6d9",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "TBS",
-   "destination_name": "Tiflis",
-   "airline": "AM",
-   "airline_title": "Aeromexico",
-   "logo": "https://pics.avs.io/600/106/AM.png",
+   "destination": "PAR",
+   "destination_name": "París",
+   "airline": "EI",
+   "airline_title": "Aer Lingus",
+   "logo": "https://pics.avs.io/600/113/EI.png",
    "logo_tipo": "",
-   "price": 11984.0,
+   "price": 14245.0,
    "currency": "MXN",
-   "departure_at": "2026-12-31T17:45:00-06:00",
+   "departure_at": "2027-02-06T20:30:00-06:00",
    "return_at": "",
-   "duration": 2130,
-   "link": "https://www.aviasales.com/search/MEX3112TBS1?t=AM17987391001798902900002130MEXMADSAWTBS_5e7d1352f1495a59b04eeb80adc993bf_50149&search_date=12122026&expected_price_uuid=01a26868-985a-8031-6c6a-3fdbb97446ac&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dN9aCMUgR_mjEqTcQfFaxA&expected_price_source=share&expected_price_currency=mxn&expected_price=11984",
-   "title": "Flight deals from Mexico City to Tbilisi",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tiflis-20261231-5e7d1352/"
+   "duration": 895,
+   "link": "https://www.aviasales.com/search/MEX0602PAR1?t=EI18019458001802024700000895MEXMADORY_4bb6f38974b389d33b89ae7e2112b6d9_59608&search_date=12122026&expected_price_uuid=01a26927-fa8f-8030-6e75-71915bca02dd&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH1%7CR0%7CTBC1&itinerary_key=fNyyPDcgKfXjQ8Ornu_8pw&expected_price_source=share&expected_price_currency=mxn&expected_price=14245",
+   "title": "Flight deals from Mexico City to Paris",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-paris-20270206-4bb6f389/"
   }
  ]
 }

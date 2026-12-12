@@ -1,6 +1,6 @@
 {
- "generated_at": 1797044642.7144763,
- "generated_at_str": "11/12/2026 21:04",
+ "generated_at": 1797048242.6627011,
+ "generated_at_str": "11/12/2026 22:04",
  "origins": [
   "MEX",
   "GDL",
@@ -130,6 +130,26 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-bogota-20270303-9dafd1f7/"
   },
   {
+   "id": "7a5acaa6c1bd0ce0da8581d0a804091f",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "LIM",
+   "destination_name": "Lima",
+   "airline": "DM",
+   "airline_title": "Arajet",
+   "logo": "https://pics.avs.io/600/232/DM.png",
+   "logo_tipo": "lockup",
+   "price": 5083.0,
+   "currency": "MXN",
+   "departure_at": "2027-06-11T16:39:00-05:00",
+   "return_at": "",
+   "duration": 1851,
+   "link": "https://www.aviasales.com/search/MEX1106LIM1?t=DM18127319401812846600001851NLUPUJLIM_7a5acaa6c1bd0ce0da8581d0a804091f_21242&search_date=11122026&expected_price_uuid=01a26771-cd11-8040-2e11-c480bfe73f86&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6BnhMjWALV_oDceJbBptbg&expected_price_source=share&expected_price_currency=mxn&expected_price=5083",
+   "title": "Flight deals from Mexico City to Lima",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-lima-20270611-7a5acaa6/"
+  },
+  {
    "id": "d2045be4255ff8d8f7f24b3dff180aa8",
    "kind": "flight",
    "origin": "MEX",
@@ -150,26 +170,6 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-habana-20270101-d2045be4/"
   },
   {
-   "id": "d1319f3abb070ddc80e911678376fc05",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "HAN",
-   "destination_name": "Hanói",
-   "airline": "KE",
-   "airline_title": "Korean Air",
-   "logo": "https://pics.avs.io/600/150/KE.png",
-   "logo_tipo": "",
-   "price": 11761.0,
-   "currency": "MXN",
-   "departure_at": "2027-02-03T20:45:00-06:00",
-   "return_at": "",
-   "duration": 2160,
-   "link": "https://www.aviasales.com/search/MEX0302HAN1?t=KE18016875001801863900002160MEXLAXICNHAN_d1319f3abb070ddc80e911678376fc05_49037&search_date=11122026&expected_price_uuid=01a266f7-7df4-8030-e1ab-1fe63b0cdb3a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=quywdEzihX3tWLNOM44OaQ&expected_price_source=share&expected_price_currency=mxn&expected_price=11761",
-   "title": "Flight deals from Mexico City to Hanoi",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-hanoi-20270203-d1319f3a/"
-  },
-  {
    "id": "15dc12f08a31add98a0352eb323c432a",
    "kind": "flight",
    "origin": "MEX",
@@ -188,26 +188,6 @@
    "link": "https://www.aviasales.com/search/MEX0905IST1?t=AM18098817001809974700001010MEXCDGIST_15dc12f08a31add98a0352eb323c432a_72161&search_date=11122026&expected_price_uuid=01a26772-7484-8030-a58d-aa2b930e0f02&static_fare_key=TY%7CP0%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=TllNt1CgO1rwMKeYG3n3mQ&expected_price_source=share&expected_price_currency=mxn&expected_price=17266",
    "title": "Flight deals from Mexico City to Istanbul",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270509-15dc12f0/"
-  },
-  {
-   "id": "4b30bafcc3e134b0c2fe35bbf6f812f1",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "SGN",
-   "destination_name": "Ciudad Ho Chi Minh",
-   "airline": "AM",
-   "airline_title": "Aeromexico",
-   "logo": "https://pics.avs.io/600/106/AM.png",
-   "logo_tipo": "",
-   "price": 19328.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-27T22:15:00-06:00",
-   "return_at": "",
-   "duration": 1615,
-   "link": "https://www.aviasales.com/search/MEX2701SGN1?t=AM18010881001801231800001615MEXNRTSGN_4b30bafcc3e134b0c2fe35bbf6f812f1_80585&search_date=11122026&expected_price_uuid=01a266f6-616c-8031-6d0b-54b41aee1368&static_fare_key=TY%7CP1%7CH0%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=iH7neK0CN4t5T3gpx8X8SA&expected_price_source=share&expected_price_currency=mxn&expected_price=19328",
-   "title": "Flight deals from Mexico City to Ho Chi Minh City",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ciudad-ho-chi-minh-20270127-4b30bafc/"
   }
  ]
 }

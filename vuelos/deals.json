@@ -1,6 +1,6 @@
 {
- "generated_at": 1797109443.0494852,
- "generated_at_str": "12/12/2026 15:04",
+ "generated_at": 1797113043.0762968,
+ "generated_at_str": "12/12/2026 16:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,26 +9,6 @@
   "VER"
  ],
  "deals": [
-  {
-   "id": "620b80b528c265c04f2dd5c637582bd6",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "CUN",
-   "destination_name": "Cancún",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
-   "logo_tipo": "",
-   "price": 764.0,
-   "currency": "MXN",
-   "departure_at": "2027-02-08T08:25:00-06:00",
-   "return_at": "",
-   "duration": 137,
-   "link": "https://www.aviasales.com/search/MEX0802CUN1?t=Y418020751001802086920000137TLCCUN_620b80b528c265c04f2dd5c637582bd6_3195&search_date=12122026&expected_price_uuid=01a26ac4-a9d2-8031-6b12-519fcfce1781&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=9tUdYUMRCx3WyeCWXQuYAw&expected_price_source=share&expected_price_currency=mxn&expected_price=764",
-   "title": "Flight deals from Mexico City to Cancun",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270208-620b80b5/"
-  },
   {
    "id": "e21cc6535726e565d814cf1e178246a3",
    "kind": "flight",
@@ -50,6 +30,26 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tijuana-20261222-e21cc653/"
   },
   {
+   "id": "e66e7b447859b5dca3ea9272a6ab3a16",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "CUN",
+   "destination_name": "Cancún",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 2213.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-12T20:50:00-06:00",
+   "return_at": "",
+   "duration": 129,
+   "link": "https://www.aviasales.com/search/MEX1212CUN1?t=VB17971086001797119940000129NLUCUN_e66e7b447859b5dca3ea9272a6ab3a16_9259&search_date=12122026&expected_price_uuid=01a26b61-c28d-8040-6365-9b22c22042d3&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=P4GHPp12xhFprVLLjR-now&expected_price_source=share&expected_price_currency=mxn&expected_price=2213",
+   "title": "Flight deals from Mexico City to Cancun",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20261212-e66e7b44/"
+  },
+  {
    "id": "ffcc01f0a03de7049f8d241d8c36cda1",
    "kind": "flight",
    "origin": "MEX",
@@ -68,26 +68,6 @@
    "link": "https://www.aviasales.com/search/MEX0201BOG1?t=VB17988859201798936800000788NLUMTYBOG_ffcc01f0a03de7049f8d241d8c36cda1_18255&search_date=12122026&expected_price_uuid=01a26bf8-6f98-8040-6b0d-12b07c302848&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=UAHzn08Jo15HKGFT4c9vaQ&expected_price_source=share&expected_price_currency=mxn&expected_price=4363",
    "title": "Flight deals from Mexico City to Bogota",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-bogota-20270102-ffcc01f0/"
-  },
-  {
-   "id": "b43372c27f7a27c5b7820c731d23b28d",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "DFW",
-   "destination_name": "Dallas",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 4382.0,
-   "currency": "MXN",
-   "departure_at": "2026-12-22T06:00:00-06:00",
-   "return_at": "",
-   "duration": 429,
-   "link": "https://www.aviasales.com/search/MEX2212DFW1?t=VB17979192001797944940000429NLUMTYDFW_b43372c27f7a27c5b7820c731d23b28d_18338&search_date=12122026&expected_price_uuid=01a26adb-2cbd-8030-21b8-d094f5993a6e&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=aIL7_Gt5ZM7VrGIQM16Icg&expected_price_source=share&expected_price_currency=mxn&expected_price=4382",
-   "title": "Flight deals from Mexico City to Dallas",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-dallas-20261222-b43372c2/"
   },
   {
    "id": "a92b5a94fc730a99a027c8d95561eea2",
@@ -128,6 +108,26 @@
    "link": "https://www.aviasales.com/search/MEX0107LIM1?t=DM18144363601814488200000804NLUPUJLIM_ff5b74fab15bafe9557d6c6ede3fdc84_18744&search_date=12122026&expected_price_uuid=01a26bdb-970e-8030-a704-c64bd6144f51&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=1Nn97LobLgrVHLgii9F-WQ&expected_price_source=share&expected_price_currency=mxn&expected_price=4479",
    "title": "Flight deals from Mexico City to Lima",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-lima-20270701-ff5b74fa/"
+  },
+  {
+   "id": "8e79234aafe382b3a58cd86c65ce74e6",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "ORL",
+   "destination_name": "Orlando",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 4918.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-22T06:00:00-06:00",
+   "return_at": "",
+   "duration": 395,
+   "link": "https://www.aviasales.com/search/MEX2212ORL1?t=VB17979192001797946500000395NLUMTYMCO_8e79234aafe382b3a58cd86c65ce74e6_20578&search_date=12122026&expected_price_uuid=01a26c2c-cfb5-8030-e1ab-07316a48a50e&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=rmQsPBePvBcQ-T2X7dbDUA&expected_price_source=share&expected_price_currency=mxn&expected_price=4918",
+   "title": "Flight deals from Mexico City to Orlando",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-orlando-20261222-8e79234a/"
   },
   {
    "id": "e4f004f0dcb7fc49d4db01599f42a276",

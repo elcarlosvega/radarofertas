@@ -1,6 +1,6 @@
 {
- "generated_at": 1797033842.4522188,
- "generated_at_str": "11/12/2026 18:04",
+ "generated_at": 1797037442.7299416,
+ "generated_at_str": "11/12/2026 19:04",
  "origins": [
   "MEX",
   "GDL",
@@ -30,26 +30,6 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-merida-20270203-4e70e4b8/"
   },
   {
-   "id": "139f72ed0c733a24ed408588b0ae9258",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "VER",
-   "destination_name": "Veracruz",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 1317.0,
-   "currency": "MXN",
-   "departure_at": "2027-02-01T18:28:00-06:00",
-   "return_at": "",
-   "duration": 60,
-   "link": "https://www.aviasales.com/search/MEX0102VER1?t=VB18015064801801510080000060NLUVER_139f72ed0c733a24ed408588b0ae9258_5490&search_date=11122026&expected_price_uuid=01a26650-851a-8031-23e2-ed890e80bfd6&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=zd9XP2FBfh1ItES1tCEJRw&expected_price_source=share&expected_price_currency=mxn&expected_price=1317",
-   "title": "Flight deals from Mexico City to Veracruz",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-veracruz-20270201-139f72ed/"
-  },
-  {
    "id": "8d657e34a308e517a406952d46bcf812",
    "kind": "flight",
    "origin": "MEX",
@@ -70,7 +50,7 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-paz-20270224-8d657e34/"
   },
   {
-   "id": "16809175a86eed8ff3043661786bcb57",
+   "id": "119628861b75da3cb8b76baa4cd37db3",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -80,14 +60,14 @@
    "airline_title": "Viva Aerobus",
    "logo": "https://pics.avs.io/600/310/VB.png",
    "logo_tipo": "lockup",
-   "price": 1586.0,
+   "price": 1540.0,
    "currency": "MXN",
-   "departure_at": "2027-01-10T06:17:00-06:00",
+   "departure_at": "2027-02-06T06:17:00-06:00",
    "return_at": "",
    "duration": 133,
-   "link": "https://www.aviasales.com/search/MEX1001CUN1?t=VB17995618201799573400000133TLCCUN_16809175a86eed8ff3043661786bcb57_6614&search_date=11122026&expected_price_uuid=01a2676b-84df-8030-e07b-ded09e529075&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=wQHOrEQYvjk9bZfHdgS-Ew&expected_price_source=share&expected_price_currency=mxn&expected_price=1586",
+   "link": "https://www.aviasales.com/search/MEX0602CUN1?t=VB18018946201801906200000133TLCCUN_119628861b75da3cb8b76baa4cd37db3_6436&search_date=11122026&expected_price_uuid=01a26773-b9ac-8031-20fc-7d5d46382c56&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=wQHOrEQYvjk9bZfHdgS-Ew&expected_price_source=share&expected_price_currency=mxn&expected_price=1540",
    "title": "Flight deals from Mexico City to Cancun",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270110-16809175/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270206-11962886/"
   },
   {
    "id": "adf3327762f11f02a77b28549d31f46d",
@@ -148,6 +128,26 @@
    "link": "https://www.aviasales.com/search/MEX2402NYC1?t=Y418034996201803531600000473TLCGDLEWR_d589dabf8b8bb7cc7123dd21685d1c2f_24523&search_date=11122026&expected_price_uuid=01a266c4-6e12-8030-2d3a-95e7a49764f4&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH1%7CR0%7CTBC1&itinerary_key=nz3068tQ7C16d3ec0zcYsg&expected_price_source=share&expected_price_currency=mxn&expected_price=5882",
    "title": "Flight deals from Mexico City to New York",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-nueva-york-20270224-d589dabf/"
+  },
+  {
+   "id": "2ae26020036b29f75c5f14cb55ee56b7",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "MAD",
+   "destination_name": "Ciudad de Madrid",
+   "airline": "AM",
+   "airline_title": "Aeromexico",
+   "logo": "https://pics.avs.io/600/106/AM.png",
+   "logo_tipo": "",
+   "price": 6889.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-01T22:10:00-06:00",
+   "return_at": "",
+   "duration": 630,
+   "link": "https://www.aviasales.com/search/MEX0101MAD1?t=AM17988414001798904400000630MEXMAD_2ae26020036b29f75c5f14cb55ee56b7_28724&search_date=11122026&expected_price_uuid=01a266d5-8c79-8040-6672-329b218b3057&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Kah8i_MSAksrN51UOEWTsQ&expected_price_source=share&expected_price_currency=mxn&expected_price=6889",
+   "title": "Flight deals from Mexico City to Madrid",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ciudad-de-madrid-20270101-2ae26020/"
   },
   {
    "id": "15dc12f08a31add98a0352eb323c432a",

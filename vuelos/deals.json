@@ -1,6 +1,6 @@
 {
- "generated_at": 1797077042.8660493,
- "generated_at_str": "12/12/2026 06:04",
+ "generated_at": 1797080643.2905533,
+ "generated_at_str": "12/12/2026 07:04",
  "origins": [
   "MEX",
   "GDL",
@@ -50,24 +50,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ciudad-de-panama-20261212-0edd1705/"
   },
   {
-   "id": "0a0645b474661fa320d4526004921614",
+   "id": "91929bfeda7caece78b86a381f550d2c",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "LIM",
-   "destination_name": "Lima",
+   "destination": "SDQ",
+   "destination_name": "Santo Domingo",
    "airline": "DM",
    "airline_title": "Arajet",
    "logo": "https://pics.avs.io/600/232/DM.png",
    "logo_tipo": "lockup",
-   "price": 4640.0,
+   "price": 4667.0,
    "currency": "MXN",
-   "departure_at": "2027-05-08T10:56:00-05:00",
+   "departure_at": "2027-05-06T23:34:00-05:00",
    "return_at": "",
-   "duration": 754,
-   "link": "https://www.aviasales.com/search/MEX0805LIM1?t=DM18097737601809822600000754NLUPUJLIM_0a0645b474661fa320d4526004921614_19416&search_date=12122026&expected_price_uuid=01a268e6-148e-8030-ea17-0ec1a9f3d07d&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=tjhIrTnT0UAYpJxY4ZxCpA&expected_price_source=share&expected_price_currency=mxn&expected_price=4640",
-   "title": "Flight deals from Mexico City to Lima",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-lima-20270508-0a0645b4/"
+   "duration": 255,
+   "link": "https://www.aviasales.com/search/MEX0605SDQ1?t=DM18096464401809668940000255NLUSDQ_91929bfeda7caece78b86a381f550d2c_19529&search_date=12122026&expected_price_uuid=01a26a36-1d38-8031-2861-c5c0e2b144d6&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=QcliuIm2jZbREhk5Y9y5cA&expected_price_source=share&expected_price_currency=mxn&expected_price=4667",
+   "title": "Flight deals from Mexico City to Santo Domingo",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-santo-domingo-20270506-91929bfe/"
   },
   {
    "id": "8f5eb45f2e62504e7d96c34f90db1fc8",

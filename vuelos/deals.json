@@ -1,6 +1,6 @@
 {
- "generated_at": 1797055442.900784,
- "generated_at_str": "12/12/2026 00:04",
+ "generated_at": 1797059043.0692008,
+ "generated_at_str": "12/12/2026 01:04",
  "origins": [
   "MEX",
   "GDL",
@@ -30,7 +30,7 @@
    "micro": "/oferta/vuelos/vuelo-monterrey-ciudad-de-mexico-20261212-121ba6c5/"
   },
   {
-   "id": "ef7aee336c6e14fa3b2547951804b7b6",
+   "id": "e66e7b447859b5dca3ea9272a6ab3a16",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -40,14 +40,14 @@
    "airline_title": "Viva Aerobus",
    "logo": "https://pics.avs.io/600/310/VB.png",
    "logo_tipo": "lockup",
-   "price": 1968.0,
+   "price": 2022.0,
    "currency": "MXN",
-   "departure_at": "2026-12-14T19:50:00-06:00",
+   "departure_at": "2026-12-12T20:50:00-06:00",
    "return_at": "",
-   "duration": 130,
-   "link": "https://www.aviasales.com/search/MEX1412CUN1?t=VB17972778001797289200000130NLUCUN_ef7aee336c6e14fa3b2547951804b7b6_8236&search_date=12122026&expected_price_uuid=01a2678f-b31c-8031-6972-5959837d83a6&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=qdyZ2mRzsFGizeC13rMXdg&expected_price_source=share&expected_price_currency=mxn&expected_price=1968",
+   "duration": 129,
+   "link": "https://www.aviasales.com/search/MEX1212CUN1?t=VB17971086001797119940000129NLUCUN_e66e7b447859b5dca3ea9272a6ab3a16_8459&search_date=12122026&expected_price_uuid=01a268aa-46d9-8030-eb63-7f248d99f1b3&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=P4GHPp12xhFprVLLjR-now&expected_price_source=share&expected_price_currency=mxn&expected_price=2021",
    "title": "Flight deals from Mexico City to Cancun",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20261214-ef7aee33/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20261212-e66e7b44/"
   },
   {
    "id": "5ac480efe2b4f37551e5343d4ea0a4e4",
@@ -68,6 +68,26 @@
    "link": "https://www.aviasales.com/search/GDL2212CHI1?t=VB17979240601797938700000244GDLORD_5ac480efe2b4f37551e5343d4ea0a4e4_15434&search_date=12122026&expected_price_uuid=01a26888-287a-8030-68c7-ed7ebccb808a&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=LegBBZwD88JWqBFXrj_p6Q&expected_price_source=share&expected_price_currency=mxn&expected_price=3688",
    "title": "Flight deals from Guadalajara to Chicago",
    "micro": "/oferta/vuelos/vuelo-guadalajara-chicago-20261222-5ac480ef/"
+  },
+  {
+   "id": "0a0645b474661fa320d4526004921614",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "LIM",
+   "destination_name": "Lima",
+   "airline": "DM",
+   "airline_title": "Arajet",
+   "logo": "https://pics.avs.io/600/232/DM.png",
+   "logo_tipo": "lockup",
+   "price": 4640.0,
+   "currency": "MXN",
+   "departure_at": "2027-05-08T10:56:00-05:00",
+   "return_at": "",
+   "duration": 754,
+   "link": "https://www.aviasales.com/search/MEX0805LIM1?t=DM18097737601809822600000754NLUPUJLIM_0a0645b474661fa320d4526004921614_19416&search_date=12122026&expected_price_uuid=01a268e6-148e-8030-ea17-0ec1a9f3d07d&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=tjhIrTnT0UAYpJxY4ZxCpA&expected_price_source=share&expected_price_currency=mxn&expected_price=4640",
+   "title": "Flight deals from Mexico City to Lima",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-lima-20270508-0a0645b4/"
   },
   {
    "id": "017989366e0edacd7e977b9aa6b688f4",
@@ -108,6 +128,26 @@
    "link": "https://www.aviasales.com/search/MEX3112HAV1?t=CM17987310001798802760001136MEXPTYHAV_649dc937a9e4667d806910cdff6f85ff_23260&search_date=12122026&expected_price_uuid=01a2688c-335d-8030-ed5e-0088ed8ca4f5&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH1%7CR0%7CTBC1&itinerary_key=YhB_jMXw5G3OWrToKwyhdQ&expected_price_source=share&expected_price_currency=mxn&expected_price=5559",
    "title": "Flight deals from Mexico City to Havana",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-habana-20261231-649dc937/"
+  },
+  {
+   "id": "8c60460872d5bd4e17ebe60cf1dd0728",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "SAO",
+   "destination_name": "São Paulo",
+   "airline": "CM",
+   "airline_title": "Copa Airlines",
+   "logo": "https://pics.avs.io/600/150/CM.png",
+   "logo_tipo": "",
+   "price": 7847.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-28T05:55:00-06:00",
+   "return_at": "",
+   "duration": 715,
+   "link": "https://www.aviasales.com/search/MEX2812SAO1?t=CM17984373001798491000000715MEXPTYGRU_8c60460872d5bd4e17ebe60cf1dd0728_32838&search_date=12122026&expected_price_uuid=01a268e6-9d2b-8031-2525-f3e934aefbb3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lCTdXulHDGD_loni_GK4LQ&expected_price_source=share&expected_price_currency=mxn&expected_price=7847",
+   "title": "Flight deals from Mexico City to Sao Paulo",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-sao-paulo-20261228-8c604608/"
   },
   {
    "id": "c8c8ede8ff7645fe09bafab12a6846a9",

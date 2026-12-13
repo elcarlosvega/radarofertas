@@ -1,6 +1,6 @@
 {
- "generated_at": 1797149043.2068863,
- "generated_at_str": "13/12/2026 02:04",
+ "generated_at": 1797152643.3487961,
+ "generated_at_str": "13/12/2026 03:04",
  "origins": [
   "MEX",
   "GDL",
@@ -28,6 +28,26 @@
    "link": "https://www.aviasales.com/search/MEX2603PXM1?t=VB18060741001806078480000073NLUPXM_af61778238e45f083631da8c4867aa44_5805&search_date=13122026&expected_price_uuid=01a26e0c-95f6-8030-2f43-20412ca02ec7&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=_hARdVuvyHAoqL-xhm6WcQ&expected_price_source=share&expected_price_currency=mxn&expected_price=1387",
    "title": "Flight deals from Mexico City to Puerto Escondido",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-puerto-escondido-20270326-af617782/"
+  },
+  {
+   "id": "6499d3f1504a14796e20f63c50294c0f",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "TQO",
+   "destination_name": "Municipio de Tulum",
+   "airline": "XN",
+   "airline_title": "XpressAir",
+   "logo": "https://pics.avs.io/600/150/XN.png",
+   "logo_tipo": "",
+   "price": 1717.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-15T09:30:00-06:00",
+   "return_at": "",
+   "duration": 115,
+   "link": "https://www.aviasales.com/search/MEX1512TQO1?t=XN17973270001797337500000115NLUTQO_6499d3f1504a14796e20f63c50294c0f_7183&search_date=13122026&expected_price_uuid=01a26d59-2bdb-8040-a38d-d8f348c152cc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wZ0Barc_Praq4LtwZueCXg&expected_price_source=share&expected_price_currency=mxn&expected_price=1717",
+   "title": "Flight deals from Mexico City to Tulum",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-municipio-de-tulum-20261215-6499d3f1/"
   },
   {
    "id": "25058b5c056ec442d6ec32d5188c243d",
@@ -88,26 +108,6 @@
    "link": "https://www.aviasales.com/search/MEX0101UIO1?t=AM17988105001798831020000282MEXUIO_2a28d521e0c6ea22724561b806c31155_19522&search_date=13122026&expected_price_uuid=01a26de9-b0f9-8030-e7e7-0adfb005fc7a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wEcq1XAzM4RqaDnb9Tyt1Q&expected_price_source=share&expected_price_currency=mxn&expected_price=4665",
    "title": "Flight deals from Mexico City to Quito",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-quito-20270101-2a28d521/"
-  },
-  {
-   "id": "a86624faac71bcff733de379749a9c71",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "NYC",
-   "destination_name": "Nueva York",
-   "airline": "DM",
-   "airline_title": "Arajet",
-   "logo": "https://pics.avs.io/600/232/DM.png",
-   "logo_tipo": "lockup",
-   "price": 4878.0,
-   "currency": "MXN",
-   "departure_at": "2026-12-24T10:06:00-06:00",
-   "return_at": "",
-   "duration": 684,
-   "link": "https://www.aviasales.com/search/MEX2412NYC1?t=DM17981067601798151400000684NLUPUJEWR_a86624faac71bcff733de379749a9c71_20412&search_date=13122026&expected_price_uuid=01a26d1b-1195-8040-6a3c-abbe0c71cb2b&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=PrcN9Rj70tnq9sn8E0qTYg&expected_price_source=share&expected_price_currency=mxn&expected_price=4878",
-   "title": "Flight deals from Mexico City to New York",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-nueva-york-20261224-a86624fa/"
   },
   {
    "id": "e028b8d03c3b2d4021d99c5705b6fcd6",

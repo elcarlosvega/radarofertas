@@ -1,6 +1,6 @@
 {
- "generated_at": 1797134643.1927686,
- "generated_at_str": "12/12/2026 22:04",
+ "generated_at": 1797138243.1560884,
+ "generated_at_str": "12/12/2026 23:04",
  "origins": [
   "MEX",
   "GDL",
@@ -68,26 +68,6 @@
    "link": "https://www.aviasales.com/search/MEX2603GDL1?t=VB18060763201806081000000078NLUGDL_4690d5cea02959f481a29a21c31c36da_4784&search_date=13122026&expected_price_uuid=01a26cf7-f601-8040-26d3-de2b62bc8ed1&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=LRmmqY95Cu55FYhfYejb8g&expected_price_source=share&expected_price_currency=mxn&expected_price=1143",
    "title": "Flight deals from Mexico City to Guadalajara",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guadalajara-20270326-4690d5ce/"
-  },
-  {
-   "id": "2dd75b37f711ed31d84601dd7bc534a0",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "CUN",
-   "destination_name": "Cancún",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 1724.0,
-   "currency": "MXN",
-   "departure_at": "2027-02-04T20:31:00-06:00",
-   "return_at": "",
-   "duration": 124,
-   "link": "https://www.aviasales.com/search/MEX0402CUN1?t=VB18017730601801784100000124NLUCUN_2dd75b37f711ed31d84601dd7bc534a0_7214&search_date=12122026&expected_price_uuid=01a26c92-a3e1-8030-a3cb-325541173b5e&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=Vtp-sI5JlDD-WgVSocd4GA&expected_price_source=share&expected_price_currency=mxn&expected_price=1724",
-   "title": "Flight deals from Mexico City to Cancun",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270204-2dd75b37/"
   },
   {
    "id": "6232d792ef0f9926cdd6307c8ab3d6e0",
@@ -208,6 +188,26 @@
    "link": "https://www.aviasales.com/search/MEX3103IST1?t=AM18065127001806605100001000MEXCDGIST_edb2f31c6f599a2e2aca6f993193145b_71634&search_date=12122026&expected_price_uuid=01a26c91-a24f-8030-2d23-1997331aeed7&static_fare_key=TY%7CP0%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=cuVn0LUpwj5omx2lp4u3Cg&expected_price_source=share&expected_price_currency=mxn&expected_price=17119",
    "title": "Flight deals from Mexico City to Istanbul",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270331-edb2f31c/"
+  },
+  {
+   "id": "3e72d4b588b96e7520bdf356a39a36f4",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "TYO",
+   "destination_name": "Tokio",
+   "airline": "AM",
+   "airline_title": "Aeromexico",
+   "logo": "https://pics.avs.io/600/106/AM.png",
+   "logo_tipo": "",
+   "price": 19606.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-19T22:00:00-06:00",
+   "return_at": "",
+   "duration": 1050,
+   "link": "https://www.aviasales.com/search/MEX1901TYO1?t=AM18003960001800513000001050MEXMTYNRT_3e72d4b588b96e7520bdf356a39a36f4_82043&search_date=13122026&expected_price_uuid=01a26da3-2b06-8030-ed20-cb1e522ef4f2&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=0qiN9XM-tlN4z-R4Zt6iGg&expected_price_source=share&expected_price_currency=mxn&expected_price=19606",
+   "title": "Flight deals from Mexico City to Tokyo",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tokio-20270119-3e72d4b5/"
   }
  ]
 }

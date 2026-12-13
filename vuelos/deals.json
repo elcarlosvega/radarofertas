@@ -1,6 +1,6 @@
 {
- "generated_at": 1797159843.8128257,
- "generated_at_str": "13/12/2026 05:04",
+ "generated_at": 1797163443.23212,
+ "generated_at_str": "13/12/2026 06:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,26 +9,6 @@
   "VER"
  ],
  "deals": [
-  {
-   "id": "a35a7717254d7ba1fd88e899178a763e",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "HUX",
-   "destination_name": "Santa María",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 1251.0,
-   "currency": "MXN",
-   "departure_at": "2027-03-27T13:35:00-06:00",
-   "return_at": "",
-   "duration": 76,
-   "link": "https://www.aviasales.com/search/MEX2703HUX1?t=VB18061545001806159060000076MEXHUX_a35a7717254d7ba1fd88e899178a763e_5234&search_date=13122026&expected_price_uuid=01a26e0e-da58-8031-22a6-fd4d37e33271&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rmJ7mlCSuh05GLbRRxbAew&expected_price_source=share&expected_price_currency=mxn&expected_price=1251",
-   "title": "Flight deals from Mexico City to Huatulco",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-santa-maria-20270327-a35a7717/"
-  },
   {
    "id": "af61778238e45f083631da8c4867aa44",
    "kind": "flight",
@@ -68,6 +48,26 @@
    "link": "https://www.aviasales.com/search/GDL2412CUN1?t=Y417981223601798135620000161GDLCUN_25058b5c056ec442d6ec32d5188c243d_8122&search_date=13122026&expected_price_uuid=01a26df3-01de-8030-6972-de957b249522&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_aGvGwIOOaMKI8UZTjoHtg&expected_price_source=share&expected_price_currency=mxn&expected_price=1941",
    "title": "Flight deals from Guadalajara to Cancun",
    "micro": "/oferta/vuelos/vuelo-guadalajara-cancun-20261224-25058b5c/"
+  },
+  {
+   "id": "0c3815aea26c6f7b0396c3f730b74ca9",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "TIJ",
+   "destination_name": "Tijuana",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 2339.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-14T12:22:00-06:00",
+   "return_at": "",
+   "duration": 499,
+   "link": "https://www.aviasales.com/search/MEX1412TIJ1?t=VB17972509201797273660000499NLUMTYTIJ_0c3815aea26c6f7b0396c3f730b74ca9_9794&search_date=13122026&expected_price_uuid=01a26f2c-2f12-8031-2f03-0c81d20c62be&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ts1cLnArGAeZ3iVbZh6MNQ&expected_price_source=share&expected_price_currency=mxn&expected_price=2339",
+   "title": "Flight deals from Mexico City to Tijuana",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tijuana-20261214-0c3815ae/"
   },
   {
    "id": "5f289cbcaebbdc722b02c3f95932f6b2",
@@ -150,26 +150,6 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-buenos-aires-20261224-dbf47a83/"
   },
   {
-   "id": "cf5252db5ab4f428d0c6a86fdd922d07",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "BJS",
-   "destination_name": "Pekín",
-   "airline": "KE",
-   "airline_title": "Korean Air",
-   "logo": "https://pics.avs.io/600/150/KE.png",
-   "logo_tipo": "",
-   "price": 11127.0,
-   "currency": "MXN",
-   "departure_at": "2027-02-18T00:25:00-06:00",
-   "return_at": "",
-   "duration": 2580,
-   "link": "https://www.aviasales.com/search/MEX1802BJS1?t=KE18029103001803115500002580MEXYVRICNPEK_cf5252db5ab4f428d0c6a86fdd922d07_46561&search_date=13122026&expected_price_uuid=01a26e5d-fbb4-8030-a5fe-6a40b27826df&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uICn2h_cXjZpC_xrUWEBHw&expected_price_source=share&expected_price_currency=mxn&expected_price=11127",
-   "title": "Flight deals from Mexico City to Beijing",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-pekin-20270218-cf5252db/"
-  },
-  {
    "id": "b1e8bf130f8fda93f3f107e09d6652b2",
    "kind": "flight",
    "origin": "MTY",
@@ -188,6 +168,26 @@
    "link": "https://www.aviasales.com/search/MTY0102SEL1?t=KE18014746801801719000003172MTYQROLASSFOICN_b1e8bf130f8fda93f3f107e09d6652b2_52379&search_date=13122026&expected_price_uuid=01a26e21-7480-8030-e47b-befde8d9067f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RLVxgWe0Y_ulsJFVJ4cSyQ&expected_price_source=share&expected_price_currency=mxn&expected_price=12517",
    "title": "Flight deals from Monterrey to Seoul",
    "micro": "/oferta/vuelos/vuelo-monterrey-seul-20270201-b1e8bf13/"
+  },
+  {
+   "id": "6ab28a67a577da4dec07fbbbe47bb142",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "SHA",
+   "destination_name": "Shanghái",
+   "airline": "3U",
+   "airline_title": "Sichuan Airlines",
+   "logo": "https://pics.avs.io/600/150/3U.png",
+   "logo_tipo": "",
+   "price": 12668.0,
+   "currency": "MXN",
+   "departure_at": "2027-02-06T19:40:00-06:00",
+   "return_at": "",
+   "duration": 2930,
+   "link": "https://www.aviasales.com/search/MEX0602SHA1?t=3U18019428001802169000002930MEXLAXTFUPVG_6ab28a67a577da4dec07fbbbe47bb142_53041&search_date=13122026&expected_price_uuid=01a26f1f-83e5-8030-2c66-28bfea8366bc&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=CA_yJZI0QIeVKiF73BFKBQ&expected_price_source=share&expected_price_currency=mxn&expected_price=12668",
+   "title": "Flight deals from Mexico City to Shanghai",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-shanghai-20270206-6ab28a67/"
   },
   {
    "id": "fc875b69d2af06d61b0f64bedec6c66e",

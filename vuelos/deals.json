@@ -1,6 +1,6 @@
 {
- "generated_at": 1797185043.22642,
- "generated_at_str": "13/12/2026 12:04",
+ "generated_at": 1797188644.4133754,
+ "generated_at_str": "13/12/2026 13:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,26 +9,6 @@
   "VER"
  ],
  "deals": [
-  {
-   "id": "521279ab5f40c9fabe1357827fdb1780",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "CUN",
-   "destination_name": "Cancún",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 1078.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-11T20:25:00-06:00",
-   "return_at": "",
-   "duration": 130,
-   "link": "https://www.aviasales.com/search/MEX1101CUN1?t=VB17996991001799710500000130NLUCUN_521279ab5f40c9fabe1357827fdb1780_4513&search_date=13122026&expected_price_uuid=01a26f57-16a2-8031-2793-e2c207467cb8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Vr_uD2BiDRNQPfl-6eUFlw&expected_price_source=share&expected_price_currency=mxn&expected_price=1078",
-   "title": "Flight deals from Mexico City to Cancun",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270111-521279ab/"
-  },
   {
    "id": "d5051372c586411ef5978453ead5636f",
    "kind": "flight",
@@ -68,6 +48,26 @@
    "link": "https://www.aviasales.com/search/MEX2001PUJ1?t=DM18004647001800487740000264NLUPUJ_bf10796822e91efcbdb52a7b87765775_17348&search_date=13122026&expected_price_uuid=01a2704c-3b33-8031-6c2e-4996e5bb9ade&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wzttcNdMf_OV4faXbkV3Zg&expected_price_source=share&expected_price_currency=mxn&expected_price=4143",
    "title": "Flight deals from Mexico City to Punta Cana",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-punta-cana-20270120-bf107968/"
+  },
+  {
+   "id": "bae5f5200187a3f1fc9d620d761eb537",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "BOG",
+   "destination_name": "Bogotá",
+   "airline": "DM",
+   "airline_title": "Arajet",
+   "logo": "https://pics.avs.io/600/232/DM.png",
+   "logo_tipo": "lockup",
+   "price": 4317.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-24T23:34:00-06:00",
+   "return_at": "",
+   "duration": 526,
+   "link": "https://www.aviasales.com/search/MEX2412BOG1?t=DM17981552401798190400000526NLUSDQBOG_bae5f5200187a3f1fc9d620d761eb537_18077&search_date=13122026&expected_price_uuid=01a270b3-4240-8030-6ab3-3101ff77b419&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=9O_RWfRW5diQhyUPACUBfA&expected_price_source=share&expected_price_currency=mxn&expected_price=4317",
+   "title": "Flight deals from Mexico City to Bogota",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-bogota-20261224-bae5f520/"
   },
   {
    "id": "e028b8d03c3b2d4021d99c5705b6fcd6",

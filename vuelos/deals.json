@@ -1,6 +1,6 @@
 {
- "generated_at": 1797174245.5251367,
- "generated_at_str": "13/12/2026 09:04",
+ "generated_at": 1797177843.0800211,
+ "generated_at_str": "13/12/2026 10:04",
  "origins": [
   "MEX",
   "GDL",
@@ -68,6 +68,26 @@
    "link": "https://www.aviasales.com/search/MEX0103BWI1?t=F918038943001803978780001348MEXMIASJUBWI_8de9cb50ed0b26b632c9f2b0228eb77e_16315&search_date=13122026&expected_price_uuid=01a26fa8-6385-8031-66ca-98e2b7e0b675&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ctMukyD398-TNx1IUgCkSw&expected_price_source=share&expected_price_currency=mxn&expected_price=3897",
    "title": "Flight deals from Mexico City to Baltimore",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-baltimore-20270301-8de9cb50/"
+  },
+  {
+   "id": "d5051372c586411ef5978453ead5636f",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "CTG",
+   "destination_name": "Cartagena de Indias",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 3916.0,
+   "currency": "MXN",
+   "departure_at": "2027-03-16T17:01:00-06:00",
+   "return_at": "",
+   "duration": 244,
+   "link": "https://www.aviasales.com/search/MEX1603CTG1?t=VB18052164601805234700000244NLUCTG_d5051372c586411ef5978453ead5636f_16398&search_date=13122026&expected_price_uuid=01a2700a-1c58-8030-2e57-78d41ec48014&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lp7ZOhizWPq2EtAe6qEIVg&expected_price_source=share&expected_price_currency=mxn&expected_price=3916",
+   "title": "Flight deals from Mexico City to Cartagena",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cartagena-de-indias-20270316-d5051372/"
   },
   {
    "id": "e028b8d03c3b2d4021d99c5705b6fcd6",

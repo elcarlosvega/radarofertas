@@ -1,6 +1,6 @@
 {
- "generated_at": 1797170649.964638,
- "generated_at_str": "13/12/2026 08:04",
+ "generated_at": 1797174245.5251367,
+ "generated_at_str": "13/12/2026 09:04",
  "origins": [
   "MEX",
   "GDL",
@@ -48,6 +48,26 @@
    "link": "https://www.aviasales.com/search/MEX1412TIJ1?t=VB17972509201797273660000499NLUMTYTIJ_0c3815aea26c6f7b0396c3f730b74ca9_9784&search_date=13122026&expected_price_uuid=01a26f37-f953-8030-a5aa-496991b1d7a2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ts1cLnArGAeZ3iVbZh6MNQ&expected_price_source=share&expected_price_currency=mxn&expected_price=2337",
    "title": "Flight deals from Mexico City to Tijuana",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tijuana-20261214-0c3815ae/"
+  },
+  {
+   "id": "8de9cb50ed0b26b632c9f2b0228eb77e",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "BWI",
+   "destination_name": "Baltimore",
+   "airline": "F9",
+   "airline_title": "Frontier Airlines",
+   "logo": "https://pics.avs.io/600/150/F9.png",
+   "logo_tipo": "",
+   "price": 3897.0,
+   "currency": "MXN",
+   "departure_at": "2027-03-01T09:45:00-06:00",
+   "return_at": "",
+   "duration": 1348,
+   "link": "https://www.aviasales.com/search/MEX0103BWI1?t=F918038943001803978780001348MEXMIASJUBWI_8de9cb50ed0b26b632c9f2b0228eb77e_16315&search_date=13122026&expected_price_uuid=01a26fa8-6385-8031-66ca-98e2b7e0b675&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ctMukyD398-TNx1IUgCkSw&expected_price_source=share&expected_price_currency=mxn&expected_price=3897",
+   "title": "Flight deals from Mexico City to Baltimore",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-baltimore-20270301-8de9cb50/"
   },
   {
    "id": "e028b8d03c3b2d4021d99c5705b6fcd6",
@@ -110,24 +130,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-rio-de-janeiro-20270301-e02c496c/"
   },
   {
-   "id": "cf5252db5ab4f428d0c6a86fdd922d07",
+   "id": "89c3ae435b87a25a688be72bc99fe2db",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "BJS",
-   "destination_name": "Pekín",
-   "airline": "KE",
-   "airline_title": "Korean Air",
-   "logo": "https://pics.avs.io/600/150/KE.png",
+   "destination": "MAD",
+   "destination_name": "Ciudad de Madrid",
+   "airline": "EI",
+   "airline_title": "Aer Lingus",
+   "logo": "https://pics.avs.io/600/113/EI.png",
    "logo_tipo": "",
-   "price": 11127.0,
+   "price": 10497.0,
    "currency": "MXN",
-   "departure_at": "2027-02-18T00:25:00-06:00",
+   "departure_at": "2027-04-20T23:55:00-05:00",
    "return_at": "",
-   "duration": 2580,
-   "link": "https://www.aviasales.com/search/MEX1802BJS1?t=KE18029103001803115500002580MEXYVRICNPEK_cf5252db5ab4f428d0c6a86fdd922d07_46561&search_date=13122026&expected_price_uuid=01a26e5d-fbb4-8030-a5fe-6a40b27826df&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uICn2h_cXjZpC_xrUWEBHw&expected_price_source=share&expected_price_currency=mxn&expected_price=11127",
-   "title": "Flight deals from Mexico City to Beijing",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-pekin-20270218-cf5252db/"
+   "duration": 635,
+   "link": "https://www.aviasales.com/search/MEX2004MAD1?t=EI18082653001808332200000635MEXMAD_89c3ae435b87a25a688be72bc99fe2db_43951&search_date=13122026&expected_price_uuid=01a26fd4-a3c8-8030-25cc-0a2275ee047e&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=UoQpcEFxTFeUzKQbM8HrSw&expected_price_source=share&expected_price_currency=mxn&expected_price=10497",
+   "title": "Flight deals from Mexico City to Madrid",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ciudad-de-madrid-20270420-89c3ae43/"
   },
   {
    "id": "6ab28a67a577da4dec07fbbbe47bb142",

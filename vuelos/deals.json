@@ -1,6 +1,6 @@
 {
- "generated_at": 1797141844.2866912,
- "generated_at_str": "13/12/2026 00:04",
+ "generated_at": 1797145443.2549338,
+ "generated_at_str": "13/12/2026 01:04",
  "origins": [
   "MEX",
   "GDL",
@@ -50,24 +50,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guadalajara-20270326-4690d5ce/"
   },
   {
-   "id": "6499d3f1504a14796e20f63c50294c0f",
+   "id": "af61778238e45f083631da8c4867aa44",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "TQO",
-   "destination_name": "Municipio de Tulum",
-   "airline": "XN",
-   "airline_title": "XpressAir",
-   "logo": "https://pics.avs.io/600/150/XN.png",
-   "logo_tipo": "",
-   "price": 1717.0,
+   "destination": "PXM",
+   "destination_name": "Puerto Escondido",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 1387.0,
    "currency": "MXN",
-   "departure_at": "2026-12-15T09:30:00-06:00",
+   "departure_at": "2027-03-26T15:15:00-06:00",
    "return_at": "",
-   "duration": 115,
-   "link": "https://www.aviasales.com/search/MEX1512TQO1?t=XN17973270001797337500000115NLUTQO_6499d3f1504a14796e20f63c50294c0f_7183&search_date=13122026&expected_price_uuid=01a26d59-2bdb-8040-a38d-d8f348c152cc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wZ0Barc_Praq4LtwZueCXg&expected_price_source=share&expected_price_currency=mxn&expected_price=1717",
-   "title": "Flight deals from Mexico City to Tulum",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-municipio-de-tulum-20261215-6499d3f1/"
+   "duration": 73,
+   "link": "https://www.aviasales.com/search/MEX2603PXM1?t=VB18060741001806078480000073NLUPXM_af61778238e45f083631da8c4867aa44_5805&search_date=13122026&expected_price_uuid=01a26e0c-95f6-8030-2f43-20412ca02ec7&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=_hARdVuvyHAoqL-xhm6WcQ&expected_price_source=share&expected_price_currency=mxn&expected_price=1387",
+   "title": "Flight deals from Mexico City to Puerto Escondido",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-puerto-escondido-20270326-af617782/"
   },
   {
    "id": "25058b5c056ec442d6ec32d5188c243d",
@@ -130,7 +130,7 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-nueva-york-20261224-a86624fa/"
   },
   {
-   "id": "8c01ae182b02b2942f181bdbcd31134c",
+   "id": "e028b8d03c3b2d4021d99c5705b6fcd6",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -140,14 +140,14 @@
    "airline_title": "Arajet",
    "logo": "https://pics.avs.io/600/232/DM.png",
    "logo_tipo": "lockup",
-   "price": 5555.0,
+   "price": 5539.0,
    "currency": "MXN",
-   "departure_at": "2026-12-24T10:06:00-06:00",
+   "departure_at": "2026-12-30T17:05:00-06:00",
    "return_at": "",
-   "duration": 824,
-   "link": "https://www.aviasales.com/search/MEX2412SAO1?t=DM17981067601798167000000824NLUPUJGRU_8c01ae182b02b2942f181bdbcd31134c_23245&search_date=13122026&expected_price_uuid=01a26cf2-4740-8040-6a35-8e8e314ad175&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5RASnjU2jAhl0tZqR4DKfA&expected_price_source=share&expected_price_currency=mxn&expected_price=5555",
+   "duration": 785,
+   "link": "https://www.aviasales.com/search/MEX3012SAO1?t=DM17986503001798708200000785NLUPUJGRU_e028b8d03c3b2d4021d99c5705b6fcd6_23178&search_date=13122026&expected_price_uuid=01a26e14-d514-8040-640f-efe8a7bba81b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dCjMmViKRed9YYGt9y9Hbw&expected_price_source=share&expected_price_currency=mxn&expected_price=5539",
    "title": "Flight deals from Mexico City to Sao Paulo",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-sao-paulo-20261224-8c01ae18/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-sao-paulo-20261230-e028b8d0/"
   },
   {
    "id": "15bbe45e44152fc4aae2bf7cf06c3b4c",
@@ -170,6 +170,46 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-buenos-aires-20261228-15bbe45e/"
   },
   {
+   "id": "b1e8bf130f8fda93f3f107e09d6652b2",
+   "kind": "flight",
+   "origin": "MTY",
+   "origin_name": "Monterrey",
+   "destination": "SEL",
+   "destination_name": "Seúl",
+   "airline": "KE",
+   "airline_title": "Korean Air",
+   "logo": "https://pics.avs.io/600/150/KE.png",
+   "logo_tipo": "",
+   "price": 12517.0,
+   "currency": "MXN",
+   "departure_at": "2027-02-01T09:38:00-06:00",
+   "return_at": "",
+   "duration": 3172,
+   "link": "https://www.aviasales.com/search/MTY0102SEL1?t=KE18014746801801719000003172MTYQROLASSFOICN_b1e8bf130f8fda93f3f107e09d6652b2_52379&search_date=13122026&expected_price_uuid=01a26e21-7480-8030-e47b-befde8d9067f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RLVxgWe0Y_ulsJFVJ4cSyQ&expected_price_source=share&expected_price_currency=mxn&expected_price=12517",
+   "title": "Flight deals from Monterrey to Seoul",
+   "micro": "/oferta/vuelos/vuelo-monterrey-seul-20270201-b1e8bf13/"
+  },
+  {
+   "id": "fc875b69d2af06d61b0f64bedec6c66e",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "BEG",
+   "destination_name": "Belgrado",
+   "airline": "AM",
+   "airline_title": "Aeromexico",
+   "logo": "https://pics.avs.io/600/106/AM.png",
+   "logo_tipo": "",
+   "price": 13311.0,
+   "currency": "MXN",
+   "departure_at": "2027-02-01T17:55:00-06:00",
+   "return_at": "",
+   "duration": 1300,
+   "link": "https://www.aviasales.com/search/MEX0102BEG1?t=AM18015045001801607700001300MEXMADZRHBEG_fc875b69d2af06d61b0f64bedec6c66e_55702&search_date=13122026&expected_price_uuid=01a26e25-dab1-8030-62d8-d0e9e1bf49cc&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=oY3ImPy7yCd3mX6oEs3cxQ&expected_price_source=share&expected_price_currency=mxn&expected_price=13311",
+   "title": "Flight deals from Mexico City to Belgrade",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-belgrado-20270201-fc875b69/"
+  },
+  {
    "id": "3e72d4b588b96e7520bdf356a39a36f4",
    "kind": "flight",
    "origin": "MEX",
@@ -188,6 +228,26 @@
    "link": "https://www.aviasales.com/search/MEX1901TYO1?t=AM18003960001800513000001050MEXMTYNRT_3e72d4b588b96e7520bdf356a39a36f4_82043&search_date=13122026&expected_price_uuid=01a26da3-2b06-8030-ed20-cb1e522ef4f2&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=0qiN9XM-tlN4z-R4Zt6iGg&expected_price_source=share&expected_price_currency=mxn&expected_price=19606",
    "title": "Flight deals from Mexico City to Tokyo",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tokio-20270119-3e72d4b5/"
+  },
+  {
+   "id": "6f416661b4ecef268798783ad7a898c3",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "HKG",
+   "destination_name": "Hong Kong",
+   "airline": "AM",
+   "airline_title": "Aeromexico",
+   "logo": "https://pics.avs.io/600/106/AM.png",
+   "logo_tipo": "",
+   "price": 19743.0,
+   "currency": "MXN",
+   "departure_at": "2027-02-01T20:05:00-06:00",
+   "return_at": "",
+   "duration": 1630,
+   "link": "https://www.aviasales.com/search/MEX0102HKG1?t=AM18015123001801660500001630MEXICNHKG_6f416661b4ecef268798783ad7a898c3_82616&search_date=13122026&expected_price_uuid=01a26e1e-8631-8030-294f-62d1dc9c9477&static_fare_key=TY%7CP1%7CH1%7CL1_2_50%7CCH0%7CR0%7CTBC1&itinerary_key=U4O5H-36ypJ2gdyXj6RZRg&expected_price_source=share&expected_price_currency=mxn&expected_price=19743",
+   "title": "Flight deals from Mexico City to Hong Kong",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-hong-kong-20270201-6f416661/"
   }
  ]
 }

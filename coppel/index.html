@@ -40,24 +40,54 @@ gtag('config', 'G-6FC3YSTR2X');
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
 a{color:inherit}
-.skip{position:absolute;left:-999px;top:0;background:var(--dark);color:#fff;padding:8px 14px;z-index:99;border-radius:0 0 8px 0}.skip:focus{left:0}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--green-dk);outline-offset:2px}
-.nav{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.navin{max-width:1200px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:18px}
-.brand{display:flex;align-items:center;gap:9px;text-decoration:none;white-space:nowrap}
-.brand .logo{width:34px;height:34px;flex:none}
-.brand .bt{font-weight:900;font-size:1.02rem;line-height:1.05}
-.brand .bt small{display:block;font-size:.6rem;letter-spacing:.28em;color:var(--mut);font-weight:800}
-.tabs{display:flex;gap:2px;flex:1;flex-wrap:wrap}
-.tab{padding:8px 12px;border-radius:9px;font-size:.87rem;font-weight:650;color:var(--mut);text-decoration:none}
-.tab:hover{color:var(--ink);background:#eef1f4}
-.tab.on{color:var(--ink);position:relative}
-.tab.on::after{content:"";position:absolute;left:12px;right:12px;bottom:3px;height:2.5px;background:var(--green);border-radius:2px}
-.tab.soon{opacity:.6;pointer-events:none}
-.tab.soon::after{content:" · pronto";font-size:.68em;font-weight:600}
+/*CAB-CSS*/
+/* cabecera compartida: se edita en radar-ofertas/cabecera.py */
+html{scroll-padding-top:calc(var(--cab-h,64px) + 16px)}
+.skip{position:absolute;left:-999px;top:0;background:#0b0f14;color:#fff;padding:8px 14px;z-index:99;border-radius:0 0 8px 0}.skip:focus{left:0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.cab{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid #e6e9ee;color:#0d1117}
+.cab .navin{max-width:1200px;margin:0 auto;padding:12px 20px;display:flex;flex-wrap:nowrap;align-items:center;gap:18px}
+.cab .brand{display:flex;align-items:center;gap:9px;text-decoration:none;white-space:nowrap;color:inherit;position:relative}
+.cab .brand .logo{width:34px;height:34px;flex:none}
+.cab .brand .bt{font-weight:900;letter-spacing:.01em;font-size:1.02rem;line-height:1.05}
+.cab .brand .bt small{display:block;font-size:.6rem;letter-spacing:.28em;color:#65707e;font-weight:800}
+.cab .tabs{display:flex;gap:2px;flex:1 1 auto;flex-wrap:nowrap;overflow:visible;order:0}
+.cab .tab{display:block;padding:8px 12px;border-radius:9px;font-size:.87rem;font-weight:650;line-height:1.35;color:#5b6572;text-decoration:none;white-space:nowrap;position:relative;background:none;cursor:pointer}
+.cab .tab:hover{color:#0d1117;background:#eef1f4}
+.cab .tab.on{color:#0d1117;background:none}
+.cab .tab.on::after{content:"";position:absolute;left:12px;right:12px;bottom:3px;height:2.5px;background:#17c964;border-radius:2px}
+.cab .tmenu{position:relative}
+.cab summary.tab{list-style:none}
+.cab summary.tab::-webkit-details-marker{display:none}
+.cab summary svg{width:10px;height:10px;margin-left:5px;transition:transform .14s}
+.cab .tmenu[open] summary svg{transform:rotate(180deg)}
+.cab .tpanel{position:absolute;top:calc(100% + 8px);left:0;min-width:236px;background:#fff;border:1px solid #e6e9ee;border-radius:14px;box-shadow:0 16px 34px rgba(13,17,23,.14);padding:8px;display:grid;gap:2px}
+.cab .tmenu:not([open]) .tpanel{display:none}
+.cab .tpanel a{display:flex;align-items:center;gap:10px;padding:11px 12px;border-radius:9px;font-size:.88rem;font-weight:650;color:#0d1117;text-decoration:none}
+.cab .tpanel a:hover{background:#eef1f4}
+.cab .tpanel a[aria-current]{background:#e7f9ef;color:#0a7a3d}
+.cab .tpanel i{width:9px;height:9px;border-radius:50%;flex:none}
+.cab a:focus-visible,.cab summary:focus-visible{outline:2px solid #0a7a3d;outline-offset:2px}
+.cab .tgtop{display:inline-flex;align-items:center;gap:0;margin-left:auto;background:#0b0f14;color:#fff;padding:10px 17px;border-radius:12px;font-weight:800;font-size:.85rem;text-decoration:none;white-space:nowrap;box-shadow:0 0 0 3px rgba(23,201,100,.22),0 6px 16px rgba(11,15,20,.25)}
+.cab .tgtop:hover{box-shadow:0 0 0 3px rgba(23,201,100,.4),0 8px 18px rgba(11,15,20,.3)}
+[tabindex="-1"]:focus{outline:none}
+/* por debajo de 720 px logo, menu y boton ya no caben en una fila: el menu baja */
+@media(max-width:719px){
+  html{scroll-padding-top:calc(var(--cab-h,104px) + 14px)}
+  .cab .navin{flex-wrap:wrap;gap:8px 10px;padding:10px 14px 6px}
+  .cab .tabs{order:3;flex:0 0 100%;justify-content:space-between;position:relative}
+  .cab .tab{padding:7px 8px}
+  .cab .tab.on::after{left:8px;right:8px}
+  .cab .tgtop{padding:9px 13px}
+  .cab .tmenu{position:static}
+  .cab .tpanel{left:0;right:0;grid-template-columns:1fr 1fr}
+}
+@media(max-width:374px){.cab .cl{display:none}}
+@media(prefers-reduced-motion:reduce){.cab summary svg{transition:none}}
+/*/CAB-CSS*/
 .dotlive{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(23,201,100,.55);animation:pulse 1.8s infinite;display:inline-block}
 @keyframes pulse{70%{box-shadow:0 0 0 7px rgba(23,201,100,0)}100%{box-shadow:0 0 0 0 rgba(23,201,100,0)}}
-.tgtop{display:inline-flex;align-items:center;gap:8px;background:var(--dark);color:#fff;padding:10px 17px;border-radius:12px;font-weight:800;font-size:.85rem;text-decoration:none;white-space:nowrap;box-shadow:0 0 0 3px rgba(23,201,100,.22),0 6px 16px rgba(11,15,20,.25)}
 .hero{background:radial-gradient(760px 300px at 82% 0%,var(--sbg),transparent 65%),linear-gradient(180deg,#fff,var(--bg));border-bottom:1px solid var(--line)}
 .heroin{max-width:1200px;margin:0 auto;padding:36px 20px 46px}
 .chip{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font-size:.7rem;font-weight:800;letter-spacing:.14em}
@@ -98,10 +128,6 @@ h1 em{color:var(--sac);font-style:normal}
 footer{border-top:1px solid var(--line);background:#fff;padding:22px 20px;color:var(--mut);font-size:.72rem;text-align:center;line-height:1.6}
 footer a{color:var(--green-dk);font-weight:700}
 @media(max-width:640px){
-  .navin{flex-wrap:wrap;gap:10px}
-  .tabs{order:3;flex:0 0 100%;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch}
-  .tab{white-space:nowrap;padding:7px 10px}
-  .tgtop{margin-left:auto;padding:9px 13px}
   .grid{grid-template-columns:repeat(2,1fr);gap:10px}
   .cb{padding:10px 11px 12px}.pn{font-size:1.08rem}
 }
@@ -117,33 +143,16 @@ footer a{color:var(--green-dk);font-weight:700}
 </script>
 </head>
 <body>
-<a class="skip" href="#grid">Saltar al contenido</a>
-<nav class="nav">
-  <div class="navin">
-    <a class="brand" href="/" aria-label="Radar Ofertas MX — inicio">
-      <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0b0f14"/><circle cx="32" cy="32" r="21" fill="none" stroke="#17c964" stroke-width="3" opacity=".45"/><circle cx="32" cy="32" r="12" fill="none" stroke="#17c964" stroke-width="3" opacity=".8"/><circle cx="32" cy="32" r="4.5" fill="#17c964"/></svg>
-      <span class="bt">RADAR<small>OFERTAS MX</small></span>
-    </a>
-    <div class="tabs" id="tabs">
-      <a class="tab" href="/">Inicio</a>
-      <a class="tab" href="/vuelos/">✈ Vuelos</a>
-      <a class="tab" href="/palacio/">Palacio</a>
-      <a class="tab" href="/amazon/">Amazon</a>
-      <a class="tab" href="/costco/">Costco</a>
-      <a class="tab" href="/mercadolibre/">MeLi</a>
-      <a class="tab" href="/coppel/">Coppel</a>
-      <a class="tab" href="/liverpool/">Liverpool</a>
-    </div>
-    <a class="tgtop" href="https://t.me/RadarOfertasMex" target="_blank" rel="noopener">✈ Unirme al Telegram</a>
-  </div>
-</nav>
+<a class="skip" href="#cnt">Saltar al contenido</a>
+<!--CAB--><nav class="nav cab" aria-label="Principal"><div class="navin"><a class="brand" href="/"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0b0f14"/><circle cx="32" cy="32" r="21" fill="none" stroke="#17c964" stroke-width="3" opacity=".45"/><circle cx="32" cy="32" r="12" fill="none" stroke="#17c964" stroke-width="3" opacity=".8"/><circle cx="32" cy="32" r="4.5" fill="#17c964"/></svg><span class="bt">RADAR <small>OFERTAS MX</small></span><span class="vh"> — inicio</span></a><div class="tabs"><a class="tab" href="/">Inicio</a><a class="tab" href="/ofertas/">Categorías</a><details class="tmenu"><summary class="tab on">Tiendas<span class="vh">, estás en Coppel</span><svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m1 3 4 4 4-4"/></svg></summary><div class="tpanel"><a href="/palacio/"><i style="background:#b08d2f"></i>Palacio de Hierro</a><a href="/amazon/"><i style="background:#e47911"></i>Amazon</a><a href="/costco/"><i style="background:#e11d2a"></i>Costco</a><a href="/mercadolibre/"><i style="background:#e6c800"></i>Mercado Libre</a><a href="/coppel/" aria-current="page"><i style="background:#2b7cf0"></i>Coppel</a><a href="/liverpool/"><i style="background:#E10098"></i>Liverpool</a></div></details><a class="tab" href="/vuelos/">Vuelos</a></div><a class="tgtop" href="https://t.me/RadarOfertasMex" target="_blank" rel="noopener"><span class="cl">Unirme al&nbsp;</span>Telegram</a></div></nav><script>(function(){var n=document.querySelector('.cab'),d=n.querySelector('details'),r=document.documentElement;function m(){r.style.setProperty('--cab-h',n.offsetHeight+'px')}if(window.ResizeObserver)new ResizeObserver(m).observe(n);else m();document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))d.open=false});d.addEventListener('focusout',function(e){if(e.relatedTarget&&!d.contains(e.relatedTarget))d.open=false});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus()}})})();</script><!--/CAB-->
 <header class="hero">
   <div class="heroin">
     <span class="chip"><span class="sq"></span> RADAR COPPEL <span class="dotlive"></span></span>
     <h1>Ofertas de <em>Coppel</em> cazadas cada hora.</h1>
-    <div class="sub" id="sub">4,224 ofertas activas · actualizado 15/12/2026 15:08</div>
+    <div class="sub" id="sub">4,227 ofertas activas · actualizado 15/12/2026 16:11</div>
   </div>
 </header>
+<main>
 <div class="searchbox">
   <div class="searchin">
     <label class="sfield">
@@ -160,10 +169,11 @@ footer a{color:var(--green-dk);font-weight:700}
     </div>
   </div>
 </div>
-<div class="cnt" id="cnt" aria-live="polite"></div>
+<div class="cnt" id="cnt" aria-live="polite" tabindex="-1"></div>
 <div class="grid" id="grid"><a class="card" href="/oferta/coppel/sala-de-4-modulos-makora-morelli-con-memory-foam-color-gris-claro-78912086/"><span class="bpct">-59%</span><div class="imgb"><img loading="lazy" src="https://cdn5.coppel.com/mkp/78912086-1.jpg" alt="Sala De 4 Módulos Makora Morelli Con Memory Foam Color Gris Claro Chenille Respaldo Reclinable De 3 Posiciones"></div><div class="cb"><div class="nm">Sala De 4 Módulos Makora Morelli Con Memory Foam Color Gris Claro Chenille Respaldo Reclinable De 3 Posiciones</div><div class="catl">Salas</div><div class="pr"><span class="pn">$14,690</span><span class="po">$35,999</span></div><div class="sv">Ahorras $21,309 (59%)</div><span class="go">Ver oferta →</span></div></a><a class="card" href="/oferta/coppel/sala-de-4-modulos-makora-morelli-con-memory-foam-color-oxford-78912089/"><span class="bpct">-59%</span><div class="imgb"><img loading="lazy" src="https://cdn5.coppel.com/mkp/78912089-1.jpg" alt="Sala De 4 Módulos Makora Morelli Con Memory Foam Color Oxford Chenille Respaldo Reclinable De 3 Posiciones"></div><div class="cb"><div class="nm">Sala De 4 Módulos Makora Morelli Con Memory Foam Color Oxford Chenille Respaldo Reclinable De 3 Posiciones</div><div class="catl">Salas</div><div class="pr"><span class="pn">$14,690</span><span class="po">$35,999</span></div><div class="sv">Ahorras $21,309 (59%)</div><span class="go">Ver oferta →</span></div></a><a class="card" href="/oferta/coppel/sala-de-4-modulos-makora-morelli-con-memory-foam-color-chocolate-78912090/"><span class="bpct">-59%</span><div class="imgb"><img loading="lazy" src="https://cdn5.coppel.com/mkp/78912090-1.jpg" alt="Sala De 4 Módulos Makora Morelli Con Memory Foam Color Chocolate Chenille Respaldo Reclinable De 3 Posiciones"></div><div class="cb"><div class="nm">Sala De 4 Módulos Makora Morelli Con Memory Foam Color Chocolate Chenille Respaldo Reclinable De 3 Posiciones</div><div class="catl">Salas</div><div class="pr"><span class="pn">$14,690</span><span class="po">$35,999</span></div><div class="sv">Ahorras $21,309 (59%)</div><span class="go">Ver oferta →</span></div></a><a class="card" href="/oferta/coppel/sala-de-4-modulos-makora-morelli-con-memory-foam-color-azul-chenille-747292047/"><span class="bpct">-59%</span><div class="imgb"><img loading="lazy" src="https://cdn5.coppel.com/mkp/747292047-1.jpg" alt="Sala De 4 Módulos Makora Morelli Con Memory Foam Color Azul Chenille Respaldo Reclinable De 3 Posiciones"></div><div class="cb"><div class="nm">Sala De 4 Módulos Makora Morelli Con Memory Foam Color Azul Chenille Respaldo Reclinable De 3 Posiciones</div><div class="catl">Salas</div><div class="pr"><span class="pn">$14,690</span><span class="po">$35,999</span></div><div class="sv">Ahorras $21,309 (59%)</div><span class="go">Ver oferta →</span></div></a><a class="card" href="/oferta/coppel/batidora-de-pedestal-kochstelle-de-metal-negra-800-w-de-potencia-y-6-73851198/"><span class="bpct">-68%</span><div class="imgb"><img loading="lazy" src="https://cdn5.coppel.com/mkp/73851198-1.jpg" alt="Batidora de Pedestal Kochstelle de Metal Negra 800 w de Potencia y 6 Velocidades Ajustables más Pulso"></div><div class="cb"><div class="nm">Batidora de Pedestal Kochstelle de Metal Negra 800 w de Potencia y 6 Velocidades Ajustables más Pulso</div><div class="catl">Electrodomesticos</div><div class="pr"><span class="pn">$2,199</span><span class="po">$6,899</span></div><div class="sv">Ahorras $4,700 (68%)</div><span class="go">Ver oferta →</span></div></a><a class="card" href="/oferta/coppel/generica-escritorio-gamer-trollino-wengue-y-azul-con-luz-led-virtual-747696001/"><span class="bpct">-63%</span><div class="imgb"><img loading="lazy" src="https://cdn5.coppel.com/mkp/747696001-1.jpg" alt="Genérica Escritorio Gamer Trollino Wengue Y Azul Con Luz Led Virtual Muebles"></div><div class="cb"><div class="nm">Genérica Escritorio Gamer Trollino Wengue Y Azul Con Luz Led Virtual Muebles</div><div class="catl">PC Gaming</div><div class="pr"><span class="pn">$5,169</span><span class="po">$13,919</span></div><div class="sv">Ahorras $8,750 (63%)</div><span class="go">Ver oferta →</span></div></a><a class="card" href="/oferta/coppel/pantalla-insignia-40-smart-tv-full-hd-led-f401-series-fire-tv-alexa-749866512/"><span class="bpct">-65%</span><div class="imgb"><img loading="lazy" src="https://cdn5.coppel.com/mkp/749866512-1.jpg" alt="Pantalla Insignia 40&quot; Smart Tv Full Hd Led F401 Series Fire Tv Alexa Wifi Bluetooth"></div><div class="cb"><div class="nm">Pantalla Insignia 40&quot; Smart Tv Full Hd Led F401 Series Fire Tv Alexa Wifi Bluetooth</div><div class="catl">Pantallas</div><div class="pr"><span class="pn">$3,499</span><span class="po">$9,999</span></div><div class="sv">Ahorras $6,500 (65%)</div><span class="go">Ver oferta →</span></div></a><a class="card" href="/oferta/coppel/horno-de-microondas-campana-whirlpool-1-9-pies-wmha9019hz-plateado-639273/"><span class="bpct">-58%</span><div class="imgb"><img loading="lazy" src="https://cdn5.coppel.com/pm/6392733-1.jpg" alt="Horno de Microondas Campana Whirlpool 1.9 Pies WMHA9019HZ Plateado"></div><div class="cb"><div class="nm">Horno de Microondas Campana Whirlpool 1.9 Pies WMHA9019HZ Plateado</div><div class="catl">Electrodomesticos</div><div class="pr"><span class="pn">$13,999</span><span class="po">$33,199</span></div><div class="sv">Ahorras $19,200 (58%)</div><span class="go">Ver oferta →</span></div></a><a class="card" href="/oferta/coppel/sala-modular-doble-chaise-makora-marietta-con-memory-foam-color-gris-747286139/"><span class="bpct">-57%</span><div class="imgb"><img loading="lazy" src="https://cdn5.coppel.com/mkp/747286139-1.jpg" alt="Sala Modular Doble Chaise Makora Marietta Con Memory Foam Color Gris Claro Lino Respaldo Reclinable De 3 Posiciones"></div><div class="cb"><div class="nm">Sala Modular Doble Chaise Makora Marietta Con Memory Foam Color Gris Claro Lino Respaldo Reclinable De 3 Posiciones</div><div class="catl">Salas</div><div class="pr"><span class="pn">$14,990</span><span class="po">$34,990</span></div><div class="sv">Ahorras $20,000 (57%)</div><span class="go">Ver oferta →</span></div></a><a class="card" href="/oferta/coppel/sala-modular-doble-chaise-makora-marietta-con-memory-foam-color-747286138/"><span class="bpct">-57%</span><div class="imgb"><img loading="lazy" src="https://cdn5.coppel.com/mkp/747286138-1.jpg" alt="Sala Modular Doble Chaise Makora Marietta Con Memory Foam Color Oxford Lino Respaldo Reclinable De 3 Posiciones"></div><div class="cb"><div class="nm">Sala Modular Doble Chaise Makora Marietta Con Memory Foam Color Oxford Lino Respaldo Reclinable De 3 Posiciones</div><div class="catl">Salas</div><div class="pr"><span class="pn">$14,990</span><span class="po">$34,990</span></div><div class="sv">Ahorras $20,000 (57%)</div><span class="go">Ver oferta →</span></div></a><a class="card" href="/oferta/coppel/sala-modular-doble-chaise-makora-marietta-con-memory-foam-color-747286140/"><span class="bpct">-57%</span><div class="imgb"><img loading="lazy" src="https://cdn5.coppel.com/mkp/747286140-1.jpg" alt="Sala Modular Doble Chaise Makora Marietta Con Memory Foam Color Chocolate Lino Respaldo Reclinable De 3 Posiciones"></div><div class="cb"><div class="nm">Sala Modular Doble Chaise Makora Marietta Con Memory Foam Color Chocolate Lino Respaldo Reclinable De 3 Posiciones</div><div class="catl">Salas</div><div class="pr"><span class="pn">$14,990</span><span class="po">$34,990</span></div><div class="sv">Ahorras $20,000 (57%)</div><span class="go">Ver oferta →</span></div></a><a class="card" href="/oferta/coppel/sala-modular-doble-chaise-makora-marietta-con-memory-foam-color-azul-747286141/"><span class="bpct">-57%</span><div class="imgb"><img loading="lazy" src="https://cdn5.coppel.com/mkp/747286141-1.jpg" alt="Sala Modular Doble Chaise Makora Marietta Con Memory Foam Color Azul Lino Respaldo Reclinable De 3 Posiciones"></div><div class="cb"><div class="nm">Sala Modular Doble Chaise Makora Marietta Con Memory Foam Color Azul Lino Respaldo Reclinable De 3 Posiciones</div><div class="catl">Salas</div><div class="pr"><span class="pn">$14,990</span><span class="po">$34,990</span></div><div class="sv">Ahorras $20,000 (57%)</div><span class="go">Ver oferta →</span></div></a></div>
 <button class="masbtn" id="masbtn" hidden type="button">Ver más ofertas</button>
 <div class="empty" id="empty" style="display:none"></div>
+</main>
 <footer>
   Radar Ofertas MX no es una tienda ni está afiliada oficialmente a las marcas referidas. Verifica siempre el precio final en el sitio oficial antes de comprar.<br>
   <a href="https://t.me/RadarOfertasMex" target="_blank" rel="noopener">Únete al Telegram</a> · actualizado automáticamente cada hora.<br>
@@ -191,7 +201,7 @@ function cardHtml(d){
   return '<a class="card" href="'+esc(ofertaUrl(d))+'">'+
     '<span class="bpct">-'+Math.round(d.pct||0)+'%</span>'+
     '<span class="schip">COPPEL</span>'+
-    '<div class="imgb">'+(safeUrl(d.img)?'<img loading="lazy" onerror="this.remove()" src="'+esc(safeUrl(d.img))+'" alt="'+esc(d.name)+'">':'')+'</div>'+
+    '<div class="imgb">'+(safeUrl(d.img)?'<img loading="lazy" onerror="this.remove()" src="'+esc(safeUrl(d.img))+'" alt="">':'')+'</div>'+
     '<div class="cb">'+
     '<div class="nm">'+esc(d.name)+'</div>'+
     '<div class="catl">'+esc(d.category)+'</div>'+
@@ -218,8 +228,6 @@ function render(){
 document.getElementById('q').addEventListener('input',function(e){q=e.target.value.trim();MOSTRAR=PAGINA;render();});
 document.getElementById('sort').addEventListener('change',function(e){sort=e.target.value;render();});
 document.getElementById('masbtn').addEventListener('click',function(){MOSTRAR+=PAGINA;render();});
-// marca la pestaña activa según la URL
-(function(){var p=location.pathname.replace(/index\.html$/,'');var ts=document.querySelectorAll('#tabs a.tab');for(var i=0;i<ts.length;i++){var h=ts[i].getAttribute('href');if(h===p||(h!=='/'&&p.indexOf(h)===0)){ts[i].className+=' on';}}})();
 fetch('deals.json?_='+Date.now(),{cache:'no-store'}).then(function(r){return r.json();}).then(function(d){
   ALL=(d&&d.deals)||[];
   if(window.RadarBusqueda)ALL.forEach(function(x){x._tokens=RadarBusqueda.tokensDe(x,OFERTA_STORE);});

@@ -1,6 +1,6 @@
 {
- "generated_at": 1797293056.53426,
- "generated_at_str": "14/12/2026 18:04",
+ "generated_at": 1797296643.804637,
+ "generated_at_str": "14/12/2026 19:04",
  "origins": [
   "MEX",
   "GDL",
@@ -130,6 +130,26 @@
    "micro": "/oferta/vuelos/vuelo-guadalajara-cancun-20261217-e6c20655/"
   },
   {
+   "id": "5a19e63c3e6f5b4852b950ba823da262",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "SJO",
+   "destination_name": "San José",
+   "airline": "Q6",
+   "airline_title": "Volaris Costa Rica",
+   "logo": "https://pics.avs.io/600/150/Q6.png",
+   "logo_tipo": "",
+   "price": 4529.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-16T18:55:00-06:00",
+   "return_at": "",
+   "duration": 177,
+   "link": "https://www.aviasales.com/search/MEX1601SJO1?t=Q618001257001800136320000177MEXSJO_5a19e63c3e6f5b4852b950ba823da262_19009&search_date=14122026&expected_price_uuid=01a2761c-3272-8031-2a01-4ed61a280bc1&static_fare_key=TY%7CP0%7CH1%7CL1_1_15%7CCH1%7CR0%7CTBC1&itinerary_key=HRC-ZrkGYUw0tkoF3RBazw&expected_price_source=share&expected_price_currency=mxn&expected_price=4529",
+   "title": "Flight deals from Mexico City to San Jose",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-san-jose-20270116-5a19e63c/"
+  },
+  {
    "id": "b7595b9042116186cb4d017b78ffdd98",
    "kind": "flight",
    "origin": "MEX",
@@ -208,26 +228,6 @@
    "link": "https://www.aviasales.com/search/MEX0505IST1?t=AM18095361001809629100001010MEXCDGIST_926fda1f5a6cb19762269e3f00904699_71309&search_date=14122026&expected_price_uuid=01a27678-7bd3-8040-ac71-fcbfc29c68d2&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=TllNt1CgO1rwMKeYG3n3mQ&expected_price_source=share&expected_price_currency=mxn&expected_price=16988",
    "title": "Flight deals from Mexico City to Istanbul",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270505-926fda1f/"
-  },
-  {
-   "id": "ad244defb292a623896d93dfc1d8be5e",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "EVN",
-   "destination_name": "Ereván",
-   "airline": "TK",
-   "airline_title": "Turkish Airlines",
-   "logo": "https://pics.avs.io/600/150/TK.png",
-   "logo_tipo": "",
-   "price": 24999.0,
-   "currency": "MXN",
-   "departure_at": "2027-04-01T09:00:00-06:00",
-   "return_at": "",
-   "duration": 1300,
-   "link": "https://www.aviasales.com/search/MEX0104EVN1?t=TK18065700001806684000001300MEXISTEVN_ad244defb292a623896d93dfc1d8be5e_104929&search_date=14122026&expected_price_uuid=01a275d7-f0b3-8030-af0c-cf0d3199695e&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=LCQq1VFNxxfN8E2VF9gzhQ&expected_price_source=share&expected_price_currency=mxn&expected_price=24999",
-   "title": "Flight deals from Mexico City to Yerevan",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-erevan-20270401-ad244def/"
   }
  ]
 }

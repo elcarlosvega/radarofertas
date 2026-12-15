@@ -1,6 +1,6 @@
 {
- "generated_at": 1797321843.5409355,
- "generated_at_str": "15/12/2026 02:04",
+ "generated_at": 1797325443.572775,
+ "generated_at_str": "15/12/2026 03:04",
  "origins": [
   "MEX",
   "GDL",
@@ -68,6 +68,26 @@
    "link": "https://www.aviasales.com/search/MEX2812SDQ1?t=DM17985008401798523340000255NLUSDQ_c5484824b28df9c5fe60bbbbf2a63c2e_29330&search_date=15122026&expected_price_uuid=01a277fc-a3c6-8030-a4b4-668672f0fb5e&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=PP9fLdOXS8nq6PBWJdtZ1w&expected_price_source=share&expected_price_currency=mxn&expected_price=6979",
    "title": "Flight deals from Mexico City to Santo Domingo",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-santo-domingo-20261228-c5484824/"
+  },
+  {
+   "id": "6462ff0cc933b810b03dc4f9970c79ed",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "IST",
+   "destination_name": "Estambul",
+   "airline": "EI",
+   "airline_title": "Aer Lingus",
+   "logo": "https://pics.avs.io/600/113/EI.png",
+   "logo_tipo": "",
+   "price": 17274.0,
+   "currency": "MXN",
+   "departure_at": "2027-02-06T12:50:00-06:00",
+   "return_at": "",
+   "duration": 1025,
+   "link": "https://www.aviasales.com/search/MEX0602IST1?t=EI18019182001802012100001025MEXMADIST_6462ff0cc933b810b03dc4f9970c79ed_72593&search_date=15122026&expected_price_uuid=01a278b2-a60b-8031-26d0-12420cc2fa80&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH1%7CR0%7CTBC1&itinerary_key=SjvVN3MXD_135qb_AMbZJg&expected_price_source=share&expected_price_currency=mxn&expected_price=17274",
+   "title": "Flight deals from Mexico City to Istanbul",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270206-6462ff0c/"
   },
   {
    "id": "a40b5e5cf9ae602a8dd2ea8cd743a337",

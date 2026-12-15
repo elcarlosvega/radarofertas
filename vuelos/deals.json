@@ -1,6 +1,6 @@
 {
- "generated_at": 1797307447.3848925,
- "generated_at_str": "14/12/2026 22:04",
+ "generated_at": 1797311043.486033,
+ "generated_at_str": "14/12/2026 23:04",
  "origins": [
   "MEX",
   "GDL",
@@ -110,6 +110,26 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-bogota-20270303-9dafd1f7/"
   },
   {
+   "id": "c5484824b28df9c5fe60bbbbf2a63c2e",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "SDQ",
+   "destination_name": "Santo Domingo",
+   "airline": "DM",
+   "airline_title": "Arajet",
+   "logo": "https://pics.avs.io/600/232/DM.png",
+   "logo_tipo": "lockup",
+   "price": 6988.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-28T23:34:00-06:00",
+   "return_at": "",
+   "duration": 255,
+   "link": "https://www.aviasales.com/search/MEX2812SDQ1?t=DM17985008401798523340000255NLUSDQ_c5484824b28df9c5fe60bbbbf2a63c2e_29330&search_date=15122026&expected_price_uuid=01a277fc-a3c6-8030-a4b4-668672f0fb5e&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=PP9fLdOXS8nq6PBWJdtZ1w&expected_price_source=share&expected_price_currency=mxn&expected_price=6988",
+   "title": "Flight deals from Mexico City to Santo Domingo",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-santo-domingo-20261228-c5484824/"
+  },
+  {
    "id": "c84ba2aff2503b5c4c0fc19805e5faa4",
    "kind": "flight",
    "origin": "MEX",
@@ -168,6 +188,26 @@
    "link": "https://www.aviasales.com/search/MEX0905IST1?t=AM18098817001809974700001010MEXCDGIST_15dc12f08a31add98a0352eb323c432a_71334&search_date=14122026&expected_price_uuid=01a276e0-442b-8031-2e01-cb25c0dee6f8&static_fare_key=TY%7CP0%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=TllNt1CgO1rwMKeYG3n3mQ&expected_price_source=share&expected_price_currency=mxn&expected_price=16994",
    "title": "Flight deals from Mexico City to Istanbul",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270509-15dc12f0/"
+  },
+  {
+   "id": "a40b5e5cf9ae602a8dd2ea8cd743a337",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "TYO",
+   "destination_name": "Tokio",
+   "airline": "AM",
+   "airline_title": "Aeromexico",
+   "logo": "https://pics.avs.io/600/106/AM.png",
+   "logo_tipo": "",
+   "price": 19991.0,
+   "currency": "MXN",
+   "departure_at": "2027-04-28T22:10:00-05:00",
+   "return_at": "",
+   "duration": 1040,
+   "link": "https://www.aviasales.com/search/MEX2804TYO1?t=AM18089502001809066600001040MEXNRT_a40b5e5cf9ae602a8dd2ea8cd743a337_83904&search_date=15122026&expected_price_uuid=01a27804-34e3-8031-218c-d12ff6bf08c4&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=N7pVhFezru0eVi5nbm8Q5Q&expected_price_source=share&expected_price_currency=mxn&expected_price=19991",
+   "title": "Flight deals from Mexico City to Tokyo",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tokio-20270428-a40b5e5c/"
   }
  ]
 }

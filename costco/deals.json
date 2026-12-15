@@ -1,6 +1,6 @@
 {
- "generated_at": 1797311099.5623684,
- "generated_at_str": "14/12/2026 23:04",
+ "generated_at": 1797314696.822923,
+ "generated_at_str": "15/12/2026 00:04",
  "thresholds": {
   "min_pct": 25.0,
   "min_amount": 1500.0
@@ -22,6 +22,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 113,
    "h_min": 649.0,
+   "h_ayer": 649.0,
    "h_min7": 649.0,
    "h_min90": 649.0
   },
@@ -39,7 +40,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 26,
+   "h_dias": 27,
    "h_min": 9299.0,
    "h_ayer": 9299.0,
    "h_min7": 9299.0
@@ -100,6 +101,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 68,
    "h_min": 5999.0,
+   "h_ayer": 5999.0,
    "h_min7": 5999.0
   },
   {
@@ -116,7 +118,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796911526.9415438,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 21999.0,
    "h_ayer": 23999.0,
    "h_min7": 23999.0
@@ -135,7 +137,7 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797084321.6045876,
-   "h_dias": 60,
+   "h_dias": 61,
    "h_min": 2329.0,
    "h_ayer": 2549.0,
    "h_min7": 2549.0
@@ -154,7 +156,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795529126.0184846,
-   "h_dias": 30,
+   "h_dias": 31,
    "h_min": 8999.0,
    "h_ayer": 8999.0,
    "h_min7": 8999.0
@@ -173,7 +175,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796911526.9415438,
-   "h_dias": 29,
+   "h_dias": 30,
    "h_min": 21999.0,
    "h_ayer": 21999.0,
    "h_min7": 21999.0
@@ -192,8 +194,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 49,
+   "h_dias": 50,
    "h_min": 899.0,
+   "h_ayer": 899.0,
    "h_min7": 899.0
   },
   {
@@ -248,8 +251,9 @@
    "ends": "2027-01-06T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796483102.8083308,
-   "h_dias": 5,
-   "h_min": 999.0
+   "h_dias": 6,
+   "h_min": 999.0,
+   "h_ayer": 999.0
   },
   {
    "id": "661769",
@@ -265,8 +269,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 16,
+   "h_dias": 17,
    "h_min": 799.0,
+   "h_ayer": 799.0,
    "h_min7": 799.0
   },
   {
@@ -283,8 +288,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 599.0
+   "h_dias": 2,
+   "h_min": 599.0,
+   "h_ayer": 599.0
   },
   {
    "id": "706814",
@@ -300,7 +306,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796911526.9415438,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 22999.0,
    "h_ayer": 23999.0,
    "h_min7": 23999.0
@@ -319,7 +325,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796911526.9415438,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 25999.0,
    "h_ayer": 27999.0,
    "h_min7": 27999.0
@@ -338,9 +344,10 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796803508.412437,
-   "h_dias": 6,
+   "h_dias": 7,
    "h_min": 1999.0,
-   "h_ayer": 1999.0
+   "h_ayer": 1999.0,
+   "h_min7": 1999.0
   },
   {
    "id": "668513",
@@ -358,6 +365,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 75,
    "h_min": 37999.0,
+   "h_ayer": 37999.0,
    "h_min7": 37999.0
   },
   {
@@ -374,8 +382,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 27,
+   "h_dias": 28,
    "h_min": 8499.0,
+   "h_ayer": 8499.0,
    "h_min7": 8499.0
   },
   {
@@ -394,6 +403,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 29,
    "h_min": 8499.0,
+   "h_ayer": 8499.0,
    "h_min7": 8499.0
   },
   {
@@ -410,8 +420,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 27,
+   "h_dias": 28,
    "h_min": 8499.0,
+   "h_ayer": 8499.0,
    "h_min7": 8499.0
   },
   {
@@ -428,8 +439,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 27,
+   "h_dias": 28,
    "h_min": 8499.0,
+   "h_ayer": 8499.0,
    "h_min7": 8499.0
   },
   {
@@ -564,7 +576,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796627105.5906014,
-   "h_dias": 37,
+   "h_dias": 38,
    "h_min": 11799.0,
    "h_ayer": 11799.0,
    "h_min7": 11799.0
@@ -583,8 +595,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 3,
-   "h_min": 4999.0
+   "h_dias": 4,
+   "h_min": 4999.0,
+   "h_ayer": 4999.0
   },
   {
    "id": "682702",
@@ -620,9 +633,9 @@
    "ends": "2026-12-28T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 50,
+   "h_dias": 51,
    "h_min": 19499.0,
-   "h_ayer": 20499.0,
+   "h_ayer": 19499.0,
    "h_min7": 19499.0
   },
   {
@@ -639,7 +652,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 70,
+   "h_dias": 71,
    "h_min": 15999.0,
    "h_ayer": 15999.0,
    "h_min7": 15999.0
@@ -658,8 +671,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 27,
+   "h_dias": 28,
    "h_min": 7999.0,
+   "h_ayer": 7999.0,
    "h_min7": 7999.0
   },
   {
@@ -676,8 +690,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 27,
+   "h_dias": 28,
    "h_min": 7999.0,
+   "h_ayer": 7999.0,
    "h_min7": 7999.0
   },
   {
@@ -694,8 +709,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 27,
+   "h_dias": 28,
    "h_min": 7999.0,
+   "h_ayer": 7999.0,
    "h_min7": 7999.0
   },
   {
@@ -712,8 +728,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 27,
+   "h_dias": 28,
    "h_min": 7999.0,
+   "h_ayer": 7999.0,
    "h_min7": 7999.0
   },
   {
@@ -732,7 +749,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 97,
    "h_min": 4499.0,
-   "h_ayer": 5599.0,
+   "h_ayer": 5499.0,
    "h_min7": 5499.0,
    "h_min90": 4499.0
   },
@@ -750,7 +767,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 48,
+   "h_dias": 49,
    "h_min": 22999.0,
    "h_ayer": 22999.0,
    "h_min7": 22999.0
@@ -769,10 +786,11 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 89,
+   "h_dias": 90,
    "h_min": 7999.0,
    "h_ayer": 9499.0,
-   "h_min7": 9499.0
+   "h_min7": 9499.0,
+   "h_min90": 7999.0
   },
   {
    "id": "702243",
@@ -788,9 +806,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 33,
+   "h_dias": 34,
    "h_min": 33999.0,
-   "h_ayer": 36999.0,
+   "h_ayer": 34999.0,
    "h_min7": 34999.0
   },
   {
@@ -847,7 +865,26 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796198720.9503906,
-   "h_dias": 86,
+   "h_dias": 87,
+   "h_min": 13299.0,
+   "h_ayer": 13299.0,
+   "h_min7": 13299.0
+  },
+  {
+   "id": "696642",
+   "name": "Apple Watch Ultra 3 (GPS + Celular) 49mm Titanio Natural + Correa Alpine Azul Claro - Talla L",
+   "url": "https://www.costco.com.mx/Electronicos/Apple/Apple-Watch/Apple-Watch-Ultra-3-GPS-Celular-49mm-Titanio-Natural-Correa-Alpine-Azul-Claro-Talla-L/p/696642",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h31/h47/382305641824286.jpg",
+   "category": "Electronicos",
+   "price_old": 18999.0,
+   "price_new": 13299.0,
+   "pct": 30.0,
+   "amount": 5700.0,
+   "starts": "2026-12-02T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1796198720.9503906,
+   "h_dias": 87,
    "h_min": 13299.0,
    "h_ayer": 13299.0,
    "h_min7": 13299.0
@@ -866,9 +903,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 46,
+   "h_dias": 47,
    "h_min": 10199.0,
-   "h_ayer": 13499.0,
+   "h_ayer": 10499.0,
    "h_min7": 10499.0
   },
   {
@@ -925,9 +962,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 30,
+   "h_dias": 31,
    "h_min": 6999.0,
-   "h_ayer": 8499.0,
+   "h_ayer": 6999.0,
    "h_min7": 6999.0
   },
   {
@@ -944,7 +981,7 @@
    "ends": "2027-01-03T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796681119.4707427,
-   "h_dias": 47,
+   "h_dias": 48,
    "h_min": 6799.0,
    "h_ayer": 6999.0,
    "h_min7": 6999.0
@@ -963,7 +1000,7 @@
    "ends": "2027-01-03T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 50,
+   "h_dias": 51,
    "h_min": 6799.0,
    "h_ayer": 6999.0,
    "h_min7": 6999.0
@@ -1003,6 +1040,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 31,
    "h_min": 6299.0,
+   "h_ayer": 6299.0,
    "h_min7": 6299.0
   },
   {
@@ -1021,6 +1059,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 31,
    "h_min": 6299.0,
+   "h_ayer": 6299.0,
    "h_min7": 6299.0
   },
   {
@@ -1037,9 +1076,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 23,
+   "h_dias": 24,
    "h_min": 3989.28,
-   "h_ayer": 4274.23,
+   "h_ayer": 3989.28,
    "h_min7": 3989.28
   },
   {
@@ -1056,9 +1095,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 60,
+   "h_dias": 61,
    "h_min": 3499.3,
-   "h_ayer": 3749.25,
+   "h_ayer": 3499.3,
    "h_min7": 3499.3
   },
   {
@@ -1075,9 +1114,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 60,
+   "h_dias": 61,
    "h_min": 3499.3,
-   "h_ayer": 3749.25,
+   "h_ayer": 3499.3,
    "h_min7": 3499.3
   },
   {
@@ -1094,9 +1133,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 22,
+   "h_dias": 23,
    "h_min": 3289.3,
-   "h_ayer": 3524.25,
+   "h_ayer": 3289.3,
    "h_min7": 3289.3
   },
   {
@@ -1113,9 +1152,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 60,
+   "h_dias": 61,
    "h_min": 3289.3,
-   "h_ayer": 3524.25,
+   "h_ayer": 3289.3,
    "h_min7": 3289.3
   },
   {
@@ -1132,9 +1171,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 60,
+   "h_dias": 61,
    "h_min": 3079.3,
-   "h_ayer": 3299.25,
+   "h_ayer": 3079.3,
    "h_min7": 3079.3
   },
   {
@@ -1151,9 +1190,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 60,
+   "h_dias": 61,
    "h_min": 3079.3,
-   "h_ayer": 3299.25,
+   "h_ayer": 3079.3,
    "h_min7": 3079.3
   },
   {
@@ -1170,9 +1209,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 60,
+   "h_dias": 61,
    "h_min": 3079.3,
-   "h_ayer": 3299.25,
+   "h_ayer": 3079.3,
    "h_min7": 3079.3
   },
   {
@@ -1189,9 +1228,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 60,
+   "h_dias": 61,
    "h_min": 3079.3,
-   "h_ayer": 3299.25,
+   "h_ayer": 3079.3,
    "h_min7": 3079.3
   },
   {
@@ -1208,9 +1247,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 60,
+   "h_dias": 61,
    "h_min": 2729.3,
-   "h_ayer": 2924.25,
+   "h_ayer": 2729.3,
    "h_min7": 2729.3
   },
   {
@@ -1227,9 +1266,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 60,
+   "h_dias": 61,
    "h_min": 2729.3,
-   "h_ayer": 2924.25,
+   "h_ayer": 2729.3,
    "h_min7": 2729.3
   },
   {
@@ -1246,8 +1285,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 1,
-   "h_min": 2519.3
+   "h_dias": 2,
+   "h_min": 2519.3,
+   "h_ayer": 2519.3
   },
   {
    "id": "707009",
@@ -1263,8 +1303,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 1,
-   "h_min": 2519.3
+   "h_dias": 2,
+   "h_min": 2519.3,
+   "h_ayer": 2519.3
   },
   {
    "id": "651824",
@@ -1281,7 +1322,7 @@
    "in_stock": true,
    "first_seen": 1794830690.8061035,
    "page": "/oferta/costco/jardianz-duo-25-mg-5-mg-30-tabletas-651824/",
-   "h_dias": 35,
+   "h_dias": 36,
    "h_min": 2463.3,
    "h_ayer": 2463.3,
    "h_min7": 2463.3
@@ -1302,6 +1343,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 32,
    "h_min": 2449.3,
+   "h_ayer": 2449.3,
    "h_min7": 2449.3
   },
   {
@@ -1320,6 +1362,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 32,
    "h_min": 2379.3,
+   "h_ayer": 2379.3,
    "h_min7": 2379.3
   },
   {
@@ -1338,6 +1381,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 32,
    "h_min": 2309.3,
+   "h_ayer": 2309.3,
    "h_min7": 2309.3
   },
   {
@@ -1356,6 +1400,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 32,
    "h_min": 2309.3,
+   "h_ayer": 2309.3,
    "h_min7": 2309.3
   },
   {
@@ -1374,7 +1419,26 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 32,
    "h_min": 2309.3,
+   "h_ayer": 2309.3,
    "h_min7": 2309.3
+  },
+  {
+   "id": "669853",
+   "name": "A&E, Espejo Redondo De Cristal Chester 76x76 cm",
+   "url": "https://www.costco.com.mx/Hogar-y-Bano/Iluminacion-y-Decoracion-del-Hogar/Espejos/AE-Espejo-Redondo-De-Cristal-Chester-76x76-cm/p/669853",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h31/hbb/118843614429214.jpg",
+   "category": "Hogar y Bano",
+   "price_old": 2999.0,
+   "price_new": 2099.0,
+   "pct": 30.0,
+   "amount": 900.0,
+   "starts": "2026-12-14T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797235508.8218617,
+   "h_dias": 2,
+   "h_min": 2099.0,
+   "h_ayer": 2099.0
   },
   {
    "id": "704766",
@@ -1392,6 +1456,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 32,
    "h_min": 2099.3,
+   "h_ayer": 2099.3,
    "h_min7": 2099.3
   },
   {
@@ -1410,6 +1475,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 32,
    "h_min": 2099.3,
+   "h_ayer": 2099.3,
    "h_min7": 2099.3
   },
   {
@@ -1428,6 +1494,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 32,
    "h_min": 1959.3,
+   "h_ayer": 1959.3,
    "h_min7": 1959.3
   },
   {
@@ -1444,7 +1511,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 36,
+   "h_dias": 37,
    "h_min": 1791.3,
    "h_ayer": 1791.3,
    "h_min7": 1791.3
@@ -1502,7 +1569,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 71,
+   "h_dias": 72,
    "h_min": 839.3,
    "h_ayer": 839.3,
    "h_min7": 839.3
@@ -1540,7 +1607,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795421239.8403583,
-   "h_dias": 67,
+   "h_dias": 68,
    "h_min": 769.3,
    "h_ayer": 769.3,
    "h_min7": 769.3
@@ -1561,6 +1628,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 34,
    "h_min": 699.0,
+   "h_ayer": 699.0,
    "h_min7": 699.0
   },
   {
@@ -1599,6 +1667,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 65,
    "h_min": 19699.0,
+   "h_ayer": 19999.0,
    "h_min7": 19999.0
   },
   {
@@ -1655,8 +1724,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 64,
+   "h_dias": 65,
    "h_min": 12999.0,
+   "h_ayer": 12999.0,
    "h_min7": 12999.0
   },
   {
@@ -1673,7 +1743,7 @@
    "ends": "2027-02-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797084321.6045876,
-   "h_dias": 3,
+   "h_dias": 4,
    "h_min": 4218.52,
    "h_ayer": 4218.52
   },
@@ -1713,7 +1783,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 87,
    "h_min": 11999.0,
-   "h_ayer": 12999.0,
+   "h_ayer": 11999.0,
    "h_min7": 11999.0
   },
   {
@@ -1749,7 +1819,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 45,
+   "h_dias": 46,
    "h_min": 2399.0,
    "h_ayer": 2399.0,
    "h_min7": 2399.0
@@ -1770,7 +1840,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 88,
    "h_min": 39999.0,
-   "h_ayer": 44999.0,
+   "h_ayer": 40999.0,
    "h_min7": 40999.0
   },
   {
@@ -1789,6 +1859,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 41,
    "h_min": 6999.0,
+   "h_ayer": 6999.0,
    "h_min7": 6999.0
   },
   {
@@ -1807,6 +1878,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 31,
    "h_min": 6999.0,
+   "h_ayer": 6999.0,
    "h_min7": 6999.0
   },
   {
@@ -1823,7 +1895,7 @@
    "ends": "2027-01-11T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796540702.5057604,
-   "h_dias": 112,
+   "h_dias": 113,
    "h_min": 16999.0,
    "h_ayer": 16999.0,
    "h_min7": 16999.0,
@@ -1863,10 +1935,29 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 54,
+   "h_dias": 55,
    "h_min": 8499.0,
    "h_ayer": 8499.0,
    "h_min7": 8499.0
+  },
+  {
+   "id": "706820",
+   "name": "ACER Monitor Portátil PM1 15.6\" Full HD",
+   "url": "https://www.costco.com.mx/Computadoras-y-Tablets/Monitores/Monitores-para-Hogar-y-Oficina/ACER-Monitor-Portatil-PM1-156-Full-HD/p/706820",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h60/hcd/522163466960926.jpg",
+   "category": "Computadoras y Tablets",
+   "price_old": 2399.0,
+   "price_new": 1699.0,
+   "pct": 29.2,
+   "amount": 700.0,
+   "starts": "2026-12-10T06:00:00.000Z",
+   "ends": "2026-12-25T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1796911526.9415438,
+   "h_dias": 26,
+   "h_min": 1699.0,
+   "h_ayer": 1699.0,
+   "h_min7": 1699.0
   },
   {
    "id": "1787328",
@@ -1883,26 +1974,7 @@
    "in_stock": true,
    "first_seen": 1796997913.9127316,
    "page": "/oferta/costco/nutribullet-extractor-de-jugos-juicer-pro-1787328/",
-   "h_dias": 19,
-   "h_min": 1699.0,
-   "h_ayer": 1699.0,
-   "h_min7": 1699.0
-  },
-  {
-   "id": "706820",
-   "name": "ACER Monitor Portátil PM1 15.6\" Full HD",
-   "url": "https://www.costco.com.mx/Computadoras-y-Tablets/Monitores/Monitores-para-Hogar-y-Oficina/ACER-Monitor-Portatil-PM1-156-Full-HD/p/706820",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h60/hcd/522163466960926.jpg",
-   "category": "Computadoras y Tablets",
-   "price_old": 2399.0,
-   "price_new": 1699.0,
-   "pct": 29.2,
-   "amount": 700.0,
-   "starts": "2026-12-10T06:00:00.000Z",
-   "ends": "2026-12-25T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1796911526.9415438,
-   "h_dias": 25,
+   "h_dias": 20,
    "h_min": 1699.0,
    "h_ayer": 1699.0,
    "h_min7": 1699.0
@@ -1940,8 +2012,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 46,
+   "h_dias": 47,
    "h_min": 11499.0,
+   "h_ayer": 11499.0,
    "h_min7": 11499.0
   },
   {
@@ -1960,6 +2033,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 42,
    "h_min": 11499.0,
+   "h_ayer": 11499.0,
    "h_min7": 11499.0
   },
   {
@@ -1976,8 +2050,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 18,
+   "h_dias": 19,
    "h_min": 11499.0,
+   "h_ayer": 11499.0,
    "h_min7": 11499.0
   },
   {
@@ -2014,7 +2089,7 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797084321.6045876,
-   "h_dias": 61,
+   "h_dias": 62,
    "h_min": 2969.0,
    "h_ayer": 3209.0,
    "h_min7": 3209.0
@@ -2033,9 +2108,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 35,
+   "h_dias": 36,
    "h_min": 24999.0,
-   "h_ayer": 26999.0,
+   "h_ayer": 24999.0,
    "h_min7": 24999.0
   },
   {
@@ -2054,7 +2129,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 92,
    "h_min": 19999.0,
-   "h_ayer": 22999.0,
+   "h_ayer": 19999.0,
    "h_min7": 19999.0,
    "h_min90": 19999.0
   },
@@ -2072,7 +2147,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 30,
+   "h_dias": 31,
    "h_min": 14999.0,
    "h_ayer": 14999.0,
    "h_min7": 14999.0
@@ -2191,7 +2266,7 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796051097.3263772,
-   "h_dias": 98,
+   "h_dias": 99,
    "h_min": 4999.0,
    "h_ayer": 4999.0,
    "h_min7": 4999.0,
@@ -2211,7 +2286,7 @@
    "ends": "2027-01-04T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796454304.6142323,
-   "h_dias": 112,
+   "h_dias": 113,
    "h_min": 4899.0,
    "h_ayer": 4999.0,
    "h_min7": 4999.0,
@@ -2231,7 +2306,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 107,
+   "h_dias": 108,
    "h_min": 4899.0,
    "h_ayer": 4999.0,
    "h_min7": 4999.0,
@@ -2251,8 +2326,28 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 2999.0
+   "h_dias": 2,
+   "h_min": 2999.0,
+   "h_ayer": 2999.0
+  },
+  {
+   "id": "1760095",
+   "name": "T-FAL, Batería de Cocina de Cerámica 10 Piezas",
+   "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Cocina-y-Utensilios/Baterias-y-Sartenes/T-FAL-Bateria-de-Cocina-de-Ceramica-10-Piezas/p/1760095",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h8a/h5d/382581250195486.jpg",
+   "category": "Linea Blanca y Cocina",
+   "price_old": 3499.0,
+   "price_new": 2499.0,
+   "pct": 28.6,
+   "amount": 1000.0,
+   "starts": "2026-12-14T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797235508.8218617,
+   "h_dias": 76,
+   "h_min": 2499.0,
+   "h_ayer": 2499.0,
+   "h_min7": 2499.0
   },
   {
    "id": "1740698",
@@ -2273,42 +2368,6 @@
    "h_ayer": 2499.0,
    "h_min7": 2499.0,
    "h_min90": 1999.0
-  },
-  {
-   "id": "1760095",
-   "name": "T-FAL, Batería de Cocina de Cerámica 10 Piezas",
-   "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Cocina-y-Utensilios/Baterias-y-Sartenes/T-FAL-Bateria-de-Cocina-de-Ceramica-10-Piezas/p/1760095",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h8a/h5d/382581250195486.jpg",
-   "category": "Linea Blanca y Cocina",
-   "price_old": 3499.0,
-   "price_new": 2499.0,
-   "pct": 28.6,
-   "amount": 1000.0,
-   "starts": "2026-12-14T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1797235508.8218617,
-   "h_dias": 75,
-   "h_min": 2499.0,
-   "h_min7": 2499.0
-  },
-  {
-   "id": "669850",
-   "name": "A&E, Espejo Rectangular Paxton 20x60",
-   "url": "https://www.costco.com.mx/Hogar-y-Bano/Iluminacion-y-Decoracion-del-Hogar/Espejos/AE-Espejo-Rectangular-Paxton-20x60/p/669850",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/hff/hb8/97918021337118.jpg",
-   "category": "Hogar y Bano",
-   "price_old": 1399.0,
-   "price_new": 999.0,
-   "pct": 28.6,
-   "amount": 400.0,
-   "starts": "2026-12-14T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1797231915.9768093,
-   "h_dias": 25,
-   "h_min": 999.0,
-   "h_min7": 999.0
   },
   {
    "id": "701914",
@@ -2344,7 +2403,7 @@
    "ends": "2026-12-26T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796911526.9415438,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 999.0,
    "h_ayer": 999.0,
    "h_min7": 999.0
@@ -2363,7 +2422,7 @@
    "ends": "2026-12-26T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796911526.9415438,
-   "h_dias": 45,
+   "h_dias": 46,
    "h_min": 999.0,
    "h_ayer": 999.0,
    "h_min7": 999.0
@@ -2382,8 +2441,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 1,
-   "h_min": 999.0
+   "h_dias": 2,
+   "h_min": 999.0,
+   "h_ayer": 999.0
   },
   {
    "id": "6161149",
@@ -2401,6 +2461,7 @@
    "first_seen": 1796835964.748454,
    "h_dias": 44,
    "h_min": 999.0,
+   "h_ayer": 999.0,
    "h_min7": 999.0
   },
   {
@@ -2417,7 +2478,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796763907.6333003,
-   "h_dias": 57,
+   "h_dias": 58,
    "h_min": 76999.0,
    "h_ayer": 82999.0,
    "h_min7": 82999.0
@@ -2458,7 +2519,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 111,
    "h_min": 17999.0,
-   "h_ayer": 19499.0,
+   "h_ayer": 18999.0,
    "h_min7": 18999.0,
    "h_min90": 17999.0
   },
@@ -2516,8 +2577,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 75,
+   "h_dias": 76,
    "h_min": 34799.0,
+   "h_ayer": 35999.0,
    "h_min7": 34999.0
   },
   {
@@ -2553,10 +2615,10 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796717128.8806186,
-   "h_dias": 49,
+   "h_dias": 50,
    "h_min": 964.08,
    "h_ayer": 1302.48,
-   "h_min7": 964.08
+   "h_min7": 1302.48
   },
   {
    "id": "653960",
@@ -2574,6 +2636,25 @@
    "first_seen": 1796911526.9415438,
    "h_dias": 28,
    "h_min": 649.0,
+   "h_ayer": 899.0,
+   "h_min7": 899.0
+  },
+  {
+   "id": "1917018",
+   "name": "LEGO Botanicals Bonsái de Arce Rojo Japonés",
+   "url": "https://www.costco.com.mx/Juguetes-Regalos-y-Certificados/Juguetes/Lego/LEGO-Botanicals-Bonsai-de-Arce-Rojo-Japones/p/1917018",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h4e/hfe/369400634277918.jpg",
+   "category": "Juguetes Regalos y Certificados",
+   "price_old": 1249.0,
+   "price_new": 899.0,
+   "pct": 28.0,
+   "amount": 350.0,
+   "starts": "2026-12-14T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797235508.8218617,
+   "h_dias": 47,
+   "h_min": 799.0,
    "h_ayer": 899.0,
    "h_min7": 899.0
   },
@@ -2630,7 +2711,7 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 8,
+   "h_dias": 9,
    "h_min": 2099.0,
    "h_ayer": 2099.0,
    "h_min7": 2099.0
@@ -2687,7 +2768,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 72,
+   "h_dias": 73,
    "h_min": 36999.0,
    "h_ayer": 36999.0,
    "h_min7": 36999.0
@@ -2746,9 +2827,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 15,
+   "h_dias": 16,
    "h_min": 5299.0,
-   "h_ayer": 5799.0,
+   "h_ayer": 5299.0,
    "h_min7": 5299.0
   },
   {
@@ -2825,7 +2906,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797084321.6045876,
-   "h_dias": 45,
+   "h_dias": 46,
    "h_min": 7799.0,
    "h_ayer": 7999.0,
    "h_min7": 7999.0
@@ -2844,7 +2925,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797084321.6045876,
-   "h_dias": 45,
+   "h_dias": 46,
    "h_min": 7799.0,
    "h_ayer": 7999.0,
    "h_min7": 7999.0
@@ -2863,10 +2944,10 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 62,
+   "h_dias": 63,
    "h_min": 6999.0,
    "h_ayer": 7999.0,
-   "h_min7": 6999.0
+   "h_min7": 7999.0
   },
   {
    "id": "683654",
@@ -2902,7 +2983,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 64,
+   "h_dias": 65,
    "h_min": 7999.0,
    "h_ayer": 7999.0,
    "h_min7": 7999.0
@@ -2921,7 +3002,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 113,
+   "h_dias": 114,
    "h_min": 3999.0,
    "h_ayer": 3999.0,
    "h_min7": 3999.0,
@@ -2941,8 +3022,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 2399.0
+   "h_dias": 2,
+   "h_min": 2399.0,
+   "h_ayer": 2399.0
   },
   {
    "id": "1785138",
@@ -2958,8 +3040,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 799.0
+   "h_dias": 2,
+   "h_min": 799.0,
+   "h_ayer": 799.0
   },
   {
    "id": "700036",
@@ -2975,7 +3058,7 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 30,
+   "h_dias": 31,
    "h_min": 769.0,
    "h_ayer": 799.0,
    "h_min7": 799.0
@@ -2994,7 +3077,7 @@
    "ends": "2026-12-28T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796051097.3263772,
-   "h_dias": 42,
+   "h_dias": 43,
    "h_min": 25999.0,
    "h_ayer": 26999.0,
    "h_min7": 26999.0
@@ -3015,7 +3098,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 55,
    "h_min": 12899.0,
-   "h_ayer": 14999.0,
+   "h_ayer": 12999.0,
    "h_min7": 12999.0
   },
   {
@@ -3034,7 +3117,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 69,
    "h_min": 12399.0,
-   "h_ayer": 14999.0,
+   "h_ayer": 12999.0,
    "h_min7": 12999.0
   },
   {
@@ -3053,7 +3136,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 54,
    "h_min": 12899.0,
-   "h_ayer": 14999.0,
+   "h_ayer": 12999.0,
    "h_min7": 12999.0
   },
   {
@@ -3072,7 +3155,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 66,
    "h_min": 12899.0,
-   "h_ayer": 14999.0,
+   "h_ayer": 12999.0,
    "h_min7": 12999.0
   },
   {
@@ -3089,8 +3172,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 14,
+   "h_dias": 15,
    "h_min": 2699.0,
+   "h_ayer": 2699.0,
    "h_min7": 2699.0
   },
   {
@@ -3127,7 +3211,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794942359.0861259,
-   "h_dias": 83,
+   "h_dias": 84,
    "h_min": 41999.0,
    "h_ayer": 43999.0,
    "h_min7": 43999.0
@@ -3146,7 +3230,7 @@
    "ends": "2026-12-27T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796897128.9023867,
-   "h_dias": 76,
+   "h_dias": 77,
    "h_min": 5199.0,
    "h_ayer": 5499.0,
    "h_min7": 5499.0
@@ -3165,7 +3249,7 @@
    "ends": "2026-12-27T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796897128.9023867,
-   "h_dias": 76,
+   "h_dias": 77,
    "h_min": 5199.0,
    "h_ayer": 5499.0,
    "h_min7": 5499.0
@@ -3203,7 +3287,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 49,
+   "h_dias": 50,
    "h_min": 2199.0,
    "h_ayer": 2199.0,
    "h_min7": 2199.0
@@ -3224,6 +3308,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 87,
    "h_min": 1099.0,
+   "h_ayer": 1099.0,
    "h_min7": 1099.0
   },
   {
@@ -3240,7 +3325,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797170714.4046566,
-   "h_dias": 78,
+   "h_dias": 79,
    "h_min": 8299.0,
    "h_ayer": 8299.0,
    "h_min7": 8299.0
@@ -3279,9 +3364,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 77,
+   "h_dias": 78,
    "h_min": 13199.0,
-   "h_ayer": 14999.0,
+   "h_ayer": 13999.0,
    "h_min7": 13999.0
   },
   {
@@ -3358,7 +3443,7 @@
    "ends": "2026-12-28T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 78,
+   "h_dias": 79,
    "h_min": 16499.0,
    "h_ayer": 16499.0,
    "h_min7": 16499.0
@@ -3377,7 +3462,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796151898.5382473,
-   "h_dias": 104,
+   "h_dias": 105,
    "h_min": 16999.0,
    "h_ayer": 16999.0,
    "h_min7": 16999.0,
@@ -3397,7 +3482,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 21,
+   "h_dias": 22,
    "h_min": 7999.0,
    "h_ayer": 8499.0,
    "h_min7": 8499.0
@@ -3416,7 +3501,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796911526.9415438,
-   "h_dias": 26,
+   "h_dias": 27,
    "h_min": 1599.0,
    "h_ayer": 1699.0,
    "h_min7": 1699.0
@@ -3454,7 +3539,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 21,
+   "h_dias": 22,
    "h_min": 4259.29,
    "h_ayer": 4259.29,
    "h_min7": 4259.29
@@ -3473,7 +3558,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 21,
+   "h_dias": 22,
    "h_min": 4259.29,
    "h_ayer": 4259.29,
    "h_min7": 4259.29
@@ -3492,7 +3577,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 52,
+   "h_dias": 53,
    "h_min": 3289.3,
    "h_ayer": 3336.29,
    "h_min7": 3336.29
@@ -3511,7 +3596,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 52,
+   "h_dias": 53,
    "h_min": 3289.3,
    "h_ayer": 3336.29,
    "h_min7": 3336.29
@@ -3530,7 +3615,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 52,
+   "h_dias": 53,
    "h_min": 3149.3,
    "h_ayer": 3194.29,
    "h_min7": 3194.29
@@ -3549,8 +3634,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 40,
+   "h_dias": 41,
    "h_min": 3149.3,
+   "h_ayer": 3329.26,
    "h_min7": 3329.26
   },
   {
@@ -3567,7 +3653,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 52,
+   "h_dias": 53,
    "h_min": 3149.3,
    "h_ayer": 3194.29,
    "h_min7": 3194.29
@@ -3586,7 +3672,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 52,
+   "h_dias": 53,
    "h_min": 3149.3,
    "h_ayer": 3194.29,
    "h_min7": 3194.29
@@ -3605,8 +3691,9 @@
    "ends": "2026-12-28T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796220321.43616,
-   "h_dias": 32,
+   "h_dias": 33,
    "h_min": 2099.0,
+   "h_ayer": 2149.0,
    "h_min7": 2149.0
   },
   {
@@ -3623,7 +3710,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796911526.9415438,
-   "h_dias": 25,
+   "h_dias": 26,
    "h_min": 1999.0,
    "h_ayer": 1999.0,
    "h_min7": 1999.0
@@ -3642,7 +3729,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796976324.6814795,
-   "h_dias": 18,
+   "h_dias": 19,
    "h_min": 949.0,
    "h_ayer": 999.0,
    "h_min7": 999.0
@@ -3682,6 +3769,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 71,
    "h_min": 1199.0,
+   "h_ayer": 1299.0,
    "h_min7": 1299.0
   },
   {
@@ -3698,7 +3786,7 @@
    "ends": "2026-12-22T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796735105.5372398,
-   "h_dias": 8,
+   "h_dias": 9,
    "h_min": 979.3,
    "h_ayer": 1039.0,
    "h_min7": 1039.0
@@ -3717,7 +3805,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796897128.9023867,
-   "h_dias": 49,
+   "h_dias": 50,
    "h_min": 15999.0,
    "h_ayer": 15999.0,
    "h_min7": 15999.0
@@ -3776,7 +3864,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794863216.8790288,
-   "h_dias": 29,
+   "h_dias": 30,
    "h_min": 11199.0,
    "h_ayer": 11199.0,
    "h_min7": 11199.0
@@ -3795,9 +3883,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 25,
+   "h_dias": 26,
    "h_min": 5399.0,
-   "h_ayer": 5399.0,
+   "h_ayer": 5899.0,
    "h_min7": 5399.0
   },
   {
@@ -3816,6 +3904,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 103,
    "h_min": 27999.0,
+   "h_ayer": 29999.0,
    "h_min7": 29999.0,
    "h_min90": 27999.0
   },
@@ -3853,7 +3942,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794942359.0861259,
-   "h_dias": 50,
+   "h_dias": 51,
    "h_min": 29999.0,
    "h_ayer": 29999.0,
    "h_min7": 29999.0
@@ -3872,7 +3961,7 @@
    "ends": "2026-12-28T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796051097.3263772,
-   "h_dias": 52,
+   "h_dias": 53,
    "h_min": 27999.0,
    "h_ayer": 29999.0,
    "h_min7": 29999.0
@@ -3891,7 +3980,7 @@
    "ends": "2026-12-28T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796051097.3263772,
-   "h_dias": 56,
+   "h_dias": 57,
    "h_min": 27499.0,
    "h_ayer": 29999.0,
    "h_min7": 29999.0
@@ -3930,7 +4019,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796627105.5906014,
-   "h_dias": 105,
+   "h_dias": 106,
    "h_min": 13999.0,
    "h_ayer": 14999.0,
    "h_min7": 14999.0,
@@ -3952,7 +4041,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 92,
    "h_min": 12999.0,
-   "h_ayer": 15999.0,
+   "h_ayer": 14999.0,
    "h_min7": 14999.0,
    "h_min90": 12999.0
   },
@@ -3972,7 +4061,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 49,
    "h_min": 13999.0,
-   "h_ayer": 16999.0,
+   "h_ayer": 14999.0,
    "h_min7": 14999.0
   },
   {
@@ -3991,6 +4080,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 57,
    "h_min": 14999.0,
+   "h_ayer": 14999.0,
    "h_min7": 14999.0
   },
   {
@@ -4047,9 +4137,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 8,
+   "h_dias": 9,
    "h_min": 11999.0,
-   "h_ayer": 13999.0,
+   "h_ayer": 11999.0,
    "h_min7": 11999.0
   },
   {
@@ -4068,6 +4158,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 103,
    "h_min": 11999.0,
+   "h_ayer": 11999.0,
    "h_min7": 11999.0,
    "h_min90": 11999.0
   },
@@ -4085,7 +4176,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796627105.5906014,
-   "h_dias": 105,
+   "h_dias": 106,
    "h_min": 11199.0,
    "h_ayer": 11999.0,
    "h_min7": 11999.0,
@@ -4131,24 +4222,6 @@
    "h_min90": 8679.0
   },
   {
-   "id": "680745",
-   "name": "Rheem, Calentador de Agua 16L -Gas Natural",
-   "url": "https://www.costco.com.mx/Hogar-y-Bano/Instalaciones-del-Hogar/Calentadores-de-Agua/Rheem-Calentador-de-Agua-16L-Gas-Natural/p/680745",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h2b/hd1/175851805966366.jpg",
-   "category": "Hogar y Bano",
-   "price_old": 11999.0,
-   "price_new": 8999.0,
-   "pct": 25.0,
-   "amount": 3000.0,
-   "starts": "2026-12-14T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1797235508.8218617,
-   "h_dias": 16,
-   "h_min": 8999.0,
-   "h_min7": 8999.0
-  },
-  {
    "id": "706211",
    "name": "LG Pantalla 55\" QNED Miniled 4K Smart TV 55QNED71BSC",
    "url": "https://www.costco.com.mx/Electronicos/Pantallas-y-Proyectores/49-a-60-pulgadas/LG-Pantalla-55-QNED-Miniled-4K-Smart-TV-55QNED71BSC/p/706211",
@@ -4162,8 +4235,27 @@
    "ends": "2027-01-11T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796544326.7392864,
-   "h_dias": 19,
+   "h_dias": 20,
    "h_min": 7899.0,
+   "h_ayer": 8999.0,
+   "h_min7": 8999.0
+  },
+  {
+   "id": "680745",
+   "name": "Rheem, Calentador de Agua 16L -Gas Natural",
+   "url": "https://www.costco.com.mx/Hogar-y-Bano/Instalaciones-del-Hogar/Calentadores-de-Agua/Rheem-Calentador-de-Agua-16L-Gas-Natural/p/680745",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h2b/hd1/175851805966366.jpg",
+   "category": "Hogar y Bano",
+   "price_old": 11999.0,
+   "price_new": 8999.0,
+   "pct": 25.0,
+   "amount": 3000.0,
+   "starts": "2026-12-14T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797235508.8218617,
+   "h_dias": 17,
+   "h_min": 8999.0,
    "h_ayer": 8999.0,
    "h_min7": 8999.0
   },
@@ -4201,7 +4293,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795100744.6916518,
-   "h_dias": 54,
+   "h_dias": 55,
    "h_min": 5999.0,
    "h_ayer": 5999.0,
    "h_min7": 5999.0
@@ -4220,7 +4312,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 111,
+   "h_dias": 112,
    "h_min": 5599.0,
    "h_ayer": 5999.0,
    "h_min7": 5999.0,
@@ -4242,6 +4334,7 @@
    "first_seen": 1797239114.565415,
    "h_dias": 108,
    "h_min": 4999.0,
+   "h_ayer": 5999.0,
    "h_min7": 5999.0,
    "h_min90": 4999.0
   },
@@ -4259,7 +4352,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796198720.9503906,
-   "h_dias": 71,
+   "h_dias": 72,
    "h_min": 5599.0,
    "h_ayer": 5999.0,
    "h_min7": 5999.0
@@ -4297,7 +4390,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 8,
+   "h_dias": 9,
    "h_min": 4499.0,
    "h_ayer": 4499.0,
    "h_min7": 4499.0
@@ -4316,7 +4409,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 93,
+   "h_dias": 94,
    "h_min": 3749.25,
    "h_ayer": 3749.25,
    "h_min7": 3749.25,
@@ -4336,7 +4429,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 93,
+   "h_dias": 94,
    "h_min": 3749.25,
    "h_ayer": 3749.25,
    "h_min7": 3749.25,
@@ -4356,7 +4449,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 93,
+   "h_dias": 94,
    "h_min": 3749.25,
    "h_ayer": 3749.25,
    "h_min7": 3749.25,
@@ -4376,7 +4469,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 93,
+   "h_dias": 94,
    "h_min": 3749.25,
    "h_ayer": 3749.25,
    "h_min7": 3749.25,
@@ -4396,7 +4489,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 93,
+   "h_dias": 94,
    "h_min": 3749.25,
    "h_ayer": 3749.25,
    "h_min7": 3749.25,
@@ -4416,7 +4509,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 93,
+   "h_dias": 94,
    "h_min": 3749.25,
    "h_ayer": 3749.25,
    "h_min7": 3749.25,
@@ -4436,7 +4529,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795071943.6842377,
-   "h_dias": 25,
+   "h_dias": 26,
    "h_min": 3749.25,
    "h_ayer": 3749.25,
    "h_min7": 3749.25
@@ -4535,7 +4628,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 93,
+   "h_dias": 94,
    "h_min": 3524.25,
    "h_ayer": 3524.25,
    "h_min7": 3524.25,
@@ -4555,7 +4648,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795071943.6842377,
-   "h_dias": 25,
+   "h_dias": 26,
    "h_min": 3449.25,
    "h_ayer": 3449.25,
    "h_min7": 3449.25
@@ -4574,7 +4667,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795071943.6842377,
-   "h_dias": 25,
+   "h_dias": 26,
    "h_min": 3449.25,
    "h_ayer": 3449.25,
    "h_min7": 3449.25
@@ -4593,7 +4686,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 93,
+   "h_dias": 94,
    "h_min": 3374.25,
    "h_ayer": 3374.25,
    "h_min7": 3374.25,
@@ -4613,7 +4706,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 93,
+   "h_dias": 94,
    "h_min": 3374.25,
    "h_ayer": 3374.25,
    "h_min7": 3374.25,
@@ -4633,7 +4726,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 93,
+   "h_dias": 94,
    "h_min": 3374.25,
    "h_ayer": 3374.25,
    "h_min7": 3374.25,
@@ -4693,7 +4786,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 93,
+   "h_dias": 94,
    "h_min": 3374.25,
    "h_ayer": 3374.25,
    "h_min7": 3374.25,
@@ -4713,7 +4806,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 93,
+   "h_dias": 94,
    "h_min": 3374.25,
    "h_ayer": 3374.25,
    "h_min7": 3374.25,
@@ -4733,7 +4826,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 93,
+   "h_dias": 94,
    "h_min": 3374.25,
    "h_ayer": 3374.25,
    "h_min7": 3374.25,
@@ -4753,7 +4846,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797239114.565415,
-   "h_dias": 43,
+   "h_dias": 44,
    "h_min": 3299.0,
    "h_ayer": 3299.0,
    "h_min7": 3299.0
@@ -4772,7 +4865,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 60,
+   "h_dias": 61,
    "h_min": 2999.0,
    "h_ayer": 2999.0,
    "h_min7": 2999.0
@@ -4811,7 +4904,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795421239.8403583,
-   "h_dias": 64,
+   "h_dias": 65,
    "h_min": 2999.25,
    "h_ayer": 2999.25,
    "h_min7": 2999.25
@@ -4830,7 +4923,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 86,
+   "h_dias": 87,
    "h_min": 2999.25,
    "h_ayer": 2999.25,
    "h_min7": 2999.25
@@ -4849,7 +4942,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 86,
+   "h_dias": 87,
    "h_min": 2999.25,
    "h_ayer": 2999.25,
    "h_min7": 2999.25
@@ -4868,8 +4961,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 3,
-   "h_min": 2589.3
+   "h_dias": 4,
+   "h_min": 2589.3,
+   "h_ayer": 2774.25
   },
   {
    "id": "694864",
@@ -4885,7 +4979,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 13,
+   "h_dias": 14,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -4999,7 +5093,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 39,
+   "h_dias": 40,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5018,7 +5112,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 39,
+   "h_dias": 40,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5037,7 +5131,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 14,
+   "h_dias": 15,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5056,7 +5150,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 14,
+   "h_dias": 15,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5075,7 +5169,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 14,
+   "h_dias": 15,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5094,7 +5188,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 14,
+   "h_dias": 15,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5113,7 +5207,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 14,
+   "h_dias": 15,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5132,7 +5226,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 32,
+   "h_dias": 33,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5151,7 +5245,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 32,
+   "h_dias": 33,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5170,7 +5264,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 32,
+   "h_dias": 33,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5189,7 +5283,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 32,
+   "h_dias": 33,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5208,7 +5302,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 32,
+   "h_dias": 33,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5227,7 +5321,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 32,
+   "h_dias": 33,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5246,7 +5340,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 32,
+   "h_dias": 33,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5265,7 +5359,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5284,7 +5378,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5303,7 +5397,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 50,
+   "h_dias": 51,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5322,7 +5416,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 50,
+   "h_dias": 51,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5341,7 +5435,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794985549.5754893,
-   "h_dias": 26,
+   "h_dias": 27,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5360,7 +5454,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794985549.5754893,
-   "h_dias": 26,
+   "h_dias": 27,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5379,7 +5473,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794985549.5754893,
-   "h_dias": 26,
+   "h_dias": 27,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5398,7 +5492,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794985549.5754893,
-   "h_dias": 26,
+   "h_dias": 27,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5417,7 +5511,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 50,
+   "h_dias": 51,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5436,7 +5530,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 39,
+   "h_dias": 40,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5455,7 +5549,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 39,
+   "h_dias": 40,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5474,7 +5568,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 39,
+   "h_dias": 40,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5493,7 +5587,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 39,
+   "h_dias": 40,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5740,7 +5834,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 2624.25,
    "h_ayer": 2624.25,
    "h_min7": 2624.25
@@ -5759,7 +5853,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 50,
+   "h_dias": 51,
    "h_min": 2624.28,
    "h_ayer": 2624.28,
    "h_min7": 2624.28
@@ -5778,7 +5872,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795421239.8403583,
-   "h_dias": 64,
+   "h_dias": 65,
    "h_min": 2549.25,
    "h_ayer": 2549.25,
    "h_min7": 2549.25
@@ -5797,7 +5891,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795421239.8403583,
-   "h_dias": 64,
+   "h_dias": 65,
    "h_min": 2549.25,
    "h_ayer": 2549.25,
    "h_min7": 2549.25
@@ -5835,7 +5929,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795421239.8403583,
-   "h_dias": 64,
+   "h_dias": 65,
    "h_min": 2474.25,
    "h_ayer": 2474.25,
    "h_min7": 2474.25
@@ -5854,7 +5948,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 15,
+   "h_dias": 16,
    "h_min": 2474.25,
    "h_ayer": 2474.25,
    "h_min7": 2474.25
@@ -5873,7 +5967,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 10,
+   "h_dias": 11,
    "h_min": 2474.25,
    "h_ayer": 2474.25,
    "h_min7": 2474.25
@@ -5892,7 +5986,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 10,
+   "h_dias": 11,
    "h_min": 2474.25,
    "h_ayer": 2474.25,
    "h_min7": 2474.25
@@ -5911,7 +6005,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 10,
+   "h_dias": 11,
    "h_min": 2474.25,
    "h_ayer": 2474.25,
    "h_min7": 2474.25
@@ -5930,7 +6024,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 10,
+   "h_dias": 11,
    "h_min": 2474.25,
    "h_ayer": 2474.25,
    "h_min7": 2474.25
@@ -5949,7 +6043,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 10,
+   "h_dias": 11,
    "h_min": 2474.25,
    "h_ayer": 2474.25,
    "h_min7": 2474.25
@@ -5968,7 +6062,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 10,
+   "h_dias": 11,
    "h_min": 2474.25,
    "h_ayer": 2474.25,
    "h_min7": 2474.25
@@ -5987,7 +6081,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795421239.8403583,
-   "h_dias": 64,
+   "h_dias": 65,
    "h_min": 2474.25,
    "h_ayer": 2474.25,
    "h_min7": 2474.25
@@ -6006,7 +6100,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795032324.517019,
-   "h_dias": 55,
+   "h_dias": 56,
    "h_min": 2444.25,
    "h_ayer": 2444.25,
    "h_min7": 2444.25
@@ -6082,7 +6176,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 17,
+   "h_dias": 18,
    "h_min": 2249.25,
    "h_ayer": 2249.25,
    "h_min7": 2249.25
@@ -6101,7 +6195,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 17,
+   "h_dias": 18,
    "h_min": 2249.25,
    "h_ayer": 2249.25,
    "h_min7": 2249.25
@@ -6120,7 +6214,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 17,
+   "h_dias": 18,
    "h_min": 2249.25,
    "h_ayer": 2249.25,
    "h_min7": 2249.25
@@ -6139,26 +6233,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 17,
-   "h_min": 2249.25,
-   "h_ayer": 2249.25,
-   "h_min7": 2249.25
-  },
-  {
-   "id": "694905",
-   "name": "Maui Jim MJO2228 02K Armazón Oftálmico",
-   "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Maui-Jim-MJO2228-02K-Armazon-Oftalmico/p/694905",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h2b/h09/366045537763358.jpg",
-   "category": "Optica",
-   "price_old": 2999.0,
-   "price_new": 2249.25,
-   "pct": 25.0,
-   "amount": 749.75,
-   "starts": "2026-12-05T06:00:00.000Z",
-   "ends": "2026-12-25T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1796457916.9673562,
-   "h_dias": 17,
+   "h_dias": 18,
    "h_min": 2249.25,
    "h_ayer": 2249.25,
    "h_min7": 2249.25
@@ -6177,45 +6252,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795421239.8403583,
-   "h_dias": 64,
-   "h_min": 2249.25,
-   "h_ayer": 2249.25,
-   "h_min7": 2249.25
-  },
-  {
-   "id": "702412",
-   "name": "Maui Jim 446-11M Lentes de Sol",
-   "url": "https://www.costco.com.mx/Optica/Optica/Lentes-de-Sol/Maui-Jim-446-11M-Lentes-de-Sol/p/702412",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/hc9/h8f/449966457126942.jpg",
-   "category": "Optica",
-   "price_old": 2999.0,
-   "price_new": 2249.25,
-   "pct": 25.0,
-   "amount": 749.75,
-   "starts": "2026-12-05T06:00:00.000Z",
-   "ends": "2026-12-25T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1796457916.9673562,
-   "h_dias": 18,
-   "h_min": 2249.25,
-   "h_ayer": 2249.25,
-   "h_min7": 2249.25
-  },
-  {
-   "id": "710034",
-   "name": "Coach 0HC6089 Armazón Oftámico",
-   "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Coach-0HC6089-Armazon-Oftamico/p/710034",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/ha4/he3/483839946457118.jpg",
-   "category": "Optica",
-   "price_old": 2999.0,
-   "price_new": 2249.25,
-   "pct": 25.0,
-   "amount": 749.75,
-   "starts": "2026-11-23T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1795421239.8403583,
-   "h_dias": 64,
+   "h_dias": 65,
    "h_min": 2249.25,
    "h_ayer": 2249.25,
    "h_min7": 2249.25
@@ -6316,6 +6353,25 @@
    "h_min7": 2249.25
   },
   {
+   "id": "702412",
+   "name": "Maui Jim 446-11M Lentes de Sol",
+   "url": "https://www.costco.com.mx/Optica/Optica/Lentes-de-Sol/Maui-Jim-446-11M-Lentes-de-Sol/p/702412",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/hc9/h8f/449966457126942.jpg",
+   "category": "Optica",
+   "price_old": 2999.0,
+   "price_new": 2249.25,
+   "pct": 25.0,
+   "amount": 749.75,
+   "starts": "2026-12-05T06:00:00.000Z",
+   "ends": "2026-12-25T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1796457916.9673562,
+   "h_dias": 19,
+   "h_min": 2249.25,
+   "h_ayer": 2249.25,
+   "h_min7": 2249.25
+  },
+  {
    "id": "716132",
    "name": "Nike 4319 55 Armazón Oftálmico",
    "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Nike-4319-55-Armazon-Oftalmico/p/716132",
@@ -6329,7 +6385,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 2249.25,
    "h_ayer": 2249.25,
    "h_min7": 2249.25
@@ -6348,83 +6404,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
-   "h_min": 2249.25,
-   "h_ayer": 2249.25,
-   "h_min7": 2249.25
-  },
-  {
-   "id": "648131",
-   "name": "Tous STO.00D49.0GFV.52 Lentes de Sol",
-   "url": "https://www.costco.com.mx/Optica/Optica/Lentes-de-Sol/Tous-STO00D490GFV52-Lentes-de-Sol/p/648131",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h73/hf7/503476436893726.jpg",
-   "category": "Optica",
-   "price_old": 2999.0,
-   "price_new": 2249.25,
-   "pct": 25.0,
-   "amount": 749.75,
-   "starts": "2026-11-16T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1794830690.8061035,
-   "h_dias": 72,
-   "h_min": 2249.25,
-   "h_ayer": 2249.25,
-   "h_min7": 2249.25
-  },
-  {
-   "id": "648130",
-   "name": "Tous STO.00D48.06R9.54 Lentes de Sol",
-   "url": "https://www.costco.com.mx/Optica/Optica/Lentes-de-Sol/Tous-STO00D4806R954-Lentes-de-Sol/p/648130",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h99/hd1/503476435451934.jpg",
-   "category": "Optica",
-   "price_old": 2999.0,
-   "price_new": 2249.25,
-   "pct": 25.0,
-   "amount": 749.75,
-   "starts": "2026-11-16T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1794830690.8061035,
-   "h_dias": 72,
-   "h_min": 2249.25,
-   "h_ayer": 2249.25,
-   "h_min7": 2249.25
-  },
-  {
-   "id": "648133",
-   "name": "Tous STO.00D51.0745.54 Lentes de Sol",
-   "url": "https://www.costco.com.mx/Optica/Optica/Lentes-de-Sol/Tous-STO00D51074554-Lentes-de-Sol/p/648133",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/hfc/hb0/503476440956958.jpg",
-   "category": "Optica",
-   "price_old": 2999.0,
-   "price_new": 2249.25,
-   "pct": 25.0,
-   "amount": 749.75,
-   "starts": "2026-11-16T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1794830690.8061035,
-   "h_dias": 72,
-   "h_min": 2249.25,
-   "h_ayer": 2249.25,
-   "h_min7": 2249.25
-  },
-  {
-   "id": "648132",
-   "name": "Tous STO.00D50.0700.52 Lentes de Sol",
-   "url": "https://www.costco.com.mx/Optica/Optica/Lentes-de-Sol/Tous-STO00D50070052-Lentes-de-Sol/p/648132",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/he4/hd2/503476439580702.jpg",
-   "category": "Optica",
-   "price_old": 2999.0,
-   "price_new": 2249.25,
-   "pct": 25.0,
-   "amount": 749.75,
-   "starts": "2026-11-16T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1794830690.8061035,
-   "h_dias": 72,
+   "h_dias": 29,
    "h_min": 2249.25,
    "h_ayer": 2249.25,
    "h_min7": 2249.25
@@ -6443,7 +6423,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 2249.25,
    "h_ayer": 2249.25,
    "h_min7": 2249.25
@@ -6462,7 +6442,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 2249.25,
    "h_ayer": 2249.25,
    "h_min7": 2249.25
@@ -6481,7 +6461,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 2249.25,
    "h_ayer": 2249.25,
    "h_min7": 2249.25
@@ -6500,7 +6480,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 2249.25,
    "h_ayer": 2249.25,
    "h_min7": 2249.25
@@ -6519,7 +6499,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 2249.25,
    "h_ayer": 2249.25,
    "h_min7": 2249.25
@@ -6538,7 +6518,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 2249.25,
    "h_ayer": 2249.25,
    "h_min7": 2249.25
@@ -6557,7 +6537,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 2249.25,
    "h_ayer": 2249.25,
    "h_min7": 2249.25
@@ -6576,7 +6556,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 2249.25,
    "h_ayer": 2249.25,
    "h_min7": 2249.25
@@ -6601,6 +6581,139 @@
    "h_min7": 2249.25
   },
   {
+   "id": "648129",
+   "name": "Tous STO.00D44.0700.54 Lentes de Sol",
+   "url": "https://www.costco.com.mx/Optica/Optica/Lentes-de-Sol/Tous-STO00D44070054-Lentes-de-Sol/p/648129",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/hc3/h23/503476432175134.jpg",
+   "category": "Optica",
+   "price_old": 2999.0,
+   "price_new": 2249.25,
+   "pct": 25.0,
+   "amount": 749.75,
+   "starts": "2026-11-16T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1794830690.8061035,
+   "h_dias": 73,
+   "h_min": 2249.25,
+   "h_ayer": 2249.25,
+   "h_min7": 2249.25
+  },
+  {
+   "id": "648128",
+   "name": "Tous STO.00D42.09NE.53 Lentes de Sol",
+   "url": "https://www.costco.com.mx/Optica/Optica/Lentes-de-Sol/Tous-STO00D4209NE53-Lentes-de-Sol/p/648128",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h9c/h69/503476430929950.jpg",
+   "category": "Optica",
+   "price_old": 2999.0,
+   "price_new": 2249.25,
+   "pct": 25.0,
+   "amount": 749.75,
+   "starts": "2026-11-16T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1794830690.8061035,
+   "h_dias": 73,
+   "h_min": 2249.25,
+   "h_ayer": 2249.25,
+   "h_min7": 2249.25
+  },
+  {
+   "id": "648131",
+   "name": "Tous STO.00D49.0GFV.52 Lentes de Sol",
+   "url": "https://www.costco.com.mx/Optica/Optica/Lentes-de-Sol/Tous-STO00D490GFV52-Lentes-de-Sol/p/648131",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h73/hf7/503476436893726.jpg",
+   "category": "Optica",
+   "price_old": 2999.0,
+   "price_new": 2249.25,
+   "pct": 25.0,
+   "amount": 749.75,
+   "starts": "2026-11-16T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1794830690.8061035,
+   "h_dias": 73,
+   "h_min": 2249.25,
+   "h_ayer": 2249.25,
+   "h_min7": 2249.25
+  },
+  {
+   "id": "648130",
+   "name": "Tous STO.00D48.06R9.54 Lentes de Sol",
+   "url": "https://www.costco.com.mx/Optica/Optica/Lentes-de-Sol/Tous-STO00D4806R954-Lentes-de-Sol/p/648130",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h99/hd1/503476435451934.jpg",
+   "category": "Optica",
+   "price_old": 2999.0,
+   "price_new": 2249.25,
+   "pct": 25.0,
+   "amount": 749.75,
+   "starts": "2026-11-16T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1794830690.8061035,
+   "h_dias": 73,
+   "h_min": 2249.25,
+   "h_ayer": 2249.25,
+   "h_min7": 2249.25
+  },
+  {
+   "id": "648133",
+   "name": "Tous STO.00D51.0745.54 Lentes de Sol",
+   "url": "https://www.costco.com.mx/Optica/Optica/Lentes-de-Sol/Tous-STO00D51074554-Lentes-de-Sol/p/648133",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/hfc/hb0/503476440956958.jpg",
+   "category": "Optica",
+   "price_old": 2999.0,
+   "price_new": 2249.25,
+   "pct": 25.0,
+   "amount": 749.75,
+   "starts": "2026-11-16T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1794830690.8061035,
+   "h_dias": 73,
+   "h_min": 2249.25,
+   "h_ayer": 2249.25,
+   "h_min7": 2249.25
+  },
+  {
+   "id": "648132",
+   "name": "Tous STO.00D50.0700.52 Lentes de Sol",
+   "url": "https://www.costco.com.mx/Optica/Optica/Lentes-de-Sol/Tous-STO00D50070052-Lentes-de-Sol/p/648132",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/he4/hd2/503476439580702.jpg",
+   "category": "Optica",
+   "price_old": 2999.0,
+   "price_new": 2249.25,
+   "pct": 25.0,
+   "amount": 749.75,
+   "starts": "2026-11-16T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1794830690.8061035,
+   "h_dias": 73,
+   "h_min": 2249.25,
+   "h_ayer": 2249.25,
+   "h_min7": 2249.25
+  },
+  {
+   "id": "694905",
+   "name": "Maui Jim MJO2228 02K Armazón Oftálmico",
+   "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Maui-Jim-MJO2228-02K-Armazon-Oftalmico/p/694905",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h2b/h09/366045537763358.jpg",
+   "category": "Optica",
+   "price_old": 2999.0,
+   "price_new": 2249.25,
+   "pct": 25.0,
+   "amount": 749.75,
+   "starts": "2026-12-05T06:00:00.000Z",
+   "ends": "2026-12-25T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1796457916.9673562,
+   "h_dias": 18,
+   "h_min": 2249.25,
+   "h_ayer": 2249.25,
+   "h_min7": 2249.25
+  },
+  {
    "id": "686488",
    "name": "Elicuis 5mg 100 Tabletas",
    "url": "https://www.costco.com.mx/Salud-y-Belleza/Medicamentos/Otras-Especialidades/Elicuis-5mg-100-Tabletas/p/686488",
@@ -6614,7 +6727,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 85,
+   "h_dias": 86,
    "h_min": 2166.75,
    "h_ayer": 2226.75,
    "h_min7": 2226.75
@@ -6633,7 +6746,7 @@
    "ends": "2026-12-28T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796976324.6814795,
-   "h_dias": 29,
+   "h_dias": 30,
    "h_min": 2099.0,
    "h_ayer": 2099.0,
    "h_min7": 2099.0
@@ -6652,7 +6765,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 43,
+   "h_dias": 44,
    "h_min": 2099.25,
    "h_ayer": 2099.25,
    "h_min7": 2099.25
@@ -6671,7 +6784,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 43,
+   "h_dias": 44,
    "h_min": 2099.25,
    "h_ayer": 2099.25,
    "h_min7": 2099.25
@@ -6690,7 +6803,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 43,
+   "h_dias": 44,
    "h_min": 2099.25,
    "h_ayer": 2099.25,
    "h_min7": 2099.25
@@ -6709,7 +6822,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 43,
+   "h_dias": 44,
    "h_min": 2099.25,
    "h_ayer": 2099.25,
    "h_min7": 2099.25
@@ -6728,7 +6841,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 43,
+   "h_dias": 44,
    "h_min": 2099.25,
    "h_ayer": 2099.25,
    "h_min7": 2099.25
@@ -6747,7 +6860,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 2099.25,
    "h_ayer": 2099.25,
    "h_min7": 2099.25
@@ -6766,7 +6879,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 2099.25,
    "h_ayer": 2099.25,
    "h_min7": 2099.25
@@ -6785,7 +6898,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 2099.25,
    "h_ayer": 2099.25,
    "h_min7": 2099.25
@@ -6804,7 +6917,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 2099.25,
    "h_ayer": 2099.25,
    "h_min7": 2099.25
@@ -6823,7 +6936,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 2099.25,
    "h_ayer": 2099.25,
    "h_min7": 2099.25
@@ -6842,7 +6955,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 2099.25,
    "h_ayer": 2099.25,
    "h_min7": 2099.25
@@ -6861,7 +6974,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 92,
+   "h_dias": 93,
    "h_min": 1874.25,
    "h_ayer": 1874.25,
    "h_min7": 1874.25,
@@ -6881,7 +6994,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796947527.3266094,
-   "h_dias": 5,
+   "h_dias": 6,
    "h_min": 1874.25,
    "h_ayer": 1874.25
   },
@@ -6899,7 +7012,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 92,
+   "h_dias": 93,
    "h_min": 1874.25,
    "h_ayer": 1874.25,
    "h_min7": 1874.25,
@@ -6919,7 +7032,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 78,
+   "h_dias": 79,
    "h_min": 1874.25,
    "h_ayer": 1874.25,
    "h_min7": 1874.25
@@ -6938,7 +7051,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796947527.3266094,
-   "h_dias": 69,
+   "h_dias": 70,
    "h_min": 1874.25,
    "h_ayer": 1874.25,
    "h_min7": 1874.25
@@ -6957,7 +7070,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 92,
+   "h_dias": 93,
    "h_min": 1874.25,
    "h_ayer": 1874.25,
    "h_min7": 1874.25,
@@ -6977,7 +7090,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 37,
+   "h_dias": 38,
    "h_min": 1874.25,
    "h_ayer": 1874.25,
    "h_min7": 1874.25
@@ -6996,7 +7109,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 37,
+   "h_dias": 38,
    "h_min": 1874.25,
    "h_ayer": 1874.25,
    "h_min7": 1874.25
@@ -7015,7 +7128,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 37,
+   "h_dias": 38,
    "h_min": 1874.25,
    "h_ayer": 1874.25,
    "h_min7": 1874.25
@@ -7034,7 +7147,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 37,
+   "h_dias": 38,
    "h_min": 1874.25,
    "h_ayer": 1874.25,
    "h_min7": 1874.25
@@ -7053,7 +7166,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 37,
+   "h_dias": 38,
    "h_min": 1874.25,
    "h_ayer": 1874.25,
    "h_min7": 1874.25
@@ -7072,7 +7185,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 37,
+   "h_dias": 38,
    "h_min": 1874.25,
    "h_ayer": 1874.25,
    "h_min7": 1874.25
@@ -7091,7 +7204,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 37,
+   "h_dias": 38,
    "h_min": 1874.25,
    "h_ayer": 1874.25,
    "h_min7": 1874.25
@@ -7110,7 +7223,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 92,
+   "h_dias": 93,
    "h_min": 1874.25,
    "h_ayer": 1874.25,
    "h_min7": 1874.25,
@@ -7130,7 +7243,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 92,
+   "h_dias": 93,
    "h_min": 1874.25,
    "h_ayer": 1874.25,
    "h_min7": 1874.25,
@@ -7150,29 +7263,10 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796947527.3266094,
-   "h_dias": 19,
+   "h_dias": 20,
    "h_min": 1874.25,
    "h_ayer": 1874.25,
    "h_min7": 1874.25
-  },
-  {
-   "id": "696506",
-   "name": "Sennheiser Accentum Open Audífonos Bluetooth Crema",
-   "url": "https://www.costco.com.mx/Electronicos/Audio/Audifonos-y-Auriculares/Sennheiser-Accentum-Open-Audifonos-Bluetooth-Crema/p/696506",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h07/h27/382581170438174.jpg",
-   "category": "Electronicos",
-   "price_old": 2399.0,
-   "price_new": 1799.0,
-   "pct": 25.0,
-   "amount": 600.0,
-   "starts": "2026-12-10T06:00:00.000Z",
-   "ends": "2026-12-27T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1796897128.9023867,
-   "h_dias": 59,
-   "h_min": 1699.0,
-   "h_ayer": 1799.0,
-   "h_min7": 1799.0
   },
   {
    "id": "704862",
@@ -7188,27 +7282,8 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796112328.1597042,
-   "h_dias": 18,
+   "h_dias": 19,
    "h_min": 1599.0,
-   "h_ayer": 1799.0,
-   "h_min7": 1799.0
-  },
-  {
-   "id": "696505",
-   "name": "Sennheiser Accentum Open Audífonos Bluetooth Negros",
-   "url": "https://www.costco.com.mx/Electronicos/Audio/Audifonos-y-Auriculares/Sennheiser-Accentum-Open-Audifonos-Bluetooth-Negros/p/696505",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h98/h33/382581168537630.jpg",
-   "category": "Electronicos",
-   "price_old": 2399.0,
-   "price_new": 1799.0,
-   "pct": 25.0,
-   "amount": 600.0,
-   "starts": "2026-12-10T06:00:00.000Z",
-   "ends": "2026-12-27T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1796897128.9023867,
-   "h_dias": 55,
-   "h_min": 1699.0,
    "h_ayer": 1799.0,
    "h_min7": 1799.0
   },
@@ -7226,8 +7301,46 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796112328.1597042,
-   "h_dias": 20,
+   "h_dias": 21,
    "h_min": 1499.0,
+   "h_ayer": 1799.0,
+   "h_min7": 1799.0
+  },
+  {
+   "id": "696506",
+   "name": "Sennheiser Accentum Open Audífonos Bluetooth Crema",
+   "url": "https://www.costco.com.mx/Electronicos/Audio/Audifonos-y-Auriculares/Sennheiser-Accentum-Open-Audifonos-Bluetooth-Crema/p/696506",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h07/h27/382581170438174.jpg",
+   "category": "Electronicos",
+   "price_old": 2399.0,
+   "price_new": 1799.0,
+   "pct": 25.0,
+   "amount": 600.0,
+   "starts": "2026-12-10T06:00:00.000Z",
+   "ends": "2026-12-27T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1796897128.9023867,
+   "h_dias": 60,
+   "h_min": 1699.0,
+   "h_ayer": 1799.0,
+   "h_min7": 1799.0
+  },
+  {
+   "id": "696505",
+   "name": "Sennheiser Accentum Open Audífonos Bluetooth Negros",
+   "url": "https://www.costco.com.mx/Electronicos/Audio/Audifonos-y-Auriculares/Sennheiser-Accentum-Open-Audifonos-Bluetooth-Negros/p/696505",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h98/h33/382581168537630.jpg",
+   "category": "Electronicos",
+   "price_old": 2399.0,
+   "price_new": 1799.0,
+   "pct": 25.0,
+   "amount": 600.0,
+   "starts": "2026-12-10T06:00:00.000Z",
+   "ends": "2026-12-27T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1796897128.9023867,
+   "h_dias": 56,
+   "h_min": 1699.0,
    "h_ayer": 1799.0,
    "h_min7": 1799.0
   },
@@ -7245,7 +7358,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 10,
+   "h_dias": 11,
    "h_min": 1724.25,
    "h_ayer": 1724.25,
    "h_min7": 1724.25
@@ -7264,7 +7377,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 10,
+   "h_dias": 11,
    "h_min": 1724.25,
    "h_ayer": 1724.25,
    "h_min7": 1724.25
@@ -7283,7 +7396,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 10,
+   "h_dias": 11,
    "h_min": 1724.25,
    "h_ayer": 1724.25,
    "h_min7": 1724.25
@@ -7302,7 +7415,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 10,
+   "h_dias": 11,
    "h_min": 1724.25,
    "h_ayer": 1724.25,
    "h_min7": 1724.25
@@ -7321,7 +7434,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 10,
+   "h_dias": 11,
    "h_min": 1724.25,
    "h_ayer": 1724.25,
    "h_min7": 1724.25
@@ -7340,7 +7453,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 10,
+   "h_dias": 11,
    "h_min": 1724.25,
    "h_ayer": 1724.25,
    "h_min7": 1724.25
@@ -7359,7 +7472,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795107944.9130096,
-   "h_dias": 25,
+   "h_dias": 26,
    "h_min": 1641.75,
    "h_ayer": 1641.75,
    "h_min7": 1641.75
@@ -7378,7 +7491,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 56,
+   "h_dias": 57,
    "h_min": 1574.25,
    "h_ayer": 1581.75,
    "h_min7": 1581.75
@@ -7397,7 +7510,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796112328.1597042,
-   "h_dias": 31,
+   "h_dias": 32,
    "h_min": 1499.0,
    "h_ayer": 1499.0,
    "h_min7": 1499.0
@@ -7418,6 +7531,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 76,
    "h_min": 1199.0,
+   "h_ayer": 1499.0,
    "h_min7": 1499.0
   },
   {
@@ -7434,8 +7548,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 15,
+   "h_dias": 16,
    "h_min": 1499.0,
+   "h_ayer": 1499.0,
    "h_min7": 1499.0
   },
   {
@@ -7452,7 +7567,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 1499.25,
    "h_ayer": 1499.25,
    "h_min7": 1499.25
@@ -7471,7 +7586,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 1499.25,
    "h_ayer": 1499.25,
    "h_min7": 1499.25
@@ -7490,7 +7605,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 1499.25,
    "h_ayer": 1499.25,
    "h_min7": 1499.25
@@ -7509,7 +7624,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 1499.25,
    "h_ayer": 1499.25,
    "h_min7": 1499.25
@@ -7528,7 +7643,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 1499.25,
    "h_ayer": 1499.25,
    "h_min7": 1499.25
@@ -7547,7 +7662,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 1499.25,
    "h_ayer": 1499.25,
    "h_min7": 1499.25
@@ -7566,102 +7681,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
-   "h_min": 1499.25,
-   "h_ayer": 1499.25,
-   "h_min7": 1499.25
-  },
-  {
-   "id": "741080",
-   "name": "Harley Davidson HD50078@54092 Armazón Oftálmico",
-   "url": "https://www.costco.com.mx/c/Harley-Davidson-HD5007854092-Armazon-Oftalmico/p/741080",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/ha8/ha0/435368420442142.jpg",
-   "category": "Otros",
-   "price_old": 1999.0,
-   "price_new": 1499.25,
-   "pct": 25.0,
-   "amount": 499.75,
-   "starts": "2026-11-16T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1794830690.8061035,
-   "h_dias": 28,
-   "h_min": 1499.25,
-   "h_ayer": 1499.25,
-   "h_min7": 1499.25
-  },
-  {
-   "id": "741081",
-   "name": "Harley Davidson HD50081@56002 Armazón Oftálmico",
-   "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Harley-Davidson-HD5008156002-Armazon-Oftalmico/p/741081",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h00/hc5/435368421163038.jpg",
-   "category": "Optica",
-   "price_old": 1999.0,
-   "price_new": 1499.25,
-   "pct": 25.0,
-   "amount": 499.75,
-   "starts": "2026-11-16T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1794830690.8061035,
-   "h_dias": 28,
-   "h_min": 1499.25,
-   "h_ayer": 1499.25,
-   "h_min7": 1499.25
-  },
-  {
-   "id": "741083",
-   "name": "Harley Davidson HD50085@57011 Armazón Oftálmico",
-   "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Harley-Davidson-HD5008557011-Armazon-Oftalmico/p/741083",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/hf2/h93/435368425357342.jpg",
-   "category": "Optica",
-   "price_old": 1999.0,
-   "price_new": 1499.25,
-   "pct": 25.0,
-   "amount": 499.75,
-   "starts": "2026-11-16T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1794830690.8061035,
-   "h_dias": 28,
-   "h_min": 1499.25,
-   "h_ayer": 1499.25,
-   "h_min7": 1499.25
-  },
-  {
-   "id": "741084",
-   "name": "Harley Davidson HD50087@55084 Armazón Oftálmico",
-   "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Harley-Davidson-HD5008755084-Armazon-Oftalmico/p/741084",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h0d/h9c/435368428994590.jpg",
-   "category": "Optica",
-   "price_old": 1999.0,
-   "price_new": 1499.25,
-   "pct": 25.0,
-   "amount": 499.75,
-   "starts": "2026-11-16T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1794830690.8061035,
-   "h_dias": 28,
-   "h_min": 1499.25,
-   "h_ayer": 1499.25,
-   "h_min7": 1499.25
-  },
-  {
-   "id": "703549",
-   "name": "Cloe CLE.61404.0GRN.55 Armazón Oftálmico + Clip Solar Polarizado",
-   "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Cloe-CLE614040GRN55-Armazon-Oftalmico-Clip-Solar-Polarizado/p/703549",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h6f/h51/452433279254558.jpg",
-   "category": "Optica",
-   "price_old": 1999.0,
-   "price_new": 1499.25,
-   "pct": 25.0,
-   "amount": 499.75,
-   "starts": "2026-12-05T06:00:00.000Z",
-   "ends": "2026-12-25T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1796457916.9673562,
-   "h_dias": 75,
+   "h_dias": 29,
    "h_min": 1499.25,
    "h_ayer": 1499.25,
    "h_min7": 1499.25
@@ -7680,7 +7700,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 10,
+   "h_dias": 11,
    "h_min": 1499.25,
    "h_ayer": 1499.25,
    "h_min7": 1499.25
@@ -7699,7 +7719,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 10,
+   "h_dias": 11,
    "h_min": 1499.25,
    "h_ayer": 1499.25,
    "h_min7": 1499.25
@@ -7718,7 +7738,102 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 10,
+   "h_dias": 11,
+   "h_min": 1499.25,
+   "h_ayer": 1499.25,
+   "h_min7": 1499.25
+  },
+  {
+   "id": "741080",
+   "name": "Harley Davidson HD50078@54092 Armazón Oftálmico",
+   "url": "https://www.costco.com.mx/c/Harley-Davidson-HD5007854092-Armazon-Oftalmico/p/741080",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/ha8/ha0/435368420442142.jpg",
+   "category": "Otros",
+   "price_old": 1999.0,
+   "price_new": 1499.25,
+   "pct": 25.0,
+   "amount": 499.75,
+   "starts": "2026-11-16T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1794830690.8061035,
+   "h_dias": 29,
+   "h_min": 1499.25,
+   "h_ayer": 1499.25,
+   "h_min7": 1499.25
+  },
+  {
+   "id": "741084",
+   "name": "Harley Davidson HD50087@55084 Armazón Oftálmico",
+   "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Harley-Davidson-HD5008755084-Armazon-Oftalmico/p/741084",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h0d/h9c/435368428994590.jpg",
+   "category": "Optica",
+   "price_old": 1999.0,
+   "price_new": 1499.25,
+   "pct": 25.0,
+   "amount": 499.75,
+   "starts": "2026-11-16T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1794830690.8061035,
+   "h_dias": 29,
+   "h_min": 1499.25,
+   "h_ayer": 1499.25,
+   "h_min7": 1499.25
+  },
+  {
+   "id": "703549",
+   "name": "Cloe CLE.61404.0GRN.55 Armazón Oftálmico + Clip Solar Polarizado",
+   "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Cloe-CLE614040GRN55-Armazon-Oftalmico-Clip-Solar-Polarizado/p/703549",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h6f/h51/452433279254558.jpg",
+   "category": "Optica",
+   "price_old": 1999.0,
+   "price_new": 1499.25,
+   "pct": 25.0,
+   "amount": 499.75,
+   "starts": "2026-12-05T06:00:00.000Z",
+   "ends": "2026-12-25T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1796457916.9673562,
+   "h_dias": 76,
+   "h_min": 1499.25,
+   "h_ayer": 1499.25,
+   "h_min7": 1499.25
+  },
+  {
+   "id": "741081",
+   "name": "Harley Davidson HD50081@56002 Armazón Oftálmico",
+   "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Harley-Davidson-HD5008156002-Armazon-Oftalmico/p/741081",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h00/hc5/435368421163038.jpg",
+   "category": "Optica",
+   "price_old": 1999.0,
+   "price_new": 1499.25,
+   "pct": 25.0,
+   "amount": 499.75,
+   "starts": "2026-11-16T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1794830690.8061035,
+   "h_dias": 29,
+   "h_min": 1499.25,
+   "h_ayer": 1499.25,
+   "h_min7": 1499.25
+  },
+  {
+   "id": "741083",
+   "name": "Harley Davidson HD50085@57011 Armazón Oftálmico",
+   "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Harley-Davidson-HD5008557011-Armazon-Oftalmico/p/741083",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/hf2/h93/435368425357342.jpg",
+   "category": "Optica",
+   "price_old": 1999.0,
+   "price_new": 1499.25,
+   "pct": 25.0,
+   "amount": 499.75,
+   "starts": "2026-11-16T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1794830690.8061035,
+   "h_dias": 29,
    "h_min": 1499.25,
    "h_ayer": 1499.25,
    "h_min7": 1499.25
@@ -7737,7 +7852,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 1499.25,
    "h_ayer": 1499.25,
    "h_min7": 1499.25
@@ -7756,7 +7871,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 1499.25,
    "h_ayer": 1499.25,
    "h_min7": 1499.25
@@ -7775,7 +7890,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 1499.25,
    "h_ayer": 1499.25,
    "h_min7": 1499.25
@@ -7794,7 +7909,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 1499.25,
    "h_ayer": 1499.25,
    "h_min7": 1499.25
@@ -7813,7 +7928,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 23,
+   "h_dias": 24,
    "h_min": 1499.25,
    "h_ayer": 1499.25,
    "h_min7": 1499.25
@@ -7832,7 +7947,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 23,
+   "h_dias": 24,
    "h_min": 1499.25,
    "h_ayer": 1499.25,
    "h_min7": 1499.25
@@ -7851,7 +7966,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 1499.25,
    "h_ayer": 1499.25,
    "h_min7": 1499.25
@@ -7870,7 +7985,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 10,
+   "h_dias": 11,
    "h_min": 1499.25,
    "h_ayer": 1499.25,
    "h_min7": 1499.25
@@ -7889,7 +8004,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 10,
+   "h_dias": 11,
    "h_min": 1499.25,
    "h_ayer": 1499.25,
    "h_min7": 1499.25
@@ -7908,7 +8023,7 @@
    "ends": "2027-01-04T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796997913.9127316,
-   "h_dias": 19,
+   "h_dias": 20,
    "h_min": 1299.0,
    "h_ayer": 1349.0,
    "h_min7": 1349.0
@@ -7927,7 +8042,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 75,
+   "h_dias": 76,
    "h_min": 1349.25,
    "h_ayer": 1349.25,
    "h_min7": 1349.25
@@ -7946,7 +8061,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 75,
+   "h_dias": 76,
    "h_min": 1349.25,
    "h_ayer": 1349.25,
    "h_min7": 1349.25
@@ -7965,7 +8080,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 75,
+   "h_dias": 76,
    "h_min": 1349.25,
    "h_ayer": 1349.25,
    "h_min7": 1349.25
@@ -7984,26 +8099,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 75,
-   "h_min": 1349.25,
-   "h_ayer": 1349.25,
-   "h_min7": 1349.25
-  },
-  {
-   "id": "700283",
-   "name": "Cloe VLE.01191.0PUR.55 Armazón Oftálmico",
-   "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Cloe-VLE011910PUR55-Armazon-Oftalmico/p/700283",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h30/h39/396587062657054.jpg",
-   "category": "Optica",
-   "price_old": 1799.0,
-   "price_new": 1349.25,
-   "pct": 25.0,
-   "amount": 449.75,
-   "starts": "2026-12-05T06:00:00.000Z",
-   "ends": "2026-12-25T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1796457916.9673562,
-   "h_dias": 75,
+   "h_dias": 76,
    "h_min": 1349.25,
    "h_ayer": 1349.25,
    "h_min7": 1349.25
@@ -8022,7 +8118,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 75,
+   "h_dias": 76,
    "h_min": 1349.25,
    "h_ayer": 1349.25,
    "h_min7": 1349.25
@@ -8041,7 +8137,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 75,
+   "h_dias": 76,
    "h_min": 1349.25,
    "h_ayer": 1349.25,
    "h_min7": 1349.25
@@ -8060,7 +8156,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 75,
+   "h_dias": 76,
    "h_min": 1349.25,
    "h_ayer": 1349.25,
    "h_min7": 1349.25
@@ -8079,7 +8175,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 75,
+   "h_dias": 76,
    "h_min": 1349.25,
    "h_ayer": 1349.25,
    "h_min7": 1349.25
@@ -8098,7 +8194,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 16,
+   "h_dias": 17,
    "h_min": 1349.25,
    "h_ayer": 1349.25,
    "h_min7": 1349.25
@@ -8117,7 +8213,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 16,
+   "h_dias": 17,
    "h_min": 1349.25,
    "h_ayer": 1349.25,
    "h_min7": 1349.25
@@ -8136,7 +8232,26 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
+   "h_min": 1349.25,
+   "h_ayer": 1349.25,
+   "h_min7": 1349.25
+  },
+  {
+   "id": "700283",
+   "name": "Cloe VLE.01191.0PUR.55 Armazón Oftálmico",
+   "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Cloe-VLE011910PUR55-Armazon-Oftalmico/p/700283",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h30/h39/396587062657054.jpg",
+   "category": "Optica",
+   "price_old": 1799.0,
+   "price_new": 1349.25,
+   "pct": 25.0,
+   "amount": 449.75,
+   "starts": "2026-12-05T06:00:00.000Z",
+   "ends": "2026-12-25T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1796457916.9673562,
+   "h_dias": 76,
    "h_min": 1349.25,
    "h_ayer": 1349.25,
    "h_min7": 1349.25
@@ -8174,10 +8289,10 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796717128.8806186,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 1259.25,
    "h_ayer": 1274.25,
-   "h_min7": 1259.25
+   "h_min7": 1274.25
   },
   {
    "id": "701218",
@@ -8193,7 +8308,7 @@
    "ends": "2026-12-26T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796911526.9415438,
-   "h_dias": 17,
+   "h_dias": 18,
    "h_min": 949.0,
    "h_ayer": 1199.0,
    "h_min7": 1199.0
@@ -8212,7 +8327,7 @@
    "ends": "2026-12-26T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796911526.9415438,
-   "h_dias": 5,
+   "h_dias": 6,
    "h_min": 1199.0,
    "h_ayer": 1199.0
   },
@@ -8230,7 +8345,7 @@
    "ends": "2026-12-26T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796911526.9415438,
-   "h_dias": 37,
+   "h_dias": 38,
    "h_min": 999.0,
    "h_ayer": 1199.0,
    "h_min7": 1199.0
@@ -8249,7 +8364,7 @@
    "ends": "2026-12-26T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796911526.9415438,
-   "h_dias": 34,
+   "h_dias": 35,
    "h_min": 1199.0,
    "h_ayer": 1199.0,
    "h_min7": 1199.0
@@ -8268,7 +8383,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796540702.5057604,
-   "h_dias": 18,
+   "h_dias": 19,
    "h_min": 1199.0,
    "h_ayer": 1199.0,
    "h_min7": 1199.0
@@ -8287,8 +8402,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 7,
+   "h_dias": 8,
    "h_min": 1149.0,
+   "h_ayer": 1199.0,
    "h_min7": 1199.0
   },
   {
@@ -8305,8 +8421,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 13,
+   "h_dias": 14,
    "h_min": 1149.0,
+   "h_ayer": 1199.0,
    "h_min7": 1199.0
   },
   {
@@ -8323,7 +8440,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 35,
+   "h_dias": 36,
    "h_min": 1154.25,
    "h_ayer": 1154.25,
    "h_min7": 1154.25
@@ -8342,7 +8459,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 81,
+   "h_dias": 82,
    "h_min": 1124.25,
    "h_ayer": 1124.25,
    "h_min7": 1124.25
@@ -8456,7 +8573,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796454304.6142323,
-   "h_dias": 16,
+   "h_dias": 17,
    "h_min": 1124.25,
    "h_ayer": 1124.25,
    "h_min7": 1124.25
@@ -8475,7 +8592,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796454304.6142323,
-   "h_dias": 16,
+   "h_dias": 17,
    "h_min": 1124.25,
    "h_ayer": 1124.25,
    "h_min7": 1124.25
@@ -8494,7 +8611,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 1124.25,
    "h_ayer": 1124.25,
    "h_min7": 1124.25
@@ -8513,7 +8630,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 1124.25,
    "h_ayer": 1124.25,
    "h_min7": 1124.25
@@ -8532,7 +8649,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 1124.25,
    "h_ayer": 1124.25,
    "h_min7": 1124.25
@@ -8551,7 +8668,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 1124.25,
    "h_ayer": 1124.25,
    "h_min7": 1124.25
@@ -8570,7 +8687,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 1124.25,
    "h_ayer": 1124.25,
    "h_min7": 1124.25
@@ -8589,7 +8706,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 81,
+   "h_dias": 82,
    "h_min": 1124.25,
    "h_ayer": 1124.25,
    "h_min7": 1124.25
@@ -8608,26 +8725,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 81,
-   "h_min": 1124.25,
-   "h_ayer": 1124.25,
-   "h_min7": 1124.25
-  },
-  {
-   "id": "696076",
-   "name": "Bulova Matlacha Armazón Oftálmico",
-   "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Bulova-Matlacha-Armazon-Oftalmico/p/696076",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h3d/hdf/414733744799774.jpg",
-   "category": "Optica",
-   "price_old": 1499.0,
-   "price_new": 1124.25,
-   "pct": 25.0,
-   "amount": 374.75,
-   "starts": "2026-11-16T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1794830690.8061035,
-   "h_dias": 81,
+   "h_dias": 82,
    "h_min": 1124.25,
    "h_ayer": 1124.25,
    "h_min7": 1124.25
@@ -8703,7 +8801,26 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795028746.9090073,
-   "h_dias": 30,
+   "h_dias": 31,
+   "h_min": 1124.25,
+   "h_ayer": 1124.25,
+   "h_min7": 1124.25
+  },
+  {
+   "id": "696076",
+   "name": "Bulova Matlacha Armazón Oftálmico",
+   "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Bulova-Matlacha-Armazon-Oftalmico/p/696076",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h3d/hdf/414733744799774.jpg",
+   "category": "Optica",
+   "price_old": 1499.0,
+   "price_new": 1124.25,
+   "pct": 25.0,
+   "amount": 374.75,
+   "starts": "2026-11-16T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1794830690.8061035,
+   "h_dias": 82,
    "h_min": 1124.25,
    "h_ayer": 1124.25,
    "h_min7": 1124.25
@@ -8722,7 +8839,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 35,
+   "h_dias": 36,
    "h_min": 1049.0,
    "h_ayer": 1049.25,
    "h_min7": 1049.25
@@ -8741,7 +8858,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 56,
+   "h_dias": 57,
    "h_min": 1019.25,
    "h_ayer": 1019.25,
    "h_min7": 1019.25
@@ -8760,7 +8877,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 81,
+   "h_dias": 82,
    "h_min": 974.25,
    "h_ayer": 974.25,
    "h_min7": 974.25
@@ -8779,7 +8896,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 81,
+   "h_dias": 82,
    "h_min": 974.25,
    "h_ayer": 974.25,
    "h_min7": 974.25
@@ -8798,7 +8915,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 81,
+   "h_dias": 82,
    "h_min": 974.25,
    "h_ayer": 974.25,
    "h_min7": 974.25
@@ -8817,7 +8934,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 81,
+   "h_dias": 82,
    "h_min": 974.25,
    "h_ayer": 974.25,
    "h_min7": 974.25
@@ -8836,7 +8953,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 81,
+   "h_dias": 82,
    "h_min": 974.25,
    "h_ayer": 974.25,
    "h_min7": 974.25
@@ -8855,7 +8972,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794830690.8061035,
-   "h_dias": 62,
+   "h_dias": 63,
    "h_min": 959.25,
    "h_ayer": 959.25,
    "h_min7": 959.25
@@ -8874,7 +8991,7 @@
    "ends": "2026-12-26T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796911526.9415438,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 899.0,
    "h_ayer": 899.0,
    "h_min7": 899.0
@@ -8914,7 +9031,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 101,
    "h_min": 9999.0,
-   "h_ayer": 10999.0,
+   "h_ayer": 10499.0,
    "h_min7": 10499.0,
    "h_min90": 9999.0
   },
@@ -8932,8 +9049,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 30,
+   "h_dias": 31,
    "h_min": 6799.0,
+   "h_ayer": 6799.0,
    "h_min7": 6799.0
   },
   {
@@ -8970,8 +9088,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 4699.0
+   "h_dias": 2,
+   "h_min": 4699.0,
+   "h_ayer": 4699.0
   },
   {
    "id": "669619",
@@ -9009,29 +9128,9 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 90,
    "h_min": 11499.0,
-   "h_ayer": 13699.0,
+   "h_ayer": 12699.0,
    "h_min7": 12699.0,
    "h_min90": 11499.0
-  },
-  {
-   "id": "683657",
-   "name": "América, Class, Colchón Queen Size",
-   "url": "https://www.costco.com.mx/Muebles/Colchones-y-Box/Queen-Size/America-Class-Colchon-Queen-Size/p/683657",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/hfb/h7e/209659139653662.jpg",
-   "category": "Muebles",
-   "price_old": 12499.0,
-   "price_new": 9499.0,
-   "pct": 24.0,
-   "amount": 3000.0,
-   "starts": "2026-12-14T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1797235508.8218617,
-   "h_dias": 120,
-   "h_min": 9299.0,
-   "h_ayer": 9999.0,
-   "h_min7": 9499.0,
-   "h_min90": 9299.0
   },
   {
    "id": "648155",
@@ -9107,7 +9206,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796627105.5906014,
-   "h_dias": 76,
+   "h_dias": 77,
    "h_min": 8999.0,
    "h_ayer": 9599.0,
    "h_min7": 9599.0
@@ -9128,6 +9227,7 @@
    "first_seen": 1796627105.5906014,
    "h_dias": 44,
    "h_min": 7499.0,
+   "h_ayer": 7999.0,
    "h_min7": 7999.0
   },
   {
@@ -9146,6 +9246,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 108,
    "h_min": 6899.0,
+   "h_ayer": 7999.0,
    "h_min7": 7999.0,
    "h_min90": 6899.0
   },
@@ -9163,29 +9264,11 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 119,
+   "h_dias": 120,
    "h_min": 8999.0,
    "h_ayer": 9499.0,
    "h_min7": 9499.0,
    "h_min90": 8999.0
-  },
-  {
-   "id": "661182",
-   "name": "ViniPlus, Pallet de Pintura Blanca Viní-Acrílica, 36 piezas",
-   "url": "https://www.costco.com.mx/Ferreteria-Llantas-y-Automotriz/Mantenimiento-del-Hogar/Pinturas-e-Impermeabilizantes/ViniPlus-Pallet-de-Pintura-Blanca-Vini-Acrilica-36-piezas/p/661182",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h74/hcb/99028565688350.jpg",
-   "category": "Ferreteria Llantas y Automotriz",
-   "price_old": 33999.0,
-   "price_new": 25999.0,
-   "pct": 23.5,
-   "amount": 8000.0,
-   "starts": "2026-12-14T06:00:00.000Z",
-   "ends": "2026-12-15T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1797231915.9768093,
-   "h_dias": 73,
-   "h_min": 25999.0,
-   "h_min7": 25999.0
   },
   {
    "id": "696495",
@@ -9208,26 +9291,6 @@
    "h_min90": 12999.0
   },
   {
-   "id": "688021",
-   "name": "América, Royal, Juego de Colchón y Box Matrimonial",
-   "url": "https://www.costco.com.mx/Muebles/Colchones-y-Box/Matrimonial/America-Royal-Juego-de-Colchon-y-Box-Matrimonial/p/688021",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h7c/hdc/261719143317534.jpg",
-   "category": "Muebles",
-   "price_old": 16999.0,
-   "price_new": 12999.0,
-   "pct": 23.5,
-   "amount": 4000.0,
-   "starts": "2026-12-14T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1797235508.8218617,
-   "h_dias": 120,
-   "h_min": 12499.0,
-   "h_ayer": 13499.0,
-   "h_min7": 12999.0,
-   "h_min90": 12499.0
-  },
-  {
    "id": "703973",
    "name": "Hisense Pantalla 65\" Miniled 4K Smart TV 65U6SV",
    "url": "https://www.costco.com.mx/Electronicos/Pantallas-y-Proyectores/65-a-75-pulgadas/Hisense-Pantalla-65-Miniled-4K-Smart-TV-65U6SV/p/703973",
@@ -9248,6 +9311,26 @@
    "h_min90": 11499.0
   },
   {
+   "id": "688021",
+   "name": "América, Royal, Juego de Colchón y Box Matrimonial",
+   "url": "https://www.costco.com.mx/Muebles/Colchones-y-Box/Matrimonial/America-Royal-Juego-de-Colchon-y-Box-Matrimonial/p/688021",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h7c/hdc/261719143317534.jpg",
+   "category": "Muebles",
+   "price_old": 16999.0,
+   "price_new": 12999.0,
+   "pct": 23.5,
+   "amount": 4000.0,
+   "starts": "2026-12-14T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797235508.8218617,
+   "h_dias": 120,
+   "h_min": 12499.0,
+   "h_ayer": 12999.0,
+   "h_min7": 12999.0,
+   "h_min90": 12499.0
+  },
+  {
    "id": "703930",
    "name": "ASUS Zenbook Duo Laptop 14\" 3K OLED Intel Core Ultra 9 386H 32GB 1TB SSD",
    "url": "https://www.costco.com.mx/Computadoras-y-Tablets/Computadoras-y-Laptops/Laptops/ASUS-Zenbook-Duo-Laptop-14-3K-OLED-Intel-Core-Ultra-9-386H-32GB-1TB-SSD/p/703930",
@@ -9261,7 +9344,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 30,
+   "h_dias": 31,
    "h_min": 44999.0,
    "h_ayer": 48799.0,
    "h_min7": 48799.0
@@ -9360,7 +9443,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 95,
    "h_min": 18499.0,
-   "h_ayer": 21999.0,
+   "h_ayer": 19999.0,
    "h_min7": 19999.0,
    "h_min90": 18499.0
   },
@@ -9380,6 +9463,7 @@
    "first_seen": 1797267907.979452,
    "h_dias": 100,
    "h_min": 19999.0,
+   "h_ayer": 19999.0,
    "h_min7": 19999.0,
    "h_min90": 19999.0
   },
@@ -9399,7 +9483,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 118,
    "h_min": 10599.0,
-   "h_ayer": 11299.0,
+   "h_ayer": 10999.0,
    "h_min7": 10999.0,
    "h_min90": 10599.0
   },
@@ -9419,7 +9503,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 115,
    "h_min": 9799.0,
-   "h_ayer": 10499.0,
+   "h_ayer": 9999.0,
    "h_min7": 9999.0,
    "h_min90": 9999.0
   },
@@ -9437,7 +9521,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 93,
+   "h_dias": 94,
    "h_min": 9499.0,
    "h_ayer": 9999.0,
    "h_min7": 9999.0,
@@ -9457,7 +9541,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 8,
+   "h_dias": 9,
    "h_min": 9999.0,
    "h_ayer": 9999.0,
    "h_min7": 9999.0
@@ -9476,7 +9560,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 44,
+   "h_dias": 45,
    "h_min": 9999.0,
    "h_ayer": 9999.0,
    "h_min7": 9999.0
@@ -9515,9 +9599,9 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796133921.6852963,
-   "h_dias": 23,
+   "h_dias": 24,
    "h_min": 5399.0,
-   "h_ayer": 5999.0,
+   "h_ayer": 6699.0,
    "h_min7": 5999.0
   },
   {
@@ -9534,8 +9618,9 @@
    "ends": "2026-12-15T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 53,
+   "h_dias": 54,
    "h_min": 49999.0,
+   "h_ayer": 53999.0,
    "h_min7": 53999.0
   },
   {
@@ -9554,7 +9639,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 118,
    "h_min": 15199.0,
-   "h_ayer": 17999.0,
+   "h_ayer": 16999.0,
    "h_min7": 16999.0,
    "h_min90": 15199.0
   },
@@ -9572,7 +9657,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 99,
+   "h_dias": 100,
    "h_min": 6499.0,
    "h_ayer": 6599.0,
    "h_min7": 6599.0,
@@ -9592,7 +9677,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796454304.6142323,
-   "h_dias": 48,
+   "h_dias": 49,
    "h_min": 10999.0,
    "h_ayer": 11999.0,
    "h_min7": 11999.0
@@ -9633,6 +9718,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 50,
    "h_min": 20999.0,
+   "h_ayer": 22499.0,
    "h_min7": 22499.0
   },
   {
@@ -9649,7 +9735,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796763907.6333003,
-   "h_dias": 19,
+   "h_dias": 20,
    "h_min": 139999.0,
    "h_ayer": 139999.0,
    "h_min7": 139999.0
@@ -9688,30 +9774,10 @@
    "ends": "2026-12-28T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 50,
+   "h_dias": 51,
    "h_min": 12299.0,
-   "h_ayer": 14499.0,
+   "h_ayer": 13999.0,
    "h_min7": 13999.0
-  },
-  {
-   "id": "685226",
-   "name": "LG Lavadora 22Kg Carga Superior",
-   "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Linea-Blanca/Lavadoras-y-Secadoras/LG-Lavadora-22Kg-Carga-Superior/p/685226",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h81/h33/242039888609310.jpg",
-   "category": "Linea Blanca y Cocina",
-   "price_old": 17999.0,
-   "price_new": 13999.0,
-   "pct": 22.2,
-   "amount": 4000.0,
-   "starts": "2026-12-14T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1797235508.8218617,
-   "h_dias": 106,
-   "h_min": 12499.0,
-   "h_ayer": 12999.0,
-   "h_min7": 12999.0,
-   "h_min90": 12499.0
   },
   {
    "id": "685799",
@@ -9732,6 +9798,26 @@
    "h_ayer": 13499.0,
    "h_min7": 13499.0,
    "h_min90": 11799.0
+  },
+  {
+   "id": "685226",
+   "name": "LG Lavadora 22Kg Carga Superior",
+   "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Linea-Blanca/Lavadoras-y-Secadoras/LG-Lavadora-22Kg-Carga-Superior/p/685226",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h81/h33/242039888609310.jpg",
+   "category": "Linea Blanca y Cocina",
+   "price_old": 17999.0,
+   "price_new": 13999.0,
+   "pct": 22.2,
+   "amount": 4000.0,
+   "starts": "2026-12-14T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797235508.8218617,
+   "h_dias": 106,
+   "h_min": 12499.0,
+   "h_ayer": 12999.0,
+   "h_min7": 12999.0,
+   "h_min90": 12499.0
   },
   {
    "id": "697357",
@@ -9807,7 +9893,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 96,
+   "h_dias": 97,
    "h_min": 6999.0,
    "h_ayer": 6999.0,
    "h_min7": 6999.0,
@@ -9829,7 +9915,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 120,
    "h_min": 6999.0,
-   "h_ayer": 7499.0,
+   "h_ayer": 6999.0,
    "h_min7": 6999.0,
    "h_min90": 6999.0
   },
@@ -9849,6 +9935,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 73,
    "h_min": 6999.0,
+   "h_ayer": 6999.0,
    "h_min7": 6999.0
   },
   {
@@ -9867,7 +9954,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 101,
    "h_min": 6499.0,
-   "h_ayer": 7499.0,
+   "h_ayer": 6999.0,
    "h_min7": 6999.0,
    "h_min90": 6499.0
   },
@@ -9887,7 +9974,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 101,
    "h_min": 6499.0,
-   "h_ayer": 7499.0,
+   "h_ayer": 6999.0,
    "h_min7": 6999.0,
    "h_min90": 6499.0
   },
@@ -9905,7 +9992,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 65,
+   "h_dias": 66,
    "h_min": 6999.0,
    "h_ayer": 6999.0,
    "h_min7": 6999.0
@@ -9926,7 +10013,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 120,
    "h_min": 6499.0,
-   "h_ayer": 7499.0,
+   "h_ayer": 6999.0,
    "h_min7": 6999.0,
    "h_min90": 6499.0
   },
@@ -9944,8 +10031,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 6999.0,
+   "h_ayer": 6999.0,
    "h_min7": 6999.0
   },
   {
@@ -9962,7 +10050,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796367900.2248626,
-   "h_dias": 31,
+   "h_dias": 32,
    "h_min": 6299.0,
    "h_ayer": 6999.0,
    "h_min7": 6999.0
@@ -9983,6 +10071,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 62,
    "h_min": 29999.0,
+   "h_ayer": 29999.0,
    "h_min7": 29999.0
   },
   {
@@ -10001,6 +10090,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 59,
    "h_min": 29999.0,
+   "h_ayer": 29999.0,
    "h_min7": 29999.0
   },
   {
@@ -10019,6 +10109,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 65,
    "h_min": 29999.0,
+   "h_ayer": 29999.0,
    "h_min7": 29999.0
   },
   {
@@ -10055,7 +10146,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 10,
+   "h_dias": 11,
    "h_min": 6599.0,
    "h_ayer": 7399.0,
    "h_min7": 7399.0
@@ -10074,7 +10165,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 29,
+   "h_dias": 30,
    "h_min": 6599.0,
    "h_ayer": 7399.0,
    "h_min7": 7399.0
@@ -10132,7 +10223,7 @@
    "ends": "2027-01-03T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796681119.4707427,
-   "h_dias": 39,
+   "h_dias": 40,
    "h_min": 16399.0,
    "h_ayer": 16399.0,
    "h_min7": 16399.0
@@ -10151,7 +10242,7 @@
    "ends": "2027-01-03T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796861153.619338,
-   "h_dias": 46,
+   "h_dias": 47,
    "h_min": 16399.0,
    "h_ayer": 16399.0,
    "h_min7": 16399.0
@@ -10170,7 +10261,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797264306.2182202,
-   "h_dias": 74,
+   "h_dias": 75,
    "h_min": 11499.0,
    "h_ayer": 12499.0,
    "h_min7": 12499.0
@@ -10249,8 +10340,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 16,
+   "h_dias": 17,
    "h_min": 9399.0,
+   "h_ayer": 9399.0,
    "h_min7": 9399.0
   },
   {
@@ -10267,7 +10359,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795100744.6916518,
-   "h_dias": 54,
+   "h_dias": 55,
    "h_min": 8999.0,
    "h_ayer": 8999.0,
    "h_min7": 8999.0
@@ -10286,9 +10378,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 34,
+   "h_dias": 35,
    "h_min": 9999.0,
-   "h_ayer": 10999.0,
+   "h_ayer": 10899.0,
    "h_min7": 10899.0
   },
   {
@@ -10305,7 +10397,7 @@
    "ends": "2026-12-22T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796306722.0870168,
-   "h_dias": 68,
+   "h_dias": 69,
    "h_min": 109999.0,
    "h_ayer": 109999.0,
    "h_min7": 109999.0
@@ -10326,6 +10418,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 83,
    "h_min": 18999.0,
+   "h_ayer": 21999.0,
    "h_min7": 21999.0
   },
   {
@@ -10362,7 +10455,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 33,
+   "h_dias": 34,
    "h_min": 9999.0,
    "h_ayer": 10999.0,
    "h_min7": 10999.0
@@ -10441,7 +10534,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 41,
+   "h_dias": 42,
    "h_min": 9999.0,
    "h_ayer": 10999.0,
    "h_min7": 10999.0
@@ -10480,7 +10573,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1794949548.7839646,
-   "h_dias": 47,
+   "h_dias": 48,
    "h_min": 9899.0,
    "h_ayer": 9899.0,
    "h_min7": 9899.0
@@ -10499,7 +10592,7 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 15,
+   "h_dias": 16,
    "h_min": 5499.0,
    "h_ayer": 5499.0,
    "h_min7": 5499.0
@@ -10518,7 +10611,7 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 15,
+   "h_dias": 16,
    "h_min": 5499.0,
    "h_ayer": 5499.0,
    "h_min7": 5499.0
@@ -10537,7 +10630,7 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 15,
+   "h_dias": 16,
    "h_min": 5499.0,
    "h_ayer": 5499.0,
    "h_min7": 5499.0
@@ -10556,7 +10649,7 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 15,
+   "h_dias": 16,
    "h_min": 5499.0,
    "h_ayer": 5499.0,
    "h_min7": 5499.0
@@ -10575,7 +10668,7 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 15,
+   "h_dias": 16,
    "h_min": 5499.0,
    "h_ayer": 5499.0,
    "h_min7": 5499.0
@@ -10594,7 +10687,7 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 15,
+   "h_dias": 16,
    "h_min": 5499.0,
    "h_ayer": 5499.0,
    "h_min7": 5499.0
@@ -10613,7 +10706,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797084321.6045876,
-   "h_dias": 41,
+   "h_dias": 42,
    "h_min": 5299.0,
    "h_ayer": 5499.0,
    "h_min7": 5499.0
@@ -10632,7 +10725,7 @@
    "ends": "2026-12-28T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796742307.7378283,
-   "h_dias": 22,
+   "h_dias": 23,
    "h_min": 30499.0,
    "h_ayer": 36999.0,
    "h_min7": 36999.0
@@ -10651,7 +10744,7 @@
    "ends": "2026-12-28T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796051097.3263772,
-   "h_dias": 35,
+   "h_dias": 36,
    "h_min": 32999.0,
    "h_ayer": 36999.0,
    "h_min7": 36999.0
@@ -10768,7 +10861,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797242706.308043,
-   "h_dias": 70,
+   "h_dias": 71,
    "h_min": 12299.0,
    "h_ayer": 14999.0,
    "h_min7": 14999.0
@@ -10827,7 +10920,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795097125.831706,
-   "h_dias": 54,
+   "h_dias": 55,
    "h_min": 33999.0,
    "h_ayer": 33999.0,
    "h_min7": 33999.0
@@ -10846,7 +10939,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796911526.9415438,
-   "h_dias": 18,
+   "h_dias": 19,
    "h_min": 14999.0,
    "h_ayer": 16999.0,
    "h_min7": 16999.0
@@ -10865,7 +10958,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 35,
+   "h_dias": 36,
    "h_min": 18999.0,
    "h_ayer": 18999.0,
    "h_min7": 18999.0
@@ -10884,7 +10977,7 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796137497.9105892,
-   "h_dias": 40,
+   "h_dias": 41,
    "h_min": 18999.0,
    "h_ayer": 18999.0,
    "h_min7": 18999.0
@@ -10910,25 +11003,6 @@
    "h_min90": 18999.0
   },
   {
-   "id": "705638",
-   "name": "LG Pantalla 65\" Nano UHD 4K Smart TV 65NU855BPSA",
-   "url": "https://www.costco.com.mx/Electronicos/Pantallas-y-Proyectores/65-a-75-pulgadas/LG-Pantalla-65-Nano-UHD-4K-Smart-TV-65NU855BPSA/p/705638",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/hd4/hbd/527292494708766.jpg",
-   "category": "Electronicos",
-   "price_old": 11999.0,
-   "price_new": 9499.0,
-   "pct": 20.8,
-   "amount": 2500.0,
-   "starts": "2026-12-06T06:00:00.000Z",
-   "ends": "2027-01-11T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1796544326.7392864,
-   "h_dias": 19,
-   "h_min": 9499.0,
-   "h_ayer": 9499.0,
-   "h_min7": 9499.0
-  },
-  {
    "id": "688024",
    "name": "América, Bliss, Juego de Colchón y Box Individual",
    "url": "https://www.costco.com.mx/Muebles/Colchones-y-Box/Individual/America-Bliss-Juego-de-Colchon-y-Box-Individual/p/688024",
@@ -10949,6 +11023,25 @@
    "h_min90": 8399.0
   },
   {
+   "id": "705638",
+   "name": "LG Pantalla 65\" Nano UHD 4K Smart TV 65NU855BPSA",
+   "url": "https://www.costco.com.mx/Electronicos/Pantallas-y-Proyectores/65-a-75-pulgadas/LG-Pantalla-65-Nano-UHD-4K-Smart-TV-65NU855BPSA/p/705638",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/hd4/hbd/527292494708766.jpg",
+   "category": "Electronicos",
+   "price_old": 11999.0,
+   "price_new": 9499.0,
+   "pct": 20.8,
+   "amount": 2500.0,
+   "starts": "2026-12-06T06:00:00.000Z",
+   "ends": "2027-01-11T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1796544326.7392864,
+   "h_dias": 20,
+   "h_min": 9499.0,
+   "h_ayer": 9499.0,
+   "h_min7": 9499.0
+  },
+  {
    "id": "705884",
    "name": "Nintendo Switch 2 Bundle: Mario Kart World + 3 Meses Nintendo Switch Online",
    "url": "https://www.costco.com.mx/Electronicos/Videojuegos/Nintendo-Switch/Nintendo-Switch-2-Bundle-Mario-Kart-World-3-Meses-Nintendo-Switch-Online/p/705884",
@@ -10962,7 +11055,7 @@
    "ends": "2026-12-26T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796911526.9415438,
-   "h_dias": 39,
+   "h_dias": 40,
    "h_min": 10999.0,
    "h_ayer": 11499.0,
    "h_min7": 11499.0
@@ -10983,7 +11076,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 81,
    "h_min": 46999.0,
-   "h_ayer": 54999.0,
+   "h_ayer": 49999.0,
    "h_min7": 49999.0
   },
   {
@@ -11020,7 +11113,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 49,
+   "h_dias": 50,
    "h_min": 24999.0,
    "h_ayer": 25499.0,
    "h_min7": 25499.0
@@ -11039,7 +11132,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 110,
+   "h_dias": 111,
    "h_min": 14799.0,
    "h_ayer": 15799.0,
    "h_min7": 15799.0,
@@ -11119,7 +11212,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 23,
+   "h_dias": 24,
    "h_min": 34999.0,
    "h_ayer": 35999.0,
    "h_min7": 35999.0
@@ -11138,8 +11231,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 59,
+   "h_dias": 60,
    "h_min": 29999.0,
+   "h_ayer": 33999.0,
    "h_min7": 33999.0
   },
   {
@@ -11158,6 +11252,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 68,
    "h_min": 33999.0,
+   "h_ayer": 33999.0,
    "h_min7": 33999.0
   },
   {
@@ -11214,8 +11309,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797239114.565415,
-   "h_dias": 39,
+   "h_dias": 40,
    "h_min": 20159.3,
+   "h_ayer": 23039.2,
    "h_min7": 23039.2
   },
   {
@@ -11234,7 +11330,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 118,
    "h_min": 17999.0,
-   "h_ayer": 21499.0,
+   "h_ayer": 19999.0,
    "h_min7": 19999.0,
    "h_min90": 17999.0
   },
@@ -11331,7 +11427,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 111,
+   "h_dias": 112,
    "h_min": 12799.0,
    "h_ayer": 15999.0,
    "h_min7": 15999.0,
@@ -11431,7 +11527,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 72,
+   "h_dias": 73,
    "h_min": 11999.0,
    "h_ayer": 12799.0,
    "h_min7": 12799.0
@@ -11510,7 +11606,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 119,
+   "h_dias": 120,
    "h_min": 10999.0,
    "h_ayer": 10999.0,
    "h_min7": 10999.0,
@@ -11553,7 +11649,7 @@
    "h_dias": 120,
    "h_min": 9999.0,
    "h_ayer": 10999.0,
-   "h_min7": 9999.0,
+   "h_min7": 10999.0,
    "h_min90": 9999.0
   },
   {
@@ -11570,8 +11666,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 1,
-   "h_min": 10399.2
+   "h_dias": 2,
+   "h_min": 10399.2,
+   "h_ayer": 10399.2
   },
   {
    "id": "686269",
@@ -11587,8 +11684,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 1,
-   "h_min": 10399.2
+   "h_dias": 2,
+   "h_min": 10399.2,
+   "h_ayer": 10399.2
   },
   {
    "id": "641534",
@@ -11604,8 +11702,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 16,
+   "h_dias": 17,
    "h_min": 9999.0,
+   "h_ayer": 9999.0,
    "h_min7": 9999.0
   },
   {
@@ -11642,8 +11741,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 8799.0
+   "h_dias": 2,
+   "h_min": 8799.0,
+   "h_ayer": 8799.0
   },
   {
    "id": "683660",
@@ -11659,7 +11759,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 99,
+   "h_dias": 100,
    "h_min": 7999.0,
    "h_ayer": 7999.0,
    "h_min7": 7999.0,
@@ -11699,8 +11799,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 69,
+   "h_dias": 70,
    "h_min": 7999.0,
+   "h_ayer": 7999.0,
    "h_min7": 7999.0
   },
   {
@@ -11719,6 +11820,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 98,
    "h_min": 6499.0,
+   "h_ayer": 7999.0,
    "h_min7": 7999.0,
    "h_min90": 6999.0
   },
@@ -11755,7 +11857,7 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796112328.1597042,
-   "h_dias": 43,
+   "h_dias": 44,
    "h_min": 7999.0,
    "h_ayer": 7999.0,
    "h_min7": 7999.0
@@ -11793,7 +11895,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796997913.9127316,
-   "h_dias": 82,
+   "h_dias": 83,
    "h_min": 7999.0,
    "h_ayer": 7999.0,
    "h_min7": 7999.0
@@ -11812,8 +11914,28 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 18,
+   "h_dias": 19,
    "h_min": 7999.0,
+   "h_ayer": 7999.0,
+   "h_min7": 7999.0
+  },
+  {
+   "id": "702344",
+   "name": "Maxi Cosi Carriola de Fibra de Carbono Oslo",
+   "url": "https://www.costco.com.mx/Todo-para-el-Bebe/Carriolas-y-Sillas-para-Bebe/Carriolas/Maxi-Cosi-Carriola-de-Fibra-de-Carbono-Oslo/p/702344",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/he7/h7b/435741532749854.jpg",
+   "category": "Todo para el Bebe",
+   "price_old": 9999.0,
+   "price_new": 7999.0,
+   "pct": 20.0,
+   "amount": 2000.0,
+   "starts": "2026-12-14T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797235508.8218617,
+   "h_dias": 74,
+   "h_min": 6999.0,
+   "h_ayer": 7999.0,
    "h_min7": 7999.0
   },
   {
@@ -11830,7 +11952,7 @@
    "ends": "2026-12-28T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796911526.9415438,
-   "h_dias": 19,
+   "h_dias": 20,
    "h_min": 6974.25,
    "h_ayer": 7439.2,
    "h_min7": 7439.2
@@ -11849,7 +11971,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 32,
+   "h_dias": 33,
    "h_min": 6299.0,
    "h_ayer": 6749.0,
    "h_min7": 6749.0
@@ -11868,7 +11990,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796738709.0160458,
-   "h_dias": 15,
+   "h_dias": 16,
    "h_min": 6299.3,
    "h_ayer": 7199.2,
    "h_min7": 7199.2
@@ -11887,7 +12009,7 @@
    "ends": "2027-01-03T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 33,
+   "h_dias": 34,
    "h_min": 6399.0,
    "h_ayer": 6399.0,
    "h_min7": 6399.0
@@ -11906,7 +12028,7 @@
    "ends": "2027-01-03T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796497503.530823,
-   "h_dias": 35,
+   "h_dias": 36,
    "h_min": 6399.0,
    "h_ayer": 6399.0,
    "h_min7": 6399.0
@@ -11925,7 +12047,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 82,
+   "h_dias": 83,
    "h_min": 5499.0,
    "h_ayer": 5999.0,
    "h_min7": 5999.0
@@ -11944,7 +12066,7 @@
    "ends": "2026-12-27T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796897128.9023867,
-   "h_dias": 72,
+   "h_dias": 73,
    "h_min": 10699.0,
    "h_ayer": 10999.0,
    "h_min7": 10999.0
@@ -11963,7 +12085,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796627105.5906014,
-   "h_dias": 55,
+   "h_dias": 56,
    "h_min": 78159.2,
    "h_ayer": 78699.0,
    "h_min7": 78699.0
@@ -11982,7 +12104,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796627105.5906014,
-   "h_dias": 30,
+   "h_dias": 31,
    "h_min": 83199.2,
    "h_ayer": 83999.0,
    "h_min7": 83999.0
@@ -12001,7 +12123,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796627105.5906014,
-   "h_dias": 30,
+   "h_dias": 31,
    "h_min": 83199.2,
    "h_ayer": 83999.0,
    "h_min7": 83999.0
@@ -12020,7 +12142,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796627105.5906014,
-   "h_dias": 30,
+   "h_dias": 31,
    "h_min": 83199.2,
    "h_ayer": 83999.0,
    "h_min7": 83999.0
@@ -12059,7 +12181,7 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796198720.9503906,
-   "h_dias": 40,
+   "h_dias": 41,
    "h_min": 10499.0,
    "h_ayer": 10499.0,
    "h_min7": 10499.0
@@ -12078,7 +12200,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 96,
+   "h_dias": 97,
    "h_min": 7999.0,
    "h_ayer": 8899.0,
    "h_min7": 8899.0,
@@ -12138,7 +12260,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 58,
+   "h_dias": 59,
    "h_min": 23499.0,
    "h_ayer": 23499.0,
    "h_min7": 23499.0
@@ -12157,7 +12279,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795676725.5319037,
-   "h_dias": 33,
+   "h_dias": 34,
    "h_min": 16999.0,
    "h_ayer": 16999.0,
    "h_min7": 16999.0
@@ -12176,7 +12298,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 75,
+   "h_dias": 76,
    "h_min": 16499.0,
    "h_ayer": 16999.0,
    "h_min7": 16999.0
@@ -12195,7 +12317,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 85,
+   "h_dias": 86,
    "h_min": 7999.0,
    "h_ayer": 8499.0,
    "h_min7": 8499.0
@@ -12214,7 +12336,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795626361.3693717,
-   "h_dias": 34,
+   "h_dias": 35,
    "h_min": 8499.0,
    "h_ayer": 8499.0,
    "h_min7": 8499.0
@@ -12253,9 +12375,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 109,
+   "h_dias": 110,
    "h_min": 36999.0,
-   "h_ayer": 39999.0,
+   "h_ayer": 42999.0,
    "h_min7": 39999.0,
    "h_min90": 36999.0
   },
@@ -12293,7 +12415,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 4,
+   "h_dias": 5,
    "h_min": 7299.0,
    "h_ayer": 7299.0
   },
@@ -12371,7 +12493,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 71,
+   "h_dias": 72,
    "h_min": 9999.0,
    "h_ayer": 12999.0,
    "h_min7": 12999.0
@@ -12409,7 +12531,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 19,
+   "h_dias": 20,
    "h_min": 5599.0,
    "h_ayer": 6499.0,
    "h_min7": 6499.0
@@ -12428,7 +12550,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795626361.3693717,
-   "h_dias": 34,
+   "h_dias": 35,
    "h_min": 6499.0,
    "h_ayer": 6499.0,
    "h_min7": 6499.0
@@ -12447,7 +12569,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795626361.3693717,
-   "h_dias": 34,
+   "h_dias": 35,
    "h_min": 6499.0,
    "h_ayer": 6499.0,
    "h_min7": 6499.0
@@ -12525,7 +12647,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 43,
+   "h_dias": 44,
    "h_min": 6999.0,
    "h_ayer": 6999.0,
    "h_min7": 6999.0
@@ -12544,7 +12666,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 96,
+   "h_dias": 97,
    "h_min": 9999.0,
    "h_ayer": 10999.0,
    "h_min7": 10999.0,
@@ -12586,6 +12708,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 95,
    "h_min": 9999.0,
+   "h_ayer": 10999.0,
    "h_min7": 9999.0,
    "h_min90": 9999.0
   },
@@ -12610,25 +12733,6 @@
    "h_min90": 39999.0
   },
   {
-   "id": "700997",
-   "name": "HP Omnibook 3 14-hu0052la Laptop 14\" 2K Touch Intel Core 5 120U 8GB 512GB SSD",
-   "url": "https://www.costco.com.mx/Computadoras-y-Tablets/Computadoras-y-Laptops/Laptops/HP-Omnibook-3-14-hu0052la-Laptop-14-2K-Touch-Intel-Core-5-120U-8GB-512GB-SSD/p/700997",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h19/hff/484393848897566.jpg",
-   "category": "Computadoras y Tablets",
-   "price_old": 18999.0,
-   "price_new": 15499.0,
-   "pct": 18.4,
-   "amount": 3500.0,
-   "starts": "2026-12-14T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1797231915.9768093,
-   "h_dias": 53,
-   "h_min": 12499.0,
-   "h_ayer": 15499.0,
-   "h_min7": 15499.0
-  },
-  {
    "id": "689899",
    "name": "Sealy, Palermo, Colchón Queen Size",
    "url": "https://www.costco.com.mx/Muebles/Colchones-y-Box/Queen-Size/Sealy-Palermo-Colchon-Queen-Size/p/689899",
@@ -12649,6 +12753,25 @@
    "h_min90": 14999.0
   },
   {
+   "id": "700997",
+   "name": "HP Omnibook 3 14-hu0052la Laptop 14\" 2K Touch Intel Core 5 120U 8GB 512GB SSD",
+   "url": "https://www.costco.com.mx/Computadoras-y-Tablets/Computadoras-y-Laptops/Laptops/HP-Omnibook-3-14-hu0052la-Laptop-14-2K-Touch-Intel-Core-5-120U-8GB-512GB-SSD/p/700997",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h19/hff/484393848897566.jpg",
+   "category": "Computadoras y Tablets",
+   "price_old": 18999.0,
+   "price_new": 15499.0,
+   "pct": 18.4,
+   "amount": 3500.0,
+   "starts": "2026-12-14T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797231915.9768093,
+   "h_dias": 54,
+   "h_min": 12499.0,
+   "h_ayer": 15499.0,
+   "h_min7": 15499.0
+  },
+  {
    "id": "686593",
    "name": "Teka Estufa de Gas de Piso de 90cm con 6 Quemadores",
    "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Linea-Blanca/Estufas-y-Campanas/Teka-Estufa-de-Gas-de-Piso-de-90cm-con-6-Quemadores/p/686593",
@@ -12662,8 +12785,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 85,
+   "h_dias": 86,
    "h_min": 26999.0,
+   "h_ayer": 35999.0,
    "h_min7": 35999.0
   },
   {
@@ -12780,8 +12904,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797242706.308043,
-   "h_dias": 7,
+   "h_dias": 8,
    "h_min": 8999.0,
+   "h_ayer": 8999.0,
    "h_min7": 8999.0
   },
   {
@@ -12818,7 +12943,7 @@
    "ends": "2026-12-26T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796911526.9415438,
-   "h_dias": 43,
+   "h_dias": 44,
    "h_min": 10999.0,
    "h_ayer": 11499.0,
    "h_min7": 11499.0
@@ -12879,6 +13004,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 40,
    "h_min": 13499.0,
+   "h_ayer": 13999.0,
    "h_min7": 13999.0
   },
   {
@@ -12915,7 +13041,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 96,
+   "h_dias": 97,
    "h_min": 12899.0,
    "h_ayer": 13999.0,
    "h_min7": 13999.0,
@@ -12935,7 +13061,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 18,
+   "h_dias": 19,
    "h_min": 13999.0,
    "h_ayer": 13999.0,
    "h_min7": 13999.0
@@ -12961,26 +13087,6 @@
    "h_min90": 12999.0
   },
   {
-   "id": "678301",
-   "name": "Whirlpool Lavadora 19Kg Carga Superior",
-   "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Linea-Blanca/Lavadoras-y-Secadoras/Whirlpool-Lavadora-19Kg-Carga-Superior/p/678301",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/had/h79/152955664760862.jpg",
-   "category": "Linea Blanca y Cocina",
-   "price_old": 16999.0,
-   "price_new": 13999.0,
-   "pct": 17.6,
-   "amount": 3000.0,
-   "starts": "2026-12-14T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1797235508.8218617,
-   "h_dias": 111,
-   "h_min": 10399.0,
-   "h_ayer": 12999.0,
-   "h_min7": 12999.0,
-   "h_min90": 10399.0
-  },
-  {
    "id": "689124",
    "name": "Sealy, Hybrid, Colchón King Size",
    "url": "https://www.costco.com.mx/c/Sealy-Hybrid-Colchon-King-Size/p/689124",
@@ -13001,6 +13107,26 @@
    "h_min90": 12999.0
   },
   {
+   "id": "678301",
+   "name": "Whirlpool Lavadora 19Kg Carga Superior",
+   "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Linea-Blanca/Lavadoras-y-Secadoras/Whirlpool-Lavadora-19Kg-Carga-Superior/p/678301",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/had/h79/152955664760862.jpg",
+   "category": "Linea Blanca y Cocina",
+   "price_old": 16999.0,
+   "price_new": 13999.0,
+   "pct": 17.6,
+   "amount": 3000.0,
+   "starts": "2026-12-14T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797235508.8218617,
+   "h_dias": 111,
+   "h_min": 10399.0,
+   "h_ayer": 12999.0,
+   "h_min7": 12999.0,
+   "h_min90": 10399.0
+  },
+  {
    "id": "1934048",
    "name": "Sunvilla, Silla mecedora",
    "url": "https://www.costco.com.mx/Muebles/Sillas/Sillas-y-Bancas-para-Exterior/Sunvilla-Silla-mecedora/p/1934048",
@@ -13014,8 +13140,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 57,
+   "h_dias": 58,
    "h_min": 5999.0,
+   "h_ayer": 6999.0,
    "h_min7": 6999.0
   },
   {
@@ -13032,8 +13159,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 41,
+   "h_dias": 42,
    "h_min": 6999.0,
+   "h_ayer": 6999.0,
    "h_min7": 6999.0
   },
   {
@@ -13050,7 +13178,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796627105.5906014,
-   "h_dias": 30,
+   "h_dias": 31,
    "h_min": 45999.0,
    "h_ayer": 46999.0,
    "h_min7": 46999.0
@@ -13069,7 +13197,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795676725.5319037,
-   "h_dias": 33,
+   "h_dias": 34,
    "h_min": 37999.0,
    "h_ayer": 37999.0,
    "h_min7": 37999.0
@@ -13130,6 +13258,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 73,
    "h_min": 17999.0,
+   "h_ayer": 18999.0,
    "h_min7": 18999.0
   },
   {
@@ -13166,7 +13295,7 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796112328.1597042,
-   "h_dias": 43,
+   "h_dias": 44,
    "h_min": 9499.0,
    "h_ayer": 9499.0,
    "h_min7": 9499.0
@@ -13185,7 +13314,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 13,
+   "h_dias": 14,
    "h_min": 19999.0,
    "h_ayer": 23999.0,
    "h_min7": 23999.0
@@ -13246,7 +13375,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 111,
    "h_min": 18999.0,
-   "h_ayer": 29999.0,
+   "h_ayer": 28999.0,
    "h_min7": 28999.0,
    "h_min90": 18999.0
   },
@@ -13264,7 +13393,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796627105.5906014,
-   "h_dias": 23,
+   "h_dias": 24,
    "h_min": 14999.0,
    "h_ayer": 15999.0,
    "h_min7": 15999.0
@@ -13283,7 +13412,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 30,
+   "h_dias": 31,
    "h_min": 49999.0,
    "h_ayer": 49999.0,
    "h_min7": 49999.0
@@ -13322,7 +13451,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 10,
+   "h_dias": 11,
    "h_min": 24999.0,
    "h_ayer": 24999.0,
    "h_min7": 24999.0
@@ -13341,8 +13470,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 36,
+   "h_dias": 37,
    "h_min": 24999.0,
+   "h_ayer": 24999.0,
    "h_min7": 24999.0
   },
   {
@@ -13359,8 +13489,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 36,
+   "h_dias": 37,
    "h_min": 24999.0,
+   "h_ayer": 24999.0,
    "h_min7": 24999.0
   },
   {
@@ -13379,6 +13510,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 73,
    "h_min": 21999.0,
+   "h_ayer": 24999.0,
    "h_min7": 24999.0
   },
   {
@@ -13397,7 +13529,26 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 31,
    "h_min": 22399.0,
-   "h_ayer": 25999.0,
+   "h_ayer": 24999.0,
+   "h_min7": 24999.0
+  },
+  {
+   "id": "1782843",
+   "name": "Universal Broadmoore Furniture, Clayton, Juego de Comedor de 9 piezas",
+   "url": "https://www.costco.com.mx/Muebles/Mesas-y-Escritorios/Mesas-de-Comedor/Universal-Broadmoore-Furniture-Clayton-Juego-de-Comedor-de-9-piezas/p/1782843",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/hef/hb3/520840657207326.jpg",
+   "category": "Muebles",
+   "price_old": 29999.0,
+   "price_new": 24999.0,
+   "pct": 16.7,
+   "amount": 5000.0,
+   "starts": "2026-12-05T06:00:00.000Z",
+   "ends": "2026-12-25T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1796457916.9673562,
+   "h_dias": 11,
+   "h_min": 24999.0,
+   "h_ayer": 24999.0,
    "h_min7": 24999.0
   },
   {
@@ -13414,30 +13565,11 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 113,
+   "h_dias": 114,
    "h_min": 20999.0,
    "h_ayer": 22999.0,
    "h_min7": 22999.0,
    "h_min90": 20999.0
-  },
-  {
-   "id": "1782843",
-   "name": "Universal Broadmoore Furniture, Clayton, Juego de Comedor de 9 piezas",
-   "url": "https://www.costco.com.mx/Muebles/Mesas-y-Escritorios/Mesas-de-Comedor/Universal-Broadmoore-Furniture-Clayton-Juego-de-Comedor-de-9-piezas/p/1782843",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/hef/hb3/520840657207326.jpg",
-   "category": "Muebles",
-   "price_old": 29999.0,
-   "price_new": 24999.0,
-   "pct": 16.7,
-   "amount": 5000.0,
-   "starts": "2026-12-05T06:00:00.000Z",
-   "ends": "2026-12-25T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1796457916.9673562,
-   "h_dias": 10,
-   "h_min": 24999.0,
-   "h_ayer": 24999.0,
-   "h_min7": 24999.0
   },
   {
    "id": "2106160",
@@ -13453,7 +13585,7 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796137497.9105892,
-   "h_dias": 14,
+   "h_dias": 15,
    "h_min": 22499.0,
    "h_ayer": 22499.0,
    "h_min7": 22499.0
@@ -13472,8 +13604,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 19999.0
+   "h_dias": 2,
+   "h_min": 19999.0,
+   "h_ayer": 19999.0
   },
   {
    "id": "704301",
@@ -13489,8 +13622,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 36,
+   "h_dias": 37,
    "h_min": 19999.0,
+   "h_ayer": 19999.0,
    "h_min7": 19999.0
   },
   {
@@ -13509,6 +13643,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 47,
    "h_min": 19999.0,
+   "h_ayer": 19999.0,
    "h_min7": 19999.0
   },
   {
@@ -13527,6 +13662,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 54,
    "h_min": 19999.0,
+   "h_ayer": 19999.0,
    "h_min7": 19999.0
   },
   {
@@ -13582,7 +13718,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 56,
+   "h_dias": 57,
    "h_min": 12599.0,
    "h_ayer": 14999.0,
    "h_min7": 14999.0
@@ -13621,7 +13757,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 117,
+   "h_dias": 118,
    "h_min": 8999.0,
    "h_ayer": 9999.0,
    "h_min7": 9999.0,
@@ -13661,8 +13797,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 1,
-   "h_min": 9999.0
+   "h_dias": 2,
+   "h_min": 9999.0,
+   "h_ayer": 9999.0
   },
   {
    "id": "690381",
@@ -13738,7 +13875,7 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796133921.6852963,
-   "h_dias": 17,
+   "h_dias": 18,
    "h_min": 7499.0,
    "h_ayer": 7499.0,
    "h_min7": 7499.0
@@ -13757,7 +13894,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 52,
+   "h_dias": 53,
    "h_min": 6999.0,
    "h_ayer": 7499.0,
    "h_min7": 7499.0
@@ -13795,7 +13932,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 26,
+   "h_dias": 27,
    "h_min": 7499.0,
    "h_ayer": 7499.0,
    "h_min7": 7499.0
@@ -13814,8 +13951,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 9,
+   "h_dias": 10,
    "h_min": 9199.0,
+   "h_ayer": 9199.0,
    "h_min7": 9199.0
   },
   {
@@ -13872,7 +14010,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 52,
+   "h_dias": 53,
    "h_min": 6499.0,
    "h_ayer": 7299.0,
    "h_min7": 7299.0
@@ -13910,7 +14048,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 33,
+   "h_dias": 34,
    "h_min": 41999.0,
    "h_ayer": 41999.0,
    "h_min7": 41999.0
@@ -13949,8 +14087,27 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 23,
+   "h_dias": 24,
    "h_min": 18999.0,
+   "h_ayer": 20999.0,
+   "h_min7": 20999.0
+  },
+  {
+   "id": "707419",
+   "name": "LG Pantalla Gallery 65\" QNED 4K Smart TV 65LX7BPSA",
+   "url": "https://www.costco.com.mx/Electronicos/Pantallas-y-Proyectores/65-a-75-pulgadas/LG-Pantalla-Gallery-65-QNED-4K-Smart-TV-65LX7BPSA/p/707419",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h4f/h57/523674631143454.jpg",
+   "category": "Electronicos",
+   "price_old": 24999.0,
+   "price_new": 20999.0,
+   "pct": 16.0,
+   "amount": 4000.0,
+   "starts": "2026-12-06T06:00:00.000Z",
+   "ends": "2027-01-11T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1796544326.7392864,
+   "h_dias": 21,
+   "h_min": 20999.0,
    "h_ayer": 20999.0,
    "h_min7": 20999.0
   },
@@ -13968,28 +14125,30 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 20,
+   "h_dias": 21,
    "h_min": 20999.0,
+   "h_ayer": 20999.0,
    "h_min7": 20999.0
   },
   {
-   "id": "707419",
-   "name": "LG Pantalla Gallery 65\" QNED 4K Smart TV 65LX7BPSA",
-   "url": "https://www.costco.com.mx/Electronicos/Pantallas-y-Proyectores/65-a-75-pulgadas/LG-Pantalla-Gallery-65-QNED-4K-Smart-TV-65LX7BPSA/p/707419",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h4f/h57/523674631143454.jpg",
-   "category": "Electronicos",
+   "id": "523500",
+   "name": "Teka Cava de Vinos 51 Botellas",
+   "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Linea-Blanca/Cavas-y-Enfriadores/Teka-Cava-de-Vinos-51-Botellas/p/523500",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/hd2/h43/15520512671774.jpg",
+   "category": "Linea Blanca y Cocina",
    "price_old": 24999.0,
    "price_new": 20999.0,
    "pct": 16.0,
    "amount": 4000.0,
-   "starts": "2026-12-06T06:00:00.000Z",
-   "ends": "2027-01-11T05:59:59.999Z",
+   "starts": "2026-12-14T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1796544326.7392864,
-   "h_dias": 20,
-   "h_min": 20999.0,
-   "h_ayer": 20999.0,
-   "h_min7": 20999.0
+   "first_seen": 1797239114.565415,
+   "h_dias": 99,
+   "h_min": 17999.0,
+   "h_ayer": 19999.0,
+   "h_min7": 19999.0,
+   "h_min90": 17999.0
   },
   {
    "id": "702889",
@@ -14045,7 +14204,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795626361.3693717,
-   "h_dias": 35,
+   "h_dias": 36,
    "h_min": 15999.0,
    "h_ayer": 15999.0,
    "h_min7": 15999.0
@@ -14064,7 +14223,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 102,
+   "h_dias": 103,
    "h_min": 14999.0,
    "h_ayer": 15999.0,
    "h_min7": 15999.0,
@@ -14104,7 +14263,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795676725.5319037,
-   "h_dias": 33,
+   "h_dias": 34,
    "h_min": 15999.0,
    "h_ayer": 15999.0,
    "h_min7": 15999.0
@@ -14163,7 +14322,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1795183528.035288,
-   "h_dias": 53,
+   "h_dias": 54,
    "h_min": 24499.0,
    "h_ayer": 24499.0,
    "h_min7": 24499.0
@@ -14182,8 +14341,9 @@
    "ends": "2026-12-19T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 7,
+   "h_dias": 8,
    "h_min": 36399.0,
+   "h_ayer": 38499.0,
    "h_min7": 38499.0
   },
   {
@@ -14220,7 +14380,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 23,
+   "h_dias": 24,
    "h_min": 19999.0,
    "h_ayer": 21999.0,
    "h_min7": 21999.0
@@ -14241,7 +14401,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 120,
    "h_min": 21999.0,
-   "h_ayer": 22999.0,
+   "h_ayer": 21999.0,
    "h_min7": 21999.0,
    "h_min90": 21999.0
   },
@@ -14259,7 +14419,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 10999.0,
    "h_ayer": 10999.0,
    "h_min7": 10999.0
@@ -14278,7 +14438,7 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 30,
+   "h_dias": 31,
    "h_min": 10499.0,
    "h_ayer": 10999.0,
    "h_min7": 10999.0
@@ -14297,7 +14457,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796198720.9503906,
-   "h_dias": 39,
+   "h_dias": 40,
    "h_min": 8999.0,
    "h_ayer": 10999.0,
    "h_min7": 10999.0
@@ -14377,7 +14537,8 @@
    "in_stock": true,
    "first_seen": 1797235508.8218617,
    "h_dias": 3,
-   "h_min": 12699.0
+   "h_min": 12699.0,
+   "h_ayer": 12699.0
   },
   {
    "id": "681344",
@@ -14393,7 +14554,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 49,
+   "h_dias": 50,
    "h_min": 21999.0,
    "h_ayer": 27999.0,
    "h_min7": 27999.0
@@ -14412,8 +14573,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 29,
+   "h_dias": 30,
    "h_min": 16899.0,
+   "h_ayer": 16899.0,
    "h_min7": 16899.0
   },
   {
@@ -14430,8 +14592,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 16899.0,
+   "h_ayer": 16899.0,
    "h_min7": 16899.0
   },
   {
@@ -14469,6 +14632,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 38,
    "h_min": 21999.0,
+   "h_ayer": 23799.0,
    "h_min7": 23799.0
   },
   {
@@ -14504,7 +14668,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797084321.6045876,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 16199.0,
    "h_ayer": 16999.0,
    "h_min7": 16999.0
@@ -14543,7 +14707,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796627105.5906014,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 16999.0,
    "h_ayer": 16999.0,
    "h_min7": 16999.0
@@ -14562,7 +14726,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 43,
+   "h_dias": 44,
    "h_min": 14999.0,
    "h_ayer": 16999.0,
    "h_min7": 16999.0
@@ -14601,7 +14765,7 @@
    "ends": "2027-01-03T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796627105.5906014,
-   "h_dias": 50,
+   "h_dias": 51,
    "h_min": 13599.0,
    "h_ayer": 14449.0,
    "h_min7": 14449.0
@@ -14620,7 +14784,7 @@
    "ends": "2027-01-03T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796627105.5906014,
-   "h_dias": 50,
+   "h_dias": 51,
    "h_min": 13599.0,
    "h_ayer": 14449.0,
    "h_min7": 14449.0
@@ -14679,7 +14843,7 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796133921.6852963,
-   "h_dias": 17,
+   "h_dias": 18,
    "h_min": 8499.0,
    "h_ayer": 8499.0,
    "h_min7": 8499.0
@@ -14720,6 +14884,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 64,
    "h_min": 39999.0,
+   "h_ayer": 39999.0,
    "h_min7": 39999.0
   },
   {
@@ -14736,7 +14901,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796627105.5906014,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 39999.0,
    "h_ayer": 39999.0,
    "h_min7": 39999.0
@@ -14755,7 +14920,7 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796141128.2340353,
-   "h_dias": 17,
+   "h_dias": 18,
    "h_min": 39999.0,
    "h_ayer": 39999.0,
    "h_min7": 39999.0
@@ -14794,8 +14959,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797267907.979452,
-   "h_dias": 35,
+   "h_dias": 36,
    "h_min": 8799.0,
+   "h_ayer": 11499.0,
    "h_min7": 11499.0
   },
   {
@@ -14812,7 +14978,7 @@
    "ends": "2026-12-28T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 28,
+   "h_dias": 29,
    "h_min": 12499.0,
    "h_ayer": 12799.0,
    "h_min7": 12799.0
@@ -14831,7 +14997,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 8,
+   "h_dias": 9,
    "h_min": 12799.0,
    "h_ayer": 12799.0,
    "h_min7": 12799.0
@@ -14850,7 +15016,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 18,
+   "h_dias": 19,
    "h_min": 19999.0,
    "h_ayer": 20499.0,
    "h_min7": 20499.0
@@ -14869,7 +15035,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796627105.5906014,
-   "h_dias": 77,
+   "h_dias": 78,
    "h_min": 7799.0,
    "h_ayer": 9399.0,
    "h_min7": 9399.0
@@ -14910,6 +15076,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 33,
    "h_min": 26999.0,
+   "h_ayer": 29999.0,
    "h_min7": 29999.0
   },
   {
@@ -14945,7 +15112,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 24,
+   "h_dias": 25,
    "h_min": 14999.0,
    "h_ayer": 17999.0,
    "h_min7": 17999.0
@@ -14964,7 +15131,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 98,
+   "h_dias": 99,
    "h_min": 17499.0,
    "h_ayer": 17499.0,
    "h_min7": 17499.0,
@@ -14984,7 +15151,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 18,
+   "h_dias": 19,
    "h_min": 16999.0,
    "h_ayer": 17999.0,
    "h_min7": 17999.0
@@ -15003,7 +15170,7 @@
    "ends": "2027-01-11T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796540702.5057604,
-   "h_dias": 20,
+   "h_dias": 21,
    "h_min": 16599.0,
    "h_ayer": 16599.0,
    "h_min7": 16599.0
@@ -15062,7 +15229,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 18,
+   "h_dias": 19,
    "h_min": 25999.0,
    "h_ayer": 27499.0,
    "h_min7": 27499.0
@@ -15121,7 +15288,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 79,
+   "h_dias": 80,
    "h_min": 14999.0,
    "h_ayer": 15499.0,
    "h_min7": 15499.0
@@ -15142,7 +15309,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 120,
    "h_min": 23999.0,
-   "h_ayer": 25999.0,
+   "h_ayer": 24999.0,
    "h_min7": 24999.0,
    "h_min90": 23999.0
   },
@@ -15160,7 +15327,7 @@
    "ends": "2026-12-15T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 4,
+   "h_dias": 5,
    "h_min": 12499.0,
    "h_ayer": 12499.0
   },
@@ -15178,9 +15345,9 @@
    "ends": "2026-12-20T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 33,
+   "h_dias": 34,
    "h_min": 18999.0,
-   "h_ayer": 19999.0,
+   "h_ayer": 18999.0,
    "h_min7": 18999.0
   },
   {
@@ -15197,7 +15364,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 68,
+   "h_dias": 69,
    "h_min": 16999.0,
    "h_ayer": 18999.0,
    "h_min7": 18999.0
@@ -15256,7 +15423,7 @@
    "ends": "2026-12-16T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796897128.9023867,
-   "h_dias": 35,
+   "h_dias": 36,
    "h_min": 12999.0,
    "h_ayer": 15999.0,
    "h_min7": 15999.0
@@ -15295,7 +15462,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 88,
+   "h_dias": 89,
    "h_min": 38999.0,
    "h_ayer": 40699.0,
    "h_min7": 40699.0
@@ -15314,7 +15481,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 72,
+   "h_dias": 73,
    "h_min": 8999.0,
    "h_ayer": 9699.0,
    "h_min7": 9699.0
@@ -15333,30 +15500,10 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 40,
+   "h_dias": 41,
    "h_min": 22999.0,
    "h_ayer": 25999.0,
    "h_min7": 25999.0
-  },
-  {
-   "id": "653125",
-   "name": "Sealy, Limited, Colchón y Box Individual",
-   "url": "https://www.costco.com.mx/c/Sealy-Limited-Colchon-y-Box-Individual/p/653125",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/hdd/hd0/69509731581982.jpg",
-   "category": "Muebles",
-   "price_old": 14999.0,
-   "price_new": 12999.0,
-   "pct": 13.3,
-   "amount": 2000.0,
-   "starts": "2026-12-14T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1797235508.8218617,
-   "h_dias": 95,
-   "h_min": 12999.0,
-   "h_ayer": 12999.0,
-   "h_min7": 12999.0,
-   "h_min90": 12999.0
   },
   {
    "id": "521210",
@@ -15392,7 +15539,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 63,
+   "h_dias": 64,
    "h_min": 12999.0,
    "h_ayer": 12999.0,
    "h_min7": 12999.0
@@ -15411,7 +15558,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 27,
+   "h_dias": 28,
    "h_min": 11999.0,
    "h_ayer": 12999.0,
    "h_min7": 12999.0
@@ -15430,10 +15577,30 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 63,
+   "h_dias": 64,
    "h_min": 12999.0,
    "h_ayer": 12999.0,
    "h_min7": 12999.0
+  },
+  {
+   "id": "653125",
+   "name": "Sealy, Limited, Colchón y Box Individual",
+   "url": "https://www.costco.com.mx/c/Sealy-Limited-Colchon-y-Box-Individual/p/653125",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/hdd/hd0/69509731581982.jpg",
+   "category": "Muebles",
+   "price_old": 14999.0,
+   "price_new": 12999.0,
+   "pct": 13.3,
+   "amount": 2000.0,
+   "starts": "2026-12-14T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797235508.8218617,
+   "h_dias": 95,
+   "h_min": 12999.0,
+   "h_ayer": 12999.0,
+   "h_min7": 12999.0,
+   "h_min90": 12999.0
   },
   {
    "id": "703817",
@@ -15468,7 +15635,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 35,
+   "h_dias": 36,
    "h_min": 39999.0,
    "h_ayer": 45999.0,
    "h_min7": 45999.0
@@ -15487,8 +15654,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 24,
+   "h_dias": 25,
    "h_min": 58999.0,
+   "h_ayer": 59999.0,
    "h_min7": 59999.0
   },
   {
@@ -15545,7 +15713,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 79,
+   "h_dias": 80,
    "h_min": 18999.0,
    "h_ayer": 19999.0,
    "h_min7": 19999.0
@@ -15564,8 +15732,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 17,
+   "h_dias": 18,
    "h_min": 7999.0,
+   "h_ayer": 9999.0,
    "h_min7": 9999.0
   },
   {
@@ -15622,7 +15791,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 61,
+   "h_dias": 62,
    "h_min": 8499.0,
    "h_ayer": 9699.0,
    "h_min7": 9699.0
@@ -15641,7 +15810,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 78,
+   "h_dias": 79,
    "h_min": 8499.0,
    "h_ayer": 9699.0,
    "h_min7": 9699.0
@@ -15680,8 +15849,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 64,
+   "h_dias": 65,
    "h_min": 39999.0,
+   "h_ayer": 47999.0,
    "h_min7": 47999.0
   },
   {
@@ -15718,7 +15888,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 88,
+   "h_dias": 89,
    "h_min": 36999.0,
    "h_ayer": 38499.0,
    "h_min7": 38499.0
@@ -15757,8 +15927,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 36,
+   "h_dias": 37,
    "h_min": 24499.0,
+   "h_ayer": 24499.0,
    "h_min7": 24499.0
   },
   {
@@ -15775,8 +15946,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 36,
+   "h_dias": 37,
    "h_min": 24499.0,
+   "h_ayer": 24499.0,
    "h_min7": 24499.0
   },
   {
@@ -15795,7 +15967,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 93,
    "h_min": 18999.0,
-   "h_ayer": 21999.0,
+   "h_ayer": 20999.0,
    "h_min7": 20999.0,
    "h_min90": 18999.0
   },
@@ -15813,7 +15985,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 74,
+   "h_dias": 75,
    "h_min": 20999.0,
    "h_ayer": 20999.0,
    "h_min7": 20999.0
@@ -15832,8 +16004,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 58,
+   "h_dias": 59,
    "h_min": 15999.0,
+   "h_ayer": 17499.0,
    "h_min7": 17499.0
   },
   {
@@ -15850,7 +16023,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 107,
+   "h_dias": 108,
    "h_min": 12999.0,
    "h_ayer": 13999.0,
    "h_min7": 13999.0,
@@ -15908,8 +16081,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 35,
+   "h_dias": 36,
    "h_min": 24999.0,
+   "h_ayer": 24999.0,
    "h_min7": 24999.0
   },
   {
@@ -15965,7 +16139,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 94,
+   "h_dias": 95,
    "h_min": 27999.0,
    "h_ayer": 28999.0,
    "h_min7": 28999.0,
@@ -16005,8 +16179,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797282319.4098878,
-   "h_dias": 1,
-   "h_min": 43999.0
+   "h_dias": 2,
+   "h_min": 43999.0,
+   "h_ayer": 43999.0
   },
   {
    "id": "704713",
@@ -16024,6 +16199,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 104,
    "h_min": 18999.0,
+   "h_ayer": 21999.0,
    "h_min7": 21999.0,
    "h_min90": 18999.0
   },
@@ -16061,8 +16237,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 12,
+   "h_dias": 13,
    "h_min": 13199.0,
+   "h_ayer": 13199.0,
    "h_min7": 13199.0
   },
   {
@@ -16081,6 +16258,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 45,
    "h_min": 28499.0,
+   "h_ayer": 29499.0,
    "h_min7": 29499.0
   },
   {
@@ -16097,7 +16275,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 18,
+   "h_dias": 19,
    "h_min": 17999.0,
    "h_ayer": 18499.0,
    "h_min7": 18499.0
@@ -16123,6 +16301,25 @@
    "h_min90": 28999.0
   },
   {
+   "id": "697970",
+   "name": "Sealy, Embody Soft Red, Colchón y Box Individual",
+   "url": "https://www.costco.com.mx/Muebles/Colchones-y-Box/Individual/Sealy-Embody-Soft-Red-Colchon-y-Box-Individual/p/697970",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h15/h78/432126978359326.jpg",
+   "category": "Muebles",
+   "price_old": 16999.0,
+   "price_new": 14999.0,
+   "pct": 11.8,
+   "amount": 2000.0,
+   "starts": "2026-12-14T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797235508.8218617,
+   "h_dias": 75,
+   "h_min": 14999.0,
+   "h_ayer": 14999.0,
+   "h_min7": 14999.0
+  },
+  {
    "id": "702764",
    "name": "Muebles Liz, Ruiz, Loveseat",
    "url": "https://www.costco.com.mx/c/Muebles-Liz-Ruiz-Loveseat/p/702764",
@@ -16136,7 +16333,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 119,
+   "h_dias": 120,
    "h_min": 13999.0,
    "h_ayer": 14999.0,
    "h_min7": 14999.0,
@@ -16156,7 +16353,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 79,
+   "h_dias": 80,
    "h_min": 13999.0,
    "h_ayer": 14999.0,
    "h_min7": 14999.0
@@ -16182,25 +16379,6 @@
    "h_min90": 14799.0
   },
   {
-   "id": "697970",
-   "name": "Sealy, Embody Soft Red, Colchón y Box Individual",
-   "url": "https://www.costco.com.mx/Muebles/Colchones-y-Box/Individual/Sealy-Embody-Soft-Red-Colchon-y-Box-Individual/p/697970",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h15/h78/432126978359326.jpg",
-   "category": "Muebles",
-   "price_old": 16999.0,
-   "price_new": 14999.0,
-   "pct": 11.8,
-   "amount": 2000.0,
-   "starts": "2026-12-14T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1797235508.8218617,
-   "h_dias": 74,
-   "h_min": 14999.0,
-   "h_ayer": 14999.0,
-   "h_min7": 14999.0
-  },
-  {
    "id": "525101",
    "name": "Sealy, Ohio, Colchón Individual",
    "url": "https://www.costco.com.mx/c/Sealy-Ohio-Colchon-Individual/p/525101",
@@ -16214,7 +16392,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 18,
+   "h_dias": 19,
    "h_min": 11999.0,
    "h_ayer": 12799.0,
    "h_min7": 12799.0
@@ -16233,8 +16411,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 18999.0
+   "h_dias": 2,
+   "h_min": 18999.0,
+   "h_ayer": 18999.0
   },
   {
    "id": "707058",
@@ -16250,8 +16429,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 18999.0
+   "h_dias": 2,
+   "h_min": 18999.0,
+   "h_ayer": 18999.0
   },
   {
    "id": "707059",
@@ -16267,8 +16447,9 @@
    "ends": "2026-12-17T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 18999.0
+   "h_dias": 2,
+   "h_min": 18999.0,
+   "h_ayer": 18999.0
   },
   {
    "id": "707062",
@@ -16284,8 +16465,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 18999.0
+   "h_dias": 2,
+   "h_min": 18999.0,
+   "h_ayer": 18999.0
   },
   {
    "id": "707063",
@@ -16301,8 +16483,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 18999.0
+   "h_dias": 2,
+   "h_min": 18999.0,
+   "h_ayer": 18999.0
   },
   {
    "id": "696005",
@@ -16358,8 +16541,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 29,
+   "h_dias": 30,
    "h_min": 10499.0,
+   "h_ayer": 11499.0,
    "h_min7": 11399.0
   },
   {
@@ -16396,7 +16580,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 57,
+   "h_dias": 58,
    "h_min": 26899.0,
    "h_ayer": 30999.0,
    "h_min7": 30999.0
@@ -16417,6 +16601,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 62,
    "h_min": 74999.0,
+   "h_ayer": 79999.0,
    "h_min7": 79999.0
   },
   {
@@ -16472,8 +16657,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 24,
+   "h_dias": 25,
    "h_min": 30499.0,
+   "h_ayer": 31999.0,
    "h_min7": 31999.0
   },
   {
@@ -16530,7 +16716,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796627105.5906014,
-   "h_dias": 53,
+   "h_dias": 54,
    "h_min": 16499.0,
    "h_ayer": 19999.0,
    "h_min7": 19999.0
@@ -16569,7 +16755,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 18,
+   "h_dias": 19,
    "h_min": 14999.0,
    "h_ayer": 15999.0,
    "h_min7": 15999.0
@@ -16608,8 +16794,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 40,
+   "h_dias": 41,
    "h_min": 12999.0,
+   "h_ayer": 15999.0,
    "h_min7": 15999.0
   },
   {
@@ -16626,8 +16813,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 40,
+   "h_dias": 41,
    "h_min": 12999.0,
+   "h_ayer": 15999.0,
    "h_min7": 15999.0
   },
   {
@@ -16666,6 +16854,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 110,
    "h_min": 8999.0,
+   "h_ayer": 11999.0,
    "h_min7": 11999.0,
    "h_min90": 8999.0
   },
@@ -16683,8 +16872,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 24,
+   "h_dias": 25,
    "h_min": 25799.0,
+   "h_ayer": 25799.0,
    "h_min7": 25799.0
   },
   {
@@ -16721,7 +16911,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797246312.726489,
-   "h_dias": 62,
+   "h_dias": 63,
    "h_min": 17999.0,
    "h_ayer": 20499.0,
    "h_min7": 20499.0
@@ -16740,30 +16930,11 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 116,
+   "h_dias": 117,
    "h_min": 49999.0,
    "h_ayer": 57999.0,
    "h_min7": 57999.0,
    "h_min90": 49999.0
-  },
-  {
-   "id": "662783",
-   "name": "Whirlpool Estufa 30\" al piso",
-   "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Linea-Blanca/Estufas-y-Campanas/Whirlpool-Estufa-30-al-piso/p/662783",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h18/he0/365808517546014.jpg",
-   "category": "Linea Blanca y Cocina",
-   "price_old": 27999.0,
-   "price_new": 24999.0,
-   "pct": 10.7,
-   "amount": 3000.0,
-   "starts": "2026-12-14T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1797231915.9768093,
-   "h_dias": 45,
-   "h_min": 22999.0,
-   "h_ayer": 25499.0,
-   "h_min7": 24999.0
   },
   {
    "id": "5948756",
@@ -16779,7 +16950,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 35,
+   "h_dias": 36,
    "h_min": 22999.0,
    "h_ayer": 24999.0,
    "h_min7": 24999.0
@@ -16798,7 +16969,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 18,
+   "h_dias": 19,
    "h_min": 23999.0,
    "h_ayer": 24999.0,
    "h_min7": 24999.0
@@ -16824,6 +16995,25 @@
    "h_min90": 23999.0
   },
   {
+   "id": "662783",
+   "name": "Whirlpool Estufa 30\" al piso",
+   "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Linea-Blanca/Estufas-y-Campanas/Whirlpool-Estufa-30-al-piso/p/662783",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h18/he0/365808517546014.jpg",
+   "category": "Linea Blanca y Cocina",
+   "price_old": 27999.0,
+   "price_new": 24999.0,
+   "pct": 10.7,
+   "amount": 3000.0,
+   "starts": "2026-12-14T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797231915.9768093,
+   "h_dias": 45,
+   "h_min": 22999.0,
+   "h_ayer": 24999.0,
+   "h_min7": 24999.0
+  },
+  {
    "id": "5948744",
    "name": "Gabite, Lux, Loveseat",
    "url": "https://www.costco.com.mx/Muebles/Sofas-y-Sillones/Sofas/Gabite-Lux-Loveseat/p/5948744",
@@ -16837,7 +17027,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 64,
+   "h_dias": 65,
    "h_min": 11899.0,
    "h_ayer": 12499.0,
    "h_min7": 12499.0
@@ -16856,7 +17046,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 38,
+   "h_dias": 39,
    "h_min": 9999.0,
    "h_ayer": 15199.0,
    "h_min7": 12999.0
@@ -16875,8 +17065,9 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797278706.4447289,
-   "h_dias": 12,
+   "h_dias": 13,
    "h_min": 31999.0,
+   "h_ayer": 33999.0,
    "h_min7": 33999.0
   },
   {
@@ -16895,7 +17086,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 92,
    "h_min": 30999.0,
-   "h_ayer": 34999.0,
+   "h_ayer": 33999.0,
    "h_min7": 33999.0,
    "h_min90": 30999.0
   },
@@ -16915,6 +17106,7 @@
    "first_seen": 1797231915.9768093,
    "h_dias": 23,
    "h_min": 23899.0,
+   "h_ayer": 25499.0,
    "h_min7": 25499.0
   },
   {
@@ -16970,7 +17162,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 74,
+   "h_dias": 75,
    "h_min": 16999.0,
    "h_ayer": 16999.0,
    "h_min7": 16999.0
@@ -16989,7 +17181,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 119,
+   "h_dias": 120,
    "h_min": 16999.0,
    "h_ayer": 16999.0,
    "h_min7": 16999.0,
@@ -17009,8 +17201,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 16999.0
+   "h_dias": 2,
+   "h_min": 16999.0,
+   "h_ayer": 16999.0
   },
   {
    "id": "707053",
@@ -17026,8 +17219,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 16999.0
+   "h_dias": 2,
+   "h_min": 16999.0,
+   "h_ayer": 16999.0
   },
   {
    "id": "707056",
@@ -17043,8 +17237,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 16999.0
+   "h_dias": 2,
+   "h_min": 16999.0,
+   "h_ayer": 16999.0
   },
   {
    "id": "707060",
@@ -17060,8 +17255,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 16999.0
+   "h_dias": 2,
+   "h_min": 16999.0,
+   "h_ayer": 16999.0
   },
   {
    "id": "707061",
@@ -17077,8 +17273,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 16999.0
+   "h_dias": 2,
+   "h_min": 16999.0,
+   "h_ayer": 16999.0
   },
   {
    "id": "707068",
@@ -17094,8 +17291,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 16999.0
+   "h_dias": 2,
+   "h_min": 16999.0,
+   "h_ayer": 16999.0
   },
   {
    "id": "707055",
@@ -17111,8 +17309,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 16999.0
+   "h_dias": 2,
+   "h_min": 16999.0,
+   "h_ayer": 16999.0
   },
   {
    "id": "707054",
@@ -17128,8 +17327,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 16999.0
+   "h_dias": 2,
+   "h_min": 16999.0,
+   "h_ayer": 16999.0
   },
   {
    "id": "707067",
@@ -17145,8 +17345,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 16999.0
+   "h_dias": 2,
+   "h_min": 16999.0,
+   "h_ayer": 16999.0
   },
   {
    "id": "707052",
@@ -17162,8 +17363,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 16999.0
+   "h_dias": 2,
+   "h_min": 16999.0,
+   "h_ayer": 16999.0
   },
   {
    "id": "707049",
@@ -17179,8 +17381,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 16999.0
+   "h_dias": 2,
+   "h_min": 16999.0,
+   "h_ayer": 16999.0
   },
   {
    "id": "707065",
@@ -17196,8 +17399,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 1,
-   "h_min": 16999.0
+   "h_dias": 2,
+   "h_min": 16999.0,
+   "h_ayer": 16999.0
   },
   {
    "id": "706825",
@@ -17213,7 +17417,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 35,
+   "h_dias": 36,
    "h_min": 34999.0,
    "h_ayer": 34999.0,
    "h_min7": 34999.0
@@ -17252,7 +17456,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 63,
+   "h_dias": 64,
    "h_min": 11799.0,
    "h_ayer": 12999.0,
    "h_min7": 12999.0
@@ -17271,7 +17475,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 42,
+   "h_dias": 43,
    "h_min": 14999.0,
    "h_ayer": 17699.0,
    "h_min7": 17699.0
@@ -17290,7 +17494,7 @@
    "ends": "2027-01-04T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796997913.9127316,
-   "h_dias": 86,
+   "h_dias": 87,
    "h_min": 12639.0,
    "h_ayer": 14199.0,
    "h_min7": 14199.0
@@ -17309,7 +17513,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 92,
+   "h_dias": 93,
    "h_min": 28999.0,
    "h_ayer": 31499.0,
    "h_min7": 31499.0,
@@ -17329,7 +17533,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 35,
+   "h_dias": 36,
    "h_min": 29699.0,
    "h_ayer": 29699.0,
    "h_min7": 29699.0
@@ -17348,7 +17552,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 7,
+   "h_dias": 8,
    "h_min": 29699.0,
    "h_ayer": 29699.0,
    "h_min7": 29699.0
@@ -17367,8 +17571,9 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 18,
+   "h_dias": 19,
    "h_min": 24999.0,
+   "h_ayer": 26999.0,
    "h_min7": 26999.0
   },
   {
@@ -17405,7 +17610,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 98,
+   "h_dias": 99,
    "h_min": 16999.0,
    "h_ayer": 17999.0,
    "h_min7": 17999.0,
@@ -17445,7 +17650,7 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796717128.8806186,
-   "h_dias": 21,
+   "h_dias": 22,
    "h_min": 25999.0,
    "h_ayer": 27999.0,
    "h_min7": 27999.0
@@ -17504,7 +17709,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797235508.8218617,
-   "h_dias": 74,
+   "h_dias": 75,
    "h_min": 17999.0,
    "h_ayer": 18999.0,
    "h_min7": 18999.0
@@ -17523,28 +17728,10 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796133921.6852963,
-   "h_dias": 39,
+   "h_dias": 40,
    "h_min": 27999.0,
    "h_ayer": 28999.0,
    "h_min7": 28999.0
-  },
-  {
-   "id": "705904",
-   "name": "Samsung Bespoke Estufa de Gas de Piso de 76cm con 5 Quemadores",
-   "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Linea-Blanca/Estufas-y-Campanas/Samsung-Bespoke-Estufa-de-Gas-de-Piso-de-76cm-con-5-Quemadores/p/705904",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h45/h83/506872188174366.jpg",
-   "category": "Linea Blanca y Cocina",
-   "price_old": 31999.0,
-   "price_new": 28999.0,
-   "pct": 9.4,
-   "amount": 3000.0,
-   "starts": "2026-12-14T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1797267907.979452,
-   "h_dias": 46,
-   "h_min": 24999.0,
-   "h_min7": 27999.0
   },
   {
    "id": "702844",
@@ -17600,7 +17787,7 @@
    "ends": "2026-12-21T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1797231915.9768093,
-   "h_dias": 15,
+   "h_dias": 16,
    "h_min": 27999.0,
    "h_ayer": 29999.0,
    "h_min7": 29999.0
@@ -17619,7 +17806,7 @@
    "ends": "2027-01-04T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796137497.9105892,
-   "h_dias": 113,
+   "h_dias": 114,
    "h_min": 17999.0,
    "h_ayer": 19999.0,
    "h_min7": 19999.0,
@@ -17796,7 +17983,7 @@
    "ends": "2027-01-01T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796133921.6852963,
-   "h_dias": 39,
+   "h_dias": 40,
    "h_min": 35499.0,
    "h_ayer": 36999.0,
    "h_min7": 36999.0
@@ -17817,6 +18004,7 @@
    "first_seen": 1797235508.8218617,
    "h_dias": 111,
    "h_min": 13999.0,
+   "h_ayer": 18499.0,
    "h_min7": 18499.0,
    "h_min90": 13999.0
   },
@@ -17856,7 +18044,7 @@
    "first_seen": 1796133921.6852963,
    "h_dias": 115,
    "h_min": 18499.0,
-   "h_ayer": 23899.0,
+   "h_ayer": 24999.0,
    "h_min7": 23899.0,
    "h_min90": 18699.0
   },
@@ -17874,7 +18062,7 @@
    "ends": "2026-12-26T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796630726.303228,
-   "h_dias": 60,
+   "h_dias": 61,
    "h_min": 62999.0,
    "h_ayer": 64999.0,
    "h_min7": 64999.0
@@ -17933,7 +18121,7 @@
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
    "first_seen": 1796457916.9673562,
-   "h_dias": 10,
+   "h_dias": 11,
    "h_min": 27999.0,
    "h_ayer": 27999.0,
    "h_min7": 27999.0

@@ -1,6 +1,6 @@
 {
- "generated_at": 1797401043.8671048,
- "generated_at_str": "16/12/2026 00:04",
+ "generated_at": 1797404646.1428096,
+ "generated_at_str": "16/12/2026 01:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,6 +9,46 @@
   "VER"
  ],
  "deals": [
+  {
+   "id": "4b84da3fab4b3c60334597609e93c234",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "CUN",
+   "destination_name": "Cancún",
+   "airline": "AM",
+   "airline_title": "Aeromexico",
+   "logo": "https://pics.avs.io/600/106/AM.png",
+   "logo_tipo": "",
+   "price": 1352.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-01T22:05:00-06:00",
+   "return_at": "",
+   "duration": 149,
+   "link": "https://www.aviasales.com/search/MEX0101CUN1?t=AM17988411001798853640000149MEXCUN_4b84da3fab4b3c60334597609e93c234_5639&search_date=16122026&expected_price_uuid=01a27d96-65b5-8030-e6fe-44d75b3f2cfd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FudCLW6JPb5pBeC3Cm6J4Q&expected_price_source=share&expected_price_currency=mxn&expected_price=1352",
+   "title": "Flight deals from Mexico City to Cancun",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270101-4b84da3f/"
+  },
+  {
+   "id": "d11f8a6a0bd35f7ddd939267e5d0ce69",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "GUA",
+   "destination_name": "Guatemala",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 2459.0,
+   "currency": "MXN",
+   "departure_at": "2027-04-10T06:35:00-05:00",
+   "return_at": "",
+   "duration": 399,
+   "link": "https://www.aviasales.com/search/MEX1004GUA1?t=Y418073389001807362840000399TLCCUNGUA_d11f8a6a0bd35f7ddd939267e5d0ce69_10256&search_date=16122026&expected_price_uuid=01a27d7a-1549-8031-2270-5ce3cecd8aaf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vCak092vTFiDww4Y9dE35g&expected_price_source=share&expected_price_currency=mxn&expected_price=2459",
+   "title": "Flight deals from Mexico City to Guatemala City",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guatemala-20270410-d11f8a6a/"
+  },
   {
    "id": "d035450ebe34bf03040edad9cba56620",
    "kind": "flight",
@@ -40,12 +80,12 @@
    "airline_title": "Volaris",
    "logo": "https://pics.avs.io/600/136/Y4.png",
    "logo_tipo": "",
-   "price": 4220.0,
+   "price": 4219.0,
    "currency": "MXN",
    "departure_at": "2027-01-24T09:45:00-06:00",
    "return_at": "",
    "duration": 183,
-   "link": "https://www.aviasales.com/search/MEX2401MIA1?t=Y418007839001800798480000183MEXMIA_c6d1913ca5e52bfb328d45e1b54e0980_17597&search_date=16122026&expected_price_uuid=01a27d4e-e821-8030-e9e5-d3834efe30f8&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=Zwsn7JqY9wzFg-Qh9fao2w&expected_price_source=share&expected_price_currency=mxn&expected_price=4220",
+   "link": "https://www.aviasales.com/search/MEX2401MIA1?t=Y418007839001800798480000183MEXMIA_c6d1913ca5e52bfb328d45e1b54e0980_17597&search_date=16122026&expected_price_uuid=01a27d4e-e821-8030-e9e5-d3834efe30f8&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=Zwsn7JqY9wzFg-Qh9fao2w&expected_price_source=share&expected_price_currency=mxn&expected_price=4219",
    "title": "Flight deals from Mexico City to Miami",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-miami-20270124-c6d1913c/"
   },
@@ -68,26 +108,6 @@
    "link": "https://www.aviasales.com/search/MEX2512LIM1?t=Y417982360001798260900000355MEXLIM_d0114705213a45bcd354247e9629c144_20279&search_date=16122026&expected_price_uuid=01a27cd6-256c-8030-a566-9ad826be0ac2&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=AfVV86GkYWKy9Hv5LaMWAA&expected_price_source=share&expected_price_currency=mxn&expected_price=4863",
    "title": "Flight deals from Mexico City to Lima",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-lima-20261225-d0114705/"
-  },
-  {
-   "id": "260305673fb752a5f662aea7e1e0fc65",
-   "kind": "flight",
-   "origin": "MTY",
-   "origin_name": "Monterrey",
-   "destination": "ALA",
-   "destination_name": "Almaty",
-   "airline": "E9",
-   "airline_title": "Iberojet",
-   "logo": "https://pics.avs.io/600/150/E9.png",
-   "logo_tipo": "",
-   "price": 13067.0,
-   "currency": "MXN",
-   "departure_at": "2027-02-20T21:55:00-06:00",
-   "return_at": "",
-   "duration": 2625,
-   "link": "https://www.aviasales.com/search/MTY2002ALA1?t=E918031605001803357600002625MTYQROMADMXPBGYSAWALA_260305673fb752a5f662aea7e1e0fc65_54438&search_date=15122026&expected_price_uuid=01a27c14-5cff-8030-ad5e-26eb68b23230&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FC65KfFjDS22ooA569L6pQ&expected_price_source=share&expected_price_currency=mxn&expected_price=13067",
-   "title": "Flight deals from Monterrey to Almaty",
-   "micro": "/oferta/vuelos/vuelo-monterrey-almaty-20270220-26030567/"
   }
  ]
 }

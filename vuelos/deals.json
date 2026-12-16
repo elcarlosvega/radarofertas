@@ -1,6 +1,6 @@
 {
- "generated_at": 1797393843.4000897,
- "generated_at_str": "15/12/2026 22:04",
+ "generated_at": 1797397443.6289515,
+ "generated_at_str": "15/12/2026 23:04",
  "origins": [
   "MEX",
   "GDL",
@@ -50,6 +50,26 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270130-2ceb8efb/"
   },
   {
+   "id": "d035450ebe34bf03040edad9cba56620",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "PUJ",
+   "destination_name": "Punta Cana",
+   "airline": "DM",
+   "airline_title": "Arajet",
+   "logo": "https://pics.avs.io/600/232/DM.png",
+   "logo_tipo": "lockup",
+   "price": 3541.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-12T23:36:00-06:00",
+   "return_at": "",
+   "duration": 264,
+   "link": "https://www.aviasales.com/search/MEX1201PUJ1?t=DM17997969601799820000000264NLUPUJ_d035450ebe34bf03040edad9cba56620_14762&search_date=16122026&expected_price_uuid=01a27d20-7be6-8030-a334-2c51dd4d61c4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=s89-Danx5hSoQLoz9GiZZA&expected_price_source=share&expected_price_currency=mxn&expected_price=3541",
+   "title": "Flight deals from Mexico City to Punta Cana",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-punta-cana-20270112-d035450e/"
+  },
+  {
    "id": "5f289cbcaebbdc722b02c3f95932f6b2",
    "kind": "flight",
    "origin": "MEX",
@@ -80,12 +100,12 @@
    "airline_title": "Volaris",
    "logo": "https://pics.avs.io/600/136/Y4.png",
    "logo_tipo": "",
-   "price": 4868.0,
+   "price": 4865.0,
    "currency": "MXN",
    "departure_at": "2026-12-25T22:00:00-06:00",
    "return_at": "",
    "duration": 355,
-   "link": "https://www.aviasales.com/search/MEX2512LIM1?t=Y417982360001798260900000355MEXLIM_d0114705213a45bcd354247e9629c144_20279&search_date=16122026&expected_price_uuid=01a27cd6-256c-8030-a566-9ad826be0ac2&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=AfVV86GkYWKy9Hv5LaMWAA&expected_price_source=share&expected_price_currency=mxn&expected_price=4868",
+   "link": "https://www.aviasales.com/search/MEX2512LIM1?t=Y417982360001798260900000355MEXLIM_d0114705213a45bcd354247e9629c144_20279&search_date=16122026&expected_price_uuid=01a27cd6-256c-8030-a566-9ad826be0ac2&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=AfVV86GkYWKy9Hv5LaMWAA&expected_price_source=share&expected_price_currency=mxn&expected_price=4865",
    "title": "Flight deals from Mexico City to Lima",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-lima-20261225-d0114705/"
   },

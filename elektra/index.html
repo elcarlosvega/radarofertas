@@ -14,10 +14,7 @@ gtag('config', 'G-6FC3YSTR2X');
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; base-uri 'self'; form-action 'self'">
 
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<!-- noindex desde el 23-nov-2026: el monitor de Elektra no barre desde el 21-sep.
-     El monitor publica esta pagina desde su plantilla (que sigue en index), asi
-     que al revivirlo vuelve sola al indice. -->
-<meta name="robots" content="noindex,follow">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <title>Ofertas de Elektra hoy — descuentos detectados cada hora | Radar Ofertas MX</title>
 <meta name="description" content="Las mejores ofertas y descuentos de Elektra hoy en México, detectados automáticamente y actualizados cada hora: precio anterior, precio con rebaja y % de descuento. Página no oficial.">
 <link rel="canonical" href="https://radarofertas.mx/elektra/">
@@ -43,24 +40,54 @@ gtag('config', 'G-6FC3YSTR2X');
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
 a{color:inherit}
-.skip{position:absolute;left:-999px;top:0;background:var(--dark);color:#fff;padding:8px 14px;z-index:99;border-radius:0 0 8px 0}.skip:focus{left:0}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--green-dk);outline-offset:2px}
-.nav{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.navin{max-width:1200px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:18px}
-.brand{display:flex;align-items:center;gap:9px;text-decoration:none;white-space:nowrap}
-.brand .logo{width:34px;height:34px;flex:none}
-.brand .bt{font-weight:900;font-size:1.02rem;line-height:1.05}
-.brand .bt small{display:block;font-size:.6rem;letter-spacing:.28em;color:var(--mut);font-weight:800}
-.tabs{display:flex;gap:2px;flex:1;flex-wrap:wrap}
-.tab{padding:8px 12px;border-radius:9px;font-size:.87rem;font-weight:650;color:var(--mut);text-decoration:none}
-.tab:hover{color:var(--ink);background:#eef1f4}
-.tab.on{color:var(--ink);position:relative}
-.tab.on::after{content:"";position:absolute;left:12px;right:12px;bottom:3px;height:2.5px;background:var(--green);border-radius:2px}
-.tab.soon{opacity:.6;pointer-events:none}
-.tab.soon::after{content:" · pronto";font-size:.68em;font-weight:600}
+/*CAB-CSS*/
+/* cabecera compartida: se edita en radar-ofertas/cabecera.py */
+html{scroll-padding-top:calc(var(--cab-h,64px) + 16px)}
+.skip{position:absolute;left:-999px;top:0;background:#0b0f14;color:#fff;padding:8px 14px;z-index:99;border-radius:0 0 8px 0}.skip:focus{left:0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.cab{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid #e6e9ee;color:#0d1117}
+.cab .navin{max-width:1200px;margin:0 auto;padding:12px 20px;display:flex;flex-wrap:nowrap;align-items:center;gap:18px}
+.cab .brand{display:flex;align-items:center;gap:9px;text-decoration:none;white-space:nowrap;color:inherit;position:relative}
+.cab .brand .logo{width:34px;height:34px;flex:none}
+.cab .brand .bt{font-weight:900;letter-spacing:.01em;font-size:1.02rem;line-height:1.05}
+.cab .brand .bt small{display:block;font-size:.6rem;letter-spacing:.28em;color:#65707e;font-weight:800}
+.cab .tabs{display:flex;gap:2px;flex:1 1 auto;flex-wrap:nowrap;overflow:visible;order:0}
+.cab .tab{display:block;padding:8px 12px;border-radius:9px;font-size:.87rem;font-weight:650;line-height:1.35;color:#5b6572;text-decoration:none;white-space:nowrap;position:relative;background:none;cursor:pointer}
+.cab .tab:hover{color:#0d1117;background:#eef1f4}
+.cab .tab.on{color:#0d1117;background:none}
+.cab .tab.on::after{content:"";position:absolute;left:12px;right:12px;bottom:3px;height:2.5px;background:#17c964;border-radius:2px}
+.cab .tmenu{position:relative}
+.cab summary.tab{list-style:none}
+.cab summary.tab::-webkit-details-marker{display:none}
+.cab summary svg{width:10px;height:10px;margin-left:5px;transition:transform .14s}
+.cab .tmenu[open] summary svg{transform:rotate(180deg)}
+.cab .tpanel{position:absolute;top:calc(100% + 8px);left:0;min-width:236px;background:#fff;border:1px solid #e6e9ee;border-radius:14px;box-shadow:0 16px 34px rgba(13,17,23,.14);padding:8px;display:grid;gap:2px}
+.cab .tmenu:not([open]) .tpanel{display:none}
+.cab .tpanel a{display:flex;align-items:center;gap:10px;padding:11px 12px;border-radius:9px;font-size:.88rem;font-weight:650;color:#0d1117;text-decoration:none}
+.cab .tpanel a:hover{background:#eef1f4}
+.cab .tpanel a[aria-current]{background:#e7f9ef;color:#0a7a3d}
+.cab .tpanel i{width:9px;height:9px;border-radius:50%;flex:none}
+.cab a:focus-visible,.cab summary:focus-visible{outline:2px solid #0a7a3d;outline-offset:2px}
+.cab .tgtop{display:inline-flex;align-items:center;gap:0;margin-left:auto;background:#0b0f14;color:#fff;padding:10px 17px;border-radius:12px;font-weight:800;font-size:.85rem;text-decoration:none;white-space:nowrap;box-shadow:0 0 0 3px rgba(23,201,100,.22),0 6px 16px rgba(11,15,20,.25)}
+.cab .tgtop:hover{box-shadow:0 0 0 3px rgba(23,201,100,.4),0 8px 18px rgba(11,15,20,.3)}
+[tabindex="-1"]:focus{outline:none}
+/* por debajo de 720 px logo, menu y boton ya no caben en una fila: el menu baja */
+@media(max-width:719px){
+  html{scroll-padding-top:calc(var(--cab-h,104px) + 14px)}
+  .cab .navin{flex-wrap:wrap;gap:8px 10px;padding:10px 14px 6px}
+  .cab .tabs{order:3;flex:0 0 100%;justify-content:space-between;position:relative}
+  .cab .tab{padding:7px 8px}
+  .cab .tab.on::after{left:8px;right:8px}
+  .cab .tgtop{padding:9px 13px}
+  .cab .tmenu{position:static}
+  .cab .tpanel{left:0;right:0;grid-template-columns:1fr 1fr}
+}
+@media(max-width:374px){.cab .cl{display:none}}
+@media(prefers-reduced-motion:reduce){.cab summary svg{transition:none}}
+/*/CAB-CSS*/
 .dotlive{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(23,201,100,.55);animation:pulse 1.8s infinite;display:inline-block}
 @keyframes pulse{70%{box-shadow:0 0 0 7px rgba(23,201,100,0)}100%{box-shadow:0 0 0 0 rgba(23,201,100,0)}}
-.tgtop{display:inline-flex;align-items:center;gap:8px;background:var(--dark);color:#fff;padding:10px 17px;border-radius:12px;font-weight:800;font-size:.85rem;text-decoration:none;white-space:nowrap;box-shadow:0 0 0 3px rgba(23,201,100,.22),0 6px 16px rgba(11,15,20,.25)}
 .hero{background:radial-gradient(760px 300px at 82% 0%,var(--sbg),transparent 65%),linear-gradient(180deg,#fff,var(--bg));border-bottom:1px solid var(--line)}
 .heroin{max-width:1200px;margin:0 auto;padding:36px 20px 46px}
 .chip{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font-size:.7rem;font-weight:800;letter-spacing:.14em}
@@ -75,6 +102,7 @@ h1 em{color:var(--sac);font-style:normal}
 .sfield svg{flex:none;opacity:.45}
 .sfield input{flex:1;border:0;background:transparent;padding:13px 0;font-size:.95rem;color:var(--ink)}
 .sfield input:focus{outline:none}
+.sfield:focus-within{border-color:var(--green-dk);outline:2px solid var(--green-dk);outline-offset:2px}
 .sortw{display:flex;align-items:center;gap:8px;font-size:.82rem;color:var(--mut);white-space:nowrap}
 .sortw select{border:1px solid var(--line);background:#fff;border-radius:10px;padding:11px 10px;font-size:.85rem;font-weight:650;color:var(--ink)}
 .cnt{max-width:1200px;margin:0 auto;padding:16px 20px 2px;color:var(--mut);font-size:.82rem}
@@ -87,14 +115,14 @@ h1 em{color:var(--sac);font-style:normal}
 .schip{position:absolute;top:12px;right:12px;background:var(--spanel);color:var(--ink);font-weight:800;font-size:.6rem;letter-spacing:.05em;padding:4px 8px;border-radius:99px}
 .cb{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
 .nm{font-size:.9rem;font-weight:700;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.4em}
-.catl{font-size:.68rem;color:var(--mut)}
+.catl{font-size:.75rem;color:var(--mut)}
 .pr{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;margin-top:2px}
 .pn{font-weight:900;font-size:1.28rem;letter-spacing:-.02em}
-.po{color:#a3adb8;text-decoration:line-through;font-size:.82rem}
+.po{color:var(--mut);text-decoration:line-through;font-size:.82rem}
 .sv{color:var(--green-dk);font-weight:800;font-size:.76rem}
 .sparkw{margin-top:auto;padding-top:9px;border-top:1px dashed #edf0f3}
 .sparkw svg{display:block;width:100%;height:26px}
-.sparkl{display:flex;justify-content:space-between;font-size:.6rem;color:#a3adb8;margin-top:3px}
+.sparkl{display:flex;justify-content:space-between;font-size:.6rem;color:var(--mut);margin-top:3px}
 .go{display:block;text-align:center;background:var(--dark);color:#fff;font-weight:800;font-size:.8rem;padding:10px;border-radius:10px;margin-top:9px}
 .empty{max-width:1200px;margin:0 auto;padding:40px 20px;text-align:center;color:var(--mut)}
 .sk{background:#fff;border:1px solid var(--line);border-radius:16px;height:340px;position:relative;overflow:hidden}
@@ -103,10 +131,6 @@ h1 em{color:var(--sac);font-style:normal}
 footer{border-top:1px solid var(--line);background:#fff;padding:22px 20px;color:var(--mut);font-size:.72rem;text-align:center;line-height:1.6}
 footer a{color:var(--green-dk);font-weight:700}
 @media(max-width:640px){
-  .navin{flex-wrap:wrap;gap:10px}
-  .tabs{order:3;flex:0 0 100%;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch}
-  .tab{white-space:nowrap;padding:7px 10px}
-  .tgtop{margin-left:auto;padding:9px 13px}
   .grid{grid-template-columns:repeat(2,1fr);gap:10px}
   .cb{padding:10px 11px 12px}.pn{font-size:1.08rem}
 }
@@ -121,32 +145,16 @@ footer a{color:var(--green-dk);font-weight:700}
 </script>
 </head>
 <body>
-<a class="skip" href="#grid">Saltar al contenido</a>
-<nav class="nav">
-  <div class="navin">
-    <a class="brand" href="/" aria-label="Radar Ofertas MX — inicio">
-      <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0b0f14"/><circle cx="32" cy="32" r="21" fill="none" stroke="#17c964" stroke-width="3" opacity=".45"/><circle cx="32" cy="32" r="12" fill="none" stroke="#17c964" stroke-width="3" opacity=".8"/><circle cx="32" cy="32" r="4.5" fill="#17c964"/></svg>
-      <span class="bt">RADAR<small>OFERTAS MX</small></span>
-    </a>
-    <div class="tabs" id="tabs">
-      <a class="tab" href="/">Inicio</a>
-      <a class="tab" href="/palacio/">Palacio</a>
-      <a class="tab" href="/amazon/">Amazon</a>
-      <a class="tab" href="/costco/">Costco</a>
-      <a class="tab" href="/mercadolibre/">MeLi</a>
-      <a class="tab" href="/coppel/">Coppel</a>
-      <a class="tab" href="/liverpool/">Liverpool</a>
-    </div>
-    <a class="tgtop" href="https://t.me/RadarOfertasMex" target="_blank" rel="noopener">✈ Unirme al Telegram</a>
-  </div>
-</nav>
+<a class="skip" href="#cnt">Saltar al contenido</a>
+<!--CAB--><nav class="nav cab" aria-label="Principal"><div class="navin"><a class="brand" href="/"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0b0f14"/><circle cx="32" cy="32" r="21" fill="none" stroke="#17c964" stroke-width="3" opacity=".45"/><circle cx="32" cy="32" r="12" fill="none" stroke="#17c964" stroke-width="3" opacity=".8"/><circle cx="32" cy="32" r="4.5" fill="#17c964"/></svg><span class="bt">RADAR <small>OFERTAS MX</small></span><span class="vh"> — inicio</span></a><div class="tabs"><a class="tab" href="/">Inicio</a><a class="tab" href="/ofertas/">Categorías</a><details class="tmenu"><summary class="tab">Tiendas<svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m1 3 4 4 4-4"/></svg></summary><div class="tpanel"><a href="/palacio/"><i style="background:#b08d2f"></i>Palacio de Hierro</a><a href="/amazon/"><i style="background:#e47911"></i>Amazon</a><a href="/costco/"><i style="background:#e11d2a"></i>Costco</a><a href="/mercadolibre/"><i style="background:#e6c800"></i>Mercado Libre</a><a href="/coppel/"><i style="background:#2b7cf0"></i>Coppel</a><a href="/liverpool/"><i style="background:#E10098"></i>Liverpool</a></div></details><a class="tab" href="/vuelos/">Vuelos</a></div><a class="tgtop" href="https://t.me/RadarOfertasMex" target="_blank" rel="noopener"><span class="cl">Unirme al&nbsp;</span>Telegram</a></div></nav><script>(function(){var n=document.querySelector('.cab'),d=n.querySelector('details'),r=document.documentElement;function m(){r.style.setProperty('--cab-h',n.offsetHeight+'px')}if(window.ResizeObserver)new ResizeObserver(m).observe(n);else m();document.addEventListener('click',function(e){if(d.open&&!d.contains(e.target))d.open=false});d.addEventListener('focusout',function(e){if(e.relatedTarget&&!d.contains(e.relatedTarget))d.open=false});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus()}})})();</script><!--/CAB-->
 <header class="hero">
   <div class="heroin">
     <span class="chip"><span class="sq"></span> RADAR ELEKTRA <span class="dotlive"></span></span>
     <h1>Ofertas de <em>Elektra</em> cazadas cada hora.</h1>
-    <div class="sub" id="sub">540 ofertas activas · actualizado 21/09/2026 23:13</div>
+    <div class="sub" id="sub">2,745 ofertas activas · actualizado 16/12/2026 09:04</div>
   </div>
 </header>
+<main>
 <div class="searchbox">
   <div class="searchin">
     <label class="sfield">
@@ -163,14 +171,15 @@ footer a{color:var(--green-dk);font-weight:700}
     </div>
   </div>
 </div>
-<div class="cnt" id="cnt"></div>
-<div class="grid" id="grid"><a class="card" href="/oferta/elektra/aire-acondicionado-lg-dualcool-inverter-vm122c9-1-tonelada-1300750549/"><span class="bpct">-75%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/31743394/12002774.jpg?v=639238880266800000" alt="Aire Acondicionado LG DUALCOOL Inverter VM122C9 1 Tonelada"></div><div class="cb"><div class="nm">Aire Acondicionado LG DUALCOOL Inverter VM122C9 1 Tonelada</div><div class="pr"><span class="pn2">$3,625</span><span class="po2">$14,499</span></div><div class="sv2">Ahorras $10,874</div></div></a><a class="card" href="/oferta/elektra/apple-ipad-8-generacion-32gb-wi-fi-plata-reacondicionado-1301967964/"><span class="bpct">-76%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/32541527/ab34a178-ec81-43a8-a47d-8c4a21e403eb.jpg?v=639252696938500000" alt="Apple iPad 8ª Generación 32GB Wi-Fi Plata Reacondicionado"></div><div class="cb"><div class="nm">Apple iPad 8ª Generación 32GB Wi-Fi Plata Reacondicionado</div><div class="pr"><span class="pn2">$2,599</span><span class="po2">$10,999</span></div><div class="sv2">Ahorras $8,400</div></div></a><a class="card" href="/oferta/elektra/horno-multifuncional-hkpro-20l-es65453-plateado-1301469528/"><span class="bpct">-80%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/26745658/10006522.jpg?v=639102227775200000" alt="Horno Multifuncional HKPRO 20L ES65453 Plateado"></div><div class="cb"><div class="nm">Horno Multifuncional HKPRO 20L ES65453 Plateado</div><div class="pr"><span class="pn2">$780</span><span class="po2">$3,899</span></div><div class="sv2">Ahorras $3,119</div></div></a><a class="card" href="/oferta/elektra/minisplit-inverter-hkpro-1t-frio-115-hkmssf1in-24-1300833367/"><span class="bpct">-66%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/20780205/12003491.jpg?v=639003063585330000" alt="Minisplit Inverter HKPRO 1T Frío 115 HKMSSF1IN-24"></div><div class="cb"><div class="nm">Minisplit Inverter HKPRO 1T Frío 115 HKMSSF1IN-24</div><div class="pr"><span class="pn2">$4,299</span><span class="po2">$12,599</span></div><div class="sv2">Ahorras $8,300</div></div></a><a class="card" href="/oferta/elektra/apple-ipad-9-generacion-64-gb-gris-espacial-reacondicionado-1302070302/"><span class="bpct">-65%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/32541773/om1p9gyKv9IijIq3j1Z7YJdmAnwJxcObTylYRhsPEBiz5uHUc_lhiCpDcfNpiFKhmCRv4CZ5GpD91Kgr5UWMjh8pr4RIeTZi3kAFIQInPh3cmnqqzdZmHMMe0yF55dPx8xe.jpg?v=639252698014930000" alt="Apple iPad 9ª Generación 64 GB Gris Espacial Reacondicionado"></div><div class="cb"><div class="nm">Apple iPad 9ª Generación 64 GB Gris Espacial Reacondicionado</div><div class="pr"><span class="pn2">$3,699</span><span class="po2">$10,599</span></div><div class="sv2">Ahorras $6,900</div></div></a><a class="card" href="/oferta/elektra/dolce-gabbana-devotion-100ml-edp-spray-dama-1300696563/"><span class="bpct">-73%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/28901002/imageff5242aa65a649438e6338f2dc67dbf6jpeg.jpg?v=639152753573370000" alt="Dolce &amp; Gabbana Devotion 100Ml Edp Spray - Dama"></div><div class="cb"><div class="nm">Dolce &amp; Gabbana Devotion 100Ml Edp Spray - Dama</div><div class="pr"><span class="pn2">$944</span><span class="po2">$3,449</span></div><div class="sv2">Ahorras $2,505</div></div></a><a class="card" href="/oferta/elektra/viewsonic-vs2725-2k-monitor-qhd-1440p-de-27-pulgadas-con-hdmi-1302157119/"><span class="bpct">-64%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/32573929/VS2725-2K.jpg?v=639252987681800000" alt="ViewSonic VS2725-2K Monitor QHD 1440p de 27 Pulgadas con HDMI, DisplayPort y frecuencia de actualización Variable"></div><div class="cb"><div class="nm">ViewSonic VS2725-2K Monitor QHD 1440p de 27 Pulgadas con HDMI, DisplayPort y frecuencia de actualización Variable</div><div class="pr"><span class="pn2">$3,369</span><span class="po2">$9,500</span></div><div class="sv2">Ahorras $6,131</div></div></a><a class="card" href="/oferta/elektra/minisplit-convencional-hkpro-1t-frio-110v-hkmssf1-24-1300612468/"><span class="bpct">-62%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/13083295/12003373.jpg?v=638829303874630000" alt="Minisplit Convencional HKPRO 1T Frío 110V HKMSSF1-24"></div><div class="cb"><div class="nm">Minisplit Convencional HKPRO 1T Frío 110V HKMSSF1-24</div><div class="pr"><span class="pn2">$4,299</span><span class="po2">$11,399</span></div><div class="sv2">Ahorras $7,100</div></div></a><a class="card" href="/oferta/elektra/motocicleta-italika-ft150-gts-gris-con-gps-1301851863/"><span class="bpct">-54%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/32774985/34007051.jpg?v=639256168300330000" alt="Motocicleta Italika FT150 GTS Gris con GPS"></div><div class="cb"><div class="nm">Motocicleta Italika FT150 GTS Gris con GPS</div><div class="pr"><span class="pn2">$21,999</span><span class="po2">$47,999</span></div><div class="sv2">Ahorras $26,000</div></div></a><a class="card" href="/oferta/elektra/reloj-invicta-specialty-29383-dorado-cuarzo-hombre-1302158412/"><span class="bpct">-67%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/32583444/886678348763.jpeg.jpg?v=639253042563630000" alt="Reloj Invicta Specialty 29383 Dorado Cuarzo Hombre"></div><div class="cb"><div class="nm">Reloj Invicta Specialty 29383 Dorado Cuarzo Hombre</div><div class="pr"><span class="pn2">$1,899</span><span class="po2">$5,698</span></div><div class="sv2">Ahorras $3,799</div></div></a><a class="card" href="/oferta/elektra/nintendo-switch-juego-gj-joe-operation-blackout-1302079485/"><span class="bpct">-77%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/31628575/ML-5986ML-5547.jpeg.jpg?v=639234480872370000" alt="Nintendo Switch Juego GJ Joe Operation Blackout"></div><div class="cb"><div class="nm">Nintendo Switch Juego GJ Joe Operation Blackout</div><div class="pr"><span class="pn2">$339</span><span class="po2">$1,499</span></div><div class="sv2">Ahorras $1,160</div></div></a><a class="card" href="/oferta/elektra/lavadora-de-2-tinas-hkpro-thk-sm16015-16kg-blanco-con-azul-1300000124/"><span class="bpct">-59%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/32504398/8001692.jpg?v=639251156107230000" alt="Lavadora de 2 Tinas HKPRO THK-SM16015 16Kg Blanco con Azul"></div><div class="cb"><div class="nm">Lavadora de 2 Tinas HKPRO THK-SM16015 16Kg Blanco con Azul</div><div class="pr"><span class="pn2">$5,299</span><span class="po2">$12,999</span></div><div class="sv2">Ahorras $7,700</div></div></a></div>
+<div class="cnt" id="cnt" aria-live="polite" tabindex="-1"></div>
+<div class="grid" id="grid"><a class="card" href="/oferta/elektra/aspiradora-robot-vacuum-omni-c20-1301809704/"><span class="bpct">-85%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/37234626/4003744.jpg?v=639308059642300000" alt=""></div><div class="cb"><div class="nm">Aspiradora Robot Vacuum Omni C20</div><div class="pr"><span class="pn2">$2,229</span><span class="po2">$14,999</span></div><div class="sv2">Ahorras $12,770</div></div></a><a class="card" href="/oferta/elektra/minisplit-inverter-panasonic-220v-2-ton-frio-calor-cs-pe24ukv-6-1300629710/"><span class="bpct">-76%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/37234153/12002226.jpg?v=639308057359100000" alt=""></div><div class="cb"><div class="nm">Minisplit Inverter Panasonic 220V 2 Ton Frío-Calor CS-PE24UKV-6</div><div class="pr"><span class="pn2">$7,332</span><span class="po2">$30,549</span></div><div class="sv2">Ahorras $23,217</div></div></a><a class="card" href="/oferta/elektra/triciclo-infantil-tipo-carriola-con-baston-ajustable-luz-y-sonido-rosa-1300824101/"><span class="bpct">-82%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/38262722/0742729123959-d1.jpg?v=639323577146700000" alt=""></div><div class="cb"><div class="nm">Triciclo Infantil Tipo Carriola con Bastón Ajustable Luz y Sonido-Rosa</div><div class="pr"><span class="pn2">$2,559</span><span class="po2">$13,939</span></div><div class="sv2">Ahorras $11,380</div></div></a><a class="card" href="/oferta/elektra/sistema-de-audio-sony-mhc-v43d-1300000712/"><span class="bpct">-80%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/36679673/2005160.jpg?v=639301246021900000" alt=""></div><div class="cb"><div class="nm">Sistema de Audio Sony MHC-V43D</div><div class="pr"><span class="pn2">$3,280</span><span class="po2">$16,399</span></div><div class="sv2">Ahorras $13,119</div></div></a><a class="card" href="/oferta/elektra/minisplit-inverter-panasonic-220v-1-5-ton-frio-calor-cs-pe18ukv-6-1300629725/"><span class="bpct">-76%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/37094151/12002216.jpg?v=639306425681300000" alt=""></div><div class="cb"><div class="nm">Minisplit Inverter Panasonic 220V 1.5 Ton Frío-Calor CS-PE18UKV-6</div><div class="pr"><span class="pn2">$6,285</span><span class="po2">$26,189</span></div><div class="sv2">Ahorras $19,904</div></div></a><a class="card" href="/oferta/elektra/minisplit-samsung-2t-frio-220v-ar24bvfamwk-ax-1300612103/"><span class="bpct">-75%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/37230898/12003204.jpg?v=639308041308470000" alt=""></div><div class="cb"><div class="nm">Minisplit Samsung 2T Frío 220V AR24BVFAMWK/AX</div><div class="pr"><span class="pn2">$7,300</span><span class="po2">$29,199</span></div><div class="sv2">Ahorras $21,899</div></div></a><a class="card" href="/oferta/elektra/minisplit-samsung-1-5t-frio-calor-220v-ar18bshcmwk-ax-1300612106/"><span class="bpct">-76%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/31339370/12003207.jpg?v=639222459785030000" alt=""></div><div class="cb"><div class="nm">Minisplit Samsung 1.5T Frío-Calor 220V AR18BSHCMWK/AX</div><div class="pr"><span class="pn2">$5,784</span><span class="po2">$24,099</span></div><div class="sv2">Ahorras $18,315</div></div></a><a class="card" href="/oferta/elektra/minisplit-samsung-1-5t-frio-calor-220v-ar18bseamwk-ax-1300612107/"><span class="bpct">-75%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/37093989/12003193.jpg?v=639306425129830000" alt=""></div><div class="cb"><div class="nm">Minisplit Samsung 1.5T Frío-Calor 220V AR18BSEAMWK/AX</div><div class="pr"><span class="pn2">$6,925</span><span class="po2">$27,699</span></div><div class="sv2">Ahorras $20,774</div></div></a><a class="card" href="/oferta/elektra/minisplit-frikko-1-5t-frio-calor-220v-182hi16-1300611537/"><span class="bpct">-76%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/31339206/12001994.jpg?v=639222459082300000" alt=""></div><div class="cb"><div class="nm">Minisplit Frikko 1.5T Frío-Calor 220V 182HI16</div><div class="pr"><span class="pn2">$5,040</span><span class="po2">$20,999</span></div><div class="sv2">Ahorras $15,959</div></div></a><a class="card" href="/oferta/elektra/minisplit-panasonic-1-5t-frio-220v-cs-ys18ukv-6-1300629721/"><span class="bpct">-76%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/28796444/12002221.jpg?v=639149144594930000" alt=""></div><div class="cb"><div class="nm">Minisplit Panasonic 1.5T Frío 220V CS-YS18UKV-6</div><div class="pr"><span class="pn2">$4,975</span><span class="po2">$20,729</span></div><div class="sv2">Ahorras $15,754</div></div></a><a class="card" href="/oferta/elektra/congelador-vertical-hkpro-hkhup24-011-11-pies-cubicos-plateado-1300828348/"><span class="bpct">-80%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/37232616/7004697.jpg?v=639308050113970000" alt=""></div><div class="cb"><div class="nm">Congelador Vertical HKPRO HKHUP24-011 11 Pies Cúbicos Plateado</div><div class="pr"><span class="pn2">$2,400</span><span class="po2">$11,999</span></div><div class="sv2">Ahorras $9,599</div></div></a><a class="card" href="/oferta/elektra/fabrica-de-hielo-hkpro-45-kg-1300612286/"><span class="bpct">-80%</span><div class="imgb"><img loading="lazy" width="200" height="200" src="https://elektra.vteximg.com.br/arquivos/ids/29126673/7004633.jpg?v=639154961294400000" alt=""></div><div class="cb"><div class="nm">Fabrica de Hielo HKPRO 45 Kg</div><div class="pr"><span class="pn2">$2,400</span><span class="po2">$11,999</span></div><div class="sv2">Ahorras $9,599</div></div></a></div>
 <button class="masbtn" id="masbtn" hidden type="button">Ver más ofertas</button>
 <div class="empty" id="empty" style="display:none"></div>
+</main>
 <footer>
   Radar Ofertas MX no es una tienda ni está afiliada oficialmente a las marcas referidas. Verifica siempre el precio final en el sitio oficial antes de comprar.<br>
   <a href="https://t.me/RadarOfertasMex" target="_blank" rel="noopener">Únete al Telegram</a> · actualizado automáticamente cada hora.<br>
-  <a href="/como-funciona/">Cómo funciona</a> · <a href="/privacidad/">Privacidad</a> · <a href="/terminos/">Términos</a> · <a href="https://t.me/RadarOfertasMex" target="_blank" rel="noopener">Reportar una oferta</a>
+  <a href="/acerca/">Quiénes somos</a> · <a href="/como-funciona/">Cómo funciona</a> · <a href="/privacidad/">Privacidad</a> · <a href="/terminos/">Términos</a> · <a href="https://t.me/RadarOfertasMex" target="_blank" rel="noopener">Reportar una oferta</a>
 </footer>
 <link rel="stylesheet" href="/assets/secciones.css">
 <script src="/assets/busqueda.js"></script>
@@ -186,12 +195,15 @@ var OFERTA_STORE='elektra';
 /* URL del micrositio de la oferta. Misma regla que micrositios.slugify()
    en Python: si cambia alla, cambia aqui (los links quedarian en 404). */
 function ofertaSlug(s){s=String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');s=s.replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');if(s.length>70){s=s.slice(0,70);var i=s.lastIndexOf('-');if(i>=0)s=s.slice(0,i);}return s||'oferta';}
-function ofertaUrl(d,store){return '/oferta/'+(store||d._store||OFERTA_STORE)+'/'+ofertaSlug(d.name)+'-'+d.id+'/';}
+/* Ruta estable por ID: si el feed trae d.page (donde la ficha YA esta
+   publicada) manda esa; el nombre solo se usa cuando no viene. */
+function ofertaUrl(d,store){ if(d&&typeof d.page==='string'&&/^\/oferta\/[a-z]+\/[A-Za-z0-9][A-Za-z0-9_\-]*\/$/.test(d.page)) return d.page;
+  return '/oferta/'+(store||d._store||OFERTA_STORE)+'/'+ofertaSlug(d.name)+'-'+d.id+'/';}
 function cardHtml(d){
   return '<a class="card" href="'+esc(ofertaUrl(d))+'">'+
     '<span class="bpct">-'+Math.round(d.pct||0)+'%</span>'+
     '<span class="schip">ELEKTRA</span>'+
-    '<div class="imgb">'+(safeUrl(d.img)?'<img loading="lazy" src="'+esc(safeUrl(d.img))+'" alt="'+esc(d.name)+'">':'')+'</div>'+
+    '<div class="imgb">'+(safeUrl(d.img)?'<img loading="lazy" src="'+esc(safeUrl(d.img))+'" alt="">':'')+'</div>'+
     '<div class="cb">'+
     '<div class="nm">'+esc(d.name)+'</div>'+
     '<div class="catl">'+esc(d.category)+'</div>'+
@@ -218,8 +230,6 @@ function render(){
 document.getElementById('q').addEventListener('input',function(e){q=e.target.value.trim();MOSTRAR=PAGINA;render();});
 document.getElementById('sort').addEventListener('change',function(e){sort=e.target.value;render();});
 document.getElementById('masbtn').addEventListener('click',function(){MOSTRAR+=PAGINA;render();});
-// marca la pestaña activa según la URL
-(function(){var p=location.pathname.replace(/index\.html$/,'');var ts=document.querySelectorAll('#tabs a.tab');for(var i=0;i<ts.length;i++){var h=ts[i].getAttribute('href');if(h===p||(h!=='/'&&p.indexOf(h)===0)){ts[i].className+=' on';}}})();
 fetch('deals.json?_='+Date.now(),{cache:'no-store'}).then(function(r){return r.json();}).then(function(d){
   ALL=(d&&d.deals)||[];
   if(window.RadarBusqueda)ALL.forEach(function(x){x._tokens=RadarBusqueda.tokensDe(x,OFERTA_STORE);});

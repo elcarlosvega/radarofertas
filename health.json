@@ -1,11 +1,11 @@
 {
  "stores": {
   "costco": {
-   "last_attempt": 1797473087.5942743,
+   "last_attempt": 1797483893.3486142,
    "last_complete_sweep": 1797473087.5942743,
-   "items": 960,
-   "status": "ok",
-   "reason": "",
+   "items": 0,
+   "status": "degraded",
+   "reason": "pagina 0 inaccesible: fetch fallo tras 3 intentos: URLError(TimeoutError('timed out'))",
    "host": "pc",
    "micro_pages": 2
   },
@@ -72,5 +72,5 @@
    "host": "pc"
   }
  },
- "updated_at": 1797473710.3224518
+ "updated_at": 1797483955.3151968
 }

@@ -54,10 +54,10 @@
    "micro_pages": 51
   },
   "elektra": {
-   "last_attempt": 1797473042.5889585,
-   "items": 3162,
-   "status": "ok",
-   "reason": "",
+   "last_attempt": 1797487442.2529228,
+   "items": 0,
+   "status": "down",
+   "reason": "<urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiemp",
    "host": "pc",
    "last_complete_sweep": 1797473042.5889585,
    "micro_pages": 250
@@ -72,5 +72,5 @@
    "host": "pc"
   }
  },
- "updated_at": 1797487477.0828445
+ "updated_at": 1797487482.8288019
 }

@@ -1,13 +1,13 @@
 {
  "stores": {
   "costco": {
-   "last_attempt": 1797483893.3486142,
-   "last_complete_sweep": 1797473087.5942743,
-   "items": 0,
-   "status": "degraded",
-   "reason": "pagina 0 inaccesible: fetch fallo tras 3 intentos: URLError(TimeoutError('timed out'))",
+   "last_attempt": 1797487581.0352328,
+   "last_complete_sweep": 1797487581.0352328,
+   "items": 961,
+   "status": "ok",
+   "reason": "",
    "host": "pc",
-   "micro_pages": 2
+   "micro_pages": 87
   },
   "palacio": {
    "last_attempt": 1797487554.2314782,
@@ -72,5 +72,5 @@
    "host": "pc"
   }
  },
- "updated_at": 1797487583.5758326
+ "updated_at": 1797487596.2381918
 }

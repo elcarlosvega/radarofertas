@@ -1,6 +1,6 @@
 {
- "generated_at": 1797606289.529822,
- "generated_at_str": "18/12/2026 09:04",
+ "generated_at": 1797609908.2754455,
+ "generated_at_str": "18/12/2026 10:05",
  "thresholds": {
   "min_pct": 25.0,
   "min_amount": 1500.0
@@ -4832,6 +4832,42 @@
    "h_min": 2999.25,
    "h_ayer": 2999.25,
    "h_min7": 2999.25
+  },
+  {
+   "id": "526379",
+   "name": "Coaguchek XS Tiras Reactivas 24 Pruebas",
+   "url": "https://www.costco.com.mx/Salud-y-Belleza/Medicamentos/Diabetes/Coaguchek-XS-Tiras-Reactivas-24-Pruebas/p/526379",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h38/hc7/11030404759582.jpg",
+   "category": "Salud y Belleza",
+   "price_old": 3775.0,
+   "price_new": 2831.25,
+   "pct": 25.0,
+   "amount": 943.75,
+   "starts": "2026-12-18T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797609908.2754455,
+   "h_dias": 1,
+   "h_min": 2831.25
+  },
+  {
+   "id": "705281",
+   "name": "All Saints SAS.05016.0001.54 Lentes de Sol",
+   "url": "https://www.costco.com.mx/Optica/Optica/Lentes-de-Sol/All-Saints-SAS05016000154-Lentes-de-Sol/p/705281",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h38/h88/520097145487390.jpg",
+   "category": "Optica",
+   "price_old": 3499.0,
+   "price_new": 2624.25,
+   "pct": 25.0,
+   "amount": 874.75,
+   "starts": "2026-12-05T06:00:00.000Z",
+   "ends": "2026-12-25T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1796457916.9673562,
+   "h_dias": 18,
+   "h_min": 2624.25,
+   "h_ayer": 2624.25,
+   "h_min7": 2624.25
   },
   {
    "id": "699844",
@@ -14708,6 +14744,25 @@
    "h_min7": 10999.0
   },
   {
+   "id": "542536",
+   "name": "Behringer, Batería Digital",
+   "url": "https://www.costco.com.mx/Electronicos/Instrumentos-Musicales/Instrumentos-de-Percusion/Behringer-Bateria-Digital/p/542536",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h10/hda/11023286337566.jpg",
+   "category": "Electronicos",
+   "price_old": 12999.0,
+   "price_new": 10999.0,
+   "pct": 15.4,
+   "amount": 2000.0,
+   "starts": "2026-12-07T06:00:00.000Z",
+   "ends": "2027-01-01T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1796630726.303228,
+   "h_dias": 34,
+   "h_min": 10499.0,
+   "h_ayer": 10999.0,
+   "h_min7": 10999.0
+  },
+  {
    "id": "526913",
    "name": "Sealy, Rockville, Colchón Individual",
    "url": "https://www.costco.com.mx/c/Sealy-Rockville-Colchon-Individual/p/526913",
@@ -15499,25 +15554,6 @@
    "h_min": 14999.0,
    "h_ayer": 15499.0,
    "h_min7": 15499.0
-  },
-  {
-   "id": "702806",
-   "name": "Samsung Galaxy A57 256GB Azul Oscuro",
-   "url": "https://www.costco.com.mx/Electronicos/Celulares-y-Smart-Watch/Celulares/Samsung-Galaxy-A57-256GB-Azul-Oscuro/p/702806",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h3b/hf3/453817268830238.jpg",
-   "category": "Electronicos",
-   "price_old": 10799.0,
-   "price_new": 9299.0,
-   "pct": 13.9,
-   "amount": 1500.0,
-   "starts": "2026-12-14T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1797541521.8098311,
-   "h_dias": 59,
-   "h_min": 7499.0,
-   "h_ayer": 9299.0,
-   "h_min7": 9299.0
   },
   {
    "id": "693645",

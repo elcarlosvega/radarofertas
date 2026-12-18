@@ -1,6 +1,6 @@
 {
- "generated_at": 1797555843.4827194,
- "generated_at_str": "17/12/2026 19:04",
+ "generated_at": 1797559444.8349452,
+ "generated_at_str": "17/12/2026 20:04",
  "origins": [
   "MEX",
   "GDL",
@@ -48,26 +48,6 @@
    "link": "https://www.aviasales.com/search/MEX1601CUN1?t=VB18000802201800091800000133TLCCUN_80116e7d22ee84a6b48b74af6f8c2491_4753&search_date=17122026&expected_price_uuid=01a28648-4100-8030-6452-d28074f443a8&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=wQHOrEQYvjk9bZfHdgS-Ew&expected_price_source=share&expected_price_currency=mxn&expected_price=1135",
    "title": "Flight deals from Mexico City to Cancun",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270116-80116e7d/"
-  },
-  {
-   "id": "0286a7538a39138e53a8f53512bdf3c2",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "LAP",
-   "destination_name": "La Paz",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
-   "logo_tipo": "",
-   "price": 1135.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-19T15:22:00-06:00",
-   "return_at": "",
-   "duration": 137,
-   "link": "https://www.aviasales.com/search/MEX1901LAP1?t=Y418003721201800376740000137NLULAP_0286a7538a39138e53a8f53512bdf3c2_4753&search_date=17122026&expected_price_uuid=01a28575-b2dd-8040-6541-298bace35860&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CeQLGjtxb9mXwudvYeeM6Q&expected_price_source=share&expected_price_currency=mxn&expected_price=1135",
-   "title": "Flight deals from Mexico City to La Paz",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-paz-20270119-0286a753/"
   },
   {
    "id": "5eafadc4dbac52b6d6da55d4c5d74310",
@@ -150,6 +130,26 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-punta-cana-20270120-bf107968/"
   },
   {
+   "id": "019ef7053f546597378fa7bcf1fd1b2a",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "BUE",
+   "destination_name": "Buenos Aires",
+   "airline": "DM",
+   "airline_title": "Arajet",
+   "logo": "https://pics.avs.io/600/232/DM.png",
+   "logo_tipo": "lockup",
+   "price": 6328.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-25T17:05:00-06:00",
+   "return_at": "",
+   "duration": 807,
+   "link": "https://www.aviasales.com/search/MEX2512BUE1?t=DM17982183001798277520000807NLUPUJEZE_019ef7053f546597378fa7bcf1fd1b2a_26512&search_date=18122026&expected_price_uuid=01a286a3-0825-8040-6cce-1941ab475c0e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MaTrRyDc-Kxt9owy50MOTQ&expected_price_source=share&expected_price_currency=mxn&expected_price=6328",
+   "title": "Flight deals from Mexico City to Buenos Aires",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-buenos-aires-20261225-019ef705/"
+  },
+  {
    "id": "9f9f16236b6479a8f9575033d1944b66",
    "kind": "flight",
    "origin": "MEX",
@@ -180,12 +180,12 @@
    "airline_title": "Aeromexico",
    "logo": "https://pics.avs.io/600/106/AM.png",
    "logo_tipo": "",
-   "price": 10527.0,
+   "price": 10514.0,
    "currency": "MXN",
    "departure_at": "2026-12-24T21:45:00-06:00",
    "return_at": "",
    "duration": 1065,
-   "link": "https://www.aviasales.com/search/MEX2412TYO1?t=AM17981487001798266600001065MEXNRT_42841d6f4bdba3fe81b9fd4a6e616080_44050&search_date=18122026&expected_price_uuid=01a2867d-90a1-8040-a225-ef9702fe79ba&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=Gn9gwIFHaNltnylTu5aW8w&expected_price_source=share&expected_price_currency=mxn&expected_price=10527",
+   "link": "https://www.aviasales.com/search/MEX2412TYO1?t=AM17981487001798266600001065MEXNRT_42841d6f4bdba3fe81b9fd4a6e616080_44050&search_date=18122026&expected_price_uuid=01a286ac-7fe3-8040-6003-58c4ce7bb91e&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=Gn9gwIFHaNltnylTu5aW8w&expected_price_source=share&expected_price_currency=mxn&expected_price=10514",
    "title": "Flight deals from Mexico City to Tokyo",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tokio-20261224-42841d6f/"
   },

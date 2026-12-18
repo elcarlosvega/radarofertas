@@ -1,28 +1,11 @@
 {
- "generated_at": 1797581041.50672,
- "generated_at_str": "18/12/2026 02:04",
+ "generated_at": 1797584641.4305437,
+ "generated_at_str": "18/12/2026 03:04",
  "thresholds": {
   "min_pct": 40.0,
   "min_amount": 300.0
  },
  "deals": [
-  {
-   "id": "1301809704",
-   "name": "Aspiradora Robot Vacuum Omni C20",
-   "url": "https://www.elektra.mx/aspiradora-robot-vacuum-omni-c20-4003744/p",
-   "img": "https://elektra.vteximg.com.br/arquivos/ids/37234626/4003744.jpg?v=639308059642300000",
-   "category": "Línea blanca",
-   "price_old": 14999.0,
-   "price_new": 2229.0,
-   "pct": 85.1,
-   "amount": 12770.0,
-   "ends": "",
-   "first_seen": 1797397442.4706216,
-   "in_stock": true,
-   "h_dias": 4,
-   "h_min": 2229.0,
-   "h_ayer": 2229.0
-  },
   {
    "id": "1300629710",
    "name": "Minisplit Inverter Panasonic 220V 2 Ton Frío-Calor CS-PE24UKV-6",
@@ -554,6 +537,23 @@
    "h_ayer": 499.0
   },
   {
+   "id": "1300712395",
+   "name": "Minisplit Mabe 1.5T Frío 220V MMI18CDBWCA6M8",
+   "url": "https://www.elektra.mx/minisplit-inverter-mabe-220v-1-5-ton-frio-mmi18cdbwca6m8-12002478-1300712395/p",
+   "img": "https://elektra.vteximg.com.br/arquivos/ids/29126466/12002478.jpg?v=639154960422070000",
+   "category": "Línea blanca",
+   "price_old": 17999.0,
+   "price_new": 4500.0,
+   "pct": 75.0,
+   "amount": 13499.0,
+   "ends": "",
+   "first_seen": 1797397442.4706216,
+   "in_stock": true,
+   "h_dias": 4,
+   "h_min": 4500.0,
+   "h_ayer": 4500.0
+  },
+  {
    "id": "1300712373",
    "name": "Minisplit Convencional Mirage 230V 2 Ton Frío SETCLF261T",
    "url": "https://www.elektra.mx/minisplit-convencional-mirage-230v-2-ton-frio-setclf261t-12003273-1300712373/p",
@@ -570,23 +570,6 @@
    "h_min": 4500.0,
    "h_ayer": 4500.0,
    "h_min7": 4500.0
-  },
-  {
-   "id": "1300712395",
-   "name": "Minisplit Mabe 1.5T Frío 220V MMI18CDBWCA6M8",
-   "url": "https://www.elektra.mx/minisplit-inverter-mabe-220v-1-5-ton-frio-mmi18cdbwca6m8-12002478-1300712395/p",
-   "img": "https://elektra.vteximg.com.br/arquivos/ids/29126466/12002478.jpg?v=639154960422070000",
-   "category": "Línea blanca",
-   "price_old": 17999.0,
-   "price_new": 4500.0,
-   "pct": 75.0,
-   "amount": 13499.0,
-   "ends": "",
-   "first_seen": 1797397442.4706216,
-   "in_stock": true,
-   "h_dias": 4,
-   "h_min": 4500.0,
-   "h_ayer": 4500.0
   },
   {
    "id": "1300612097",
@@ -2368,6 +2351,22 @@
    "h_dias": 4,
    "h_min": 1097.0,
    "h_ayer": 1097.0
+  },
+  {
+   "id": "1300124141",
+   "name": "Maquina Helado Suave Yogurt Nieve Comercial 3 Sabores",
+   "url": "https://www.elektra.mx/maquina-helado-suave-yogurt-nieve-comercial-3-sabores-1300124141/p",
+   "img": "https://elektra.vteximg.com.br/arquivos/ids/21381079/imagea5505a7dbfbc4bd5b1809ce84b4f48e3jpeg.jpg?v=639023820550270000",
+   "category": "Línea blanca",
+   "price_old": 55999.0,
+   "price_new": 22689.0,
+   "pct": 59.5,
+   "amount": 33310.0,
+   "ends": "",
+   "first_seen": 1797584641.4305437,
+   "in_stock": true,
+   "h_dias": 1,
+   "h_min": 22689.0
   },
   {
    "id": "1300023455",
@@ -5925,6 +5924,23 @@
    "h_ayer": 11499.0
   },
   {
+   "id": "1300612327",
+   "name": "Parrilla de Mesa a Gas LP HKPRO HK-PG4Q Negra",
+   "url": "https://www.elektra.mx/parrilla-de-mesa-a-gas-lp-hkpro-hk-pg4q-negra-6003733-1300612327/p",
+   "img": "https://elektra.vteximg.com.br/arquivos/ids/19633796/6003733.jpg?v=638981417145330000",
+   "category": "Línea blanca",
+   "price_old": 4699.0,
+   "price_new": 1410.0,
+   "pct": 70.0,
+   "amount": 3289.0,
+   "ends": "",
+   "first_seen": 1797584641.4305437,
+   "in_stock": true,
+   "h_dias": 30,
+   "h_min": 1410.0,
+   "h_min7": 1410.0
+  },
+  {
    "id": "1300415060",
    "name": "Montable Moto Electrica Little Monkey Azul 6v Luces Musica Usb",
    "url": "https://www.elektra.mx/montable-moto-electrica-little-monkey-azul-6v-luces-musica-usb-1300415060/p",
@@ -8489,24 +8505,6 @@
    "h_ayer": 2039.0
   },
   {
-   "id": "1302091639",
-   "name": "Aire Acondicionado Minisplit LG ON/OFF 11900 BTU/h Frío (Voltaje 115V / 60HZ)",
-   "url": "https://www.elektra.mx/aire-acondicionado-minisplit-lg-onoff-11900-btuh-frio-voltaje-115v-60hz-1302091639/p",
-   "img": "https://elektra.vteximg.com.br/arquivos/ids/31765415/e338eb2e.jpeg.jpg?v=639239206951870000",
-   "category": "Línea blanca",
-   "price_old": 12999.0,
-   "price_new": 5199.0,
-   "pct": 60.0,
-   "amount": 7800.0,
-   "ends": "",
-   "first_seen": 1797397442.4706216,
-   "in_stock": true,
-   "h_dias": 22,
-   "h_min": 5199.0,
-   "h_ayer": 5199.0,
-   "h_min7": 5199.0
-  },
-  {
    "id": "1302054810",
    "name": "Antecomedor Oslo 4 personas Café",
    "url": "https://www.elektra.mx/antecomedor-oslo-4-personas-cafe-16001481/p",
@@ -8709,23 +8707,6 @@
    "h_dias": 3,
    "h_min": 6359.0,
    "h_ayer": 6359.0
-  },
-  {
-   "id": "1302091701",
-   "name": "LG Smart Inverter AC Minisplit 1.5 Ton Frío y Calor (Voltaje 230V / 60HZ)",
-   "url": "https://www.elektra.mx/lg-smart-inverter-ac-minisplit-15-ton-frio-y-calor-voltaje-230v-60hz-1302091701/p",
-   "img": "https://elektra.vteximg.com.br/arquivos/ids/31765869/b0d91d25.jpeg.jpg?v=639239208344000000",
-   "category": "Línea blanca",
-   "price_old": 21999.0,
-   "price_new": 9500.0,
-   "pct": 56.8,
-   "amount": 12499.0,
-   "ends": "",
-   "first_seen": 1797397442.4706216,
-   "in_stock": true,
-   "h_dias": 4,
-   "h_min": 9500.0,
-   "h_ayer": 9500.0
   },
   {
    "id": "1300892539",
@@ -18504,23 +18485,6 @@
    "h_ayer": 1799.0
   },
   {
-   "id": "1300835549",
-   "name": "Parrilla empotrable de 6 quemadores DIAMOND GLASS",
-   "url": "https://www.elektra.mx/parrilla-empotrable-de-6-quemadores-diamond-glass-1300835549/p",
-   "img": "https://elektra.vteximg.com.br/arquivos/ids/33597275/7503032155500-DG-00.jpg?v=639264466799370000",
-   "category": "Línea blanca",
-   "price_old": 10799.0,
-   "price_new": 4899.0,
-   "pct": 54.6,
-   "amount": 5900.0,
-   "ends": "",
-   "first_seen": 1797397442.4706216,
-   "in_stock": true,
-   "h_dias": 4,
-   "h_min": 4899.0,
-   "h_ayer": 4899.0
-  },
-  {
    "id": "1300672976",
    "name": "360º White 100 ml Edt Spray de Perry Ellis",
    "url": "https://www.elektra.mx/360-white-100-ml-edt-spray-de-perry-ellis-1300672976/p",
@@ -19137,23 +19101,6 @@
    "h_dias": 3,
    "h_min": 533.0,
    "h_ayer": 533.0
-  },
-  {
-   "id": "1300928190",
-   "name": "Microcampana Whirlpool WMML5530RZ de 76 cm (30\") Capacidad 1.1 p³ Acero Inox",
-   "url": "https://www.elektra.mx/microcampana-whirlpool-wmml5530rz-de-76-cm-30-capacidad-11-p-acero-inox-1300928190/p",
-   "img": "https://elektra.vteximg.com.br/arquivos/ids/33597947/4ec678_4b015be81ac746678335aa2877211806~mv2jpeg.jpg?v=639264470489070000",
-   "category": "Línea blanca",
-   "price_old": 22499.0,
-   "price_new": 11139.0,
-   "pct": 50.5,
-   "amount": 11360.0,
-   "ends": "",
-   "first_seen": 1797397442.4706216,
-   "in_stock": true,
-   "h_dias": 4,
-   "h_min": 11139.0,
-   "h_ayer": 11139.0
   },
   {
    "id": "1300916469",
@@ -20352,23 +20299,6 @@
    "h_dias": 4,
    "h_min": 3989.0,
    "h_ayer": 3989.0
-  },
-  {
-   "id": "1302054813",
-   "name": "Lavadora Mabe SemiAutomática 11kg 127V LMDX1123HBAB0 Tecnologia Safe&Clean",
-   "url": "https://www.elektra.mx/lavadora-semi-automatica-11-kg-blanca-mabe-lmdx1123hbab0-1302054813/p",
-   "img": "https://elektra.vteximg.com.br/arquivos/ids/32298880/1200Wx1200H-A-Mabe-Lavadora-11Kg-Blanco-LMDX1123HBAB0-Frente.jpeg.jpg?v=639246572040000000",
-   "category": "Línea blanca",
-   "price_old": 5689.0,
-   "price_new": 2430.0,
-   "pct": 57.3,
-   "amount": 3259.0,
-   "ends": "",
-   "first_seen": 1797397442.4706216,
-   "in_stock": true,
-   "h_dias": 4,
-   "h_min": 2430.0,
-   "h_ayer": 2430.0
   },
   {
    "id": "1300928094",
@@ -23513,6 +23443,22 @@
    "h_min7": 6499.0
   },
   {
+   "id": "1301869436",
+   "name": "Refrigerador LG 17 Pies Bottom Mout GB45SPP Gris",
+   "url": "https://www.elektra.mx/refrigerador-lg-17-pies-top-mout-gb45spp-gris-7005093/p",
+   "img": "https://elektra.vteximg.com.br/arquivos/ids/37234712/7005093.jpg?v=639308060086570000",
+   "category": "Línea blanca",
+   "price_old": 31999.0,
+   "price_new": 16999.0,
+   "pct": 46.9,
+   "amount": 15000.0,
+   "ends": "",
+   "first_seen": 1797584641.4305437,
+   "in_stock": true,
+   "h_dias": 1,
+   "h_min": 16999.0
+  },
+  {
    "id": "1302601677",
    "name": "Lavadora Automática Mabe LMA72215WDAB0 22kg Negra",
    "url": "https://www.elektra.mx/lavadora-automatica-mabe-lma72215wdab0-22kg-negra-8004200/p",
@@ -24271,24 +24217,6 @@
    "h_dias": 4,
    "h_min": 1039.0,
    "h_ayer": 1039.0
-  },
-  {
-   "id": "1301289122",
-   "name": "Refrigerador Whirlpool 14 pies Top Mount WT1433V",
-   "url": "https://www.elektra.mx/refrigerador-whirlpool-14-pies-top-mount-wt1433v-7005035/p",
-   "img": "https://elektra.vteximg.com.br/arquivos/ids/37234362/7005035.jpg?v=639308058261330000",
-   "category": "Línea blanca",
-   "price_old": 17699.0,
-   "price_new": 8999.0,
-   "pct": 49.2,
-   "amount": 8700.0,
-   "ends": "",
-   "first_seen": 1797397442.4706216,
-   "in_stock": true,
-   "h_dias": 37,
-   "h_min": 8999.0,
-   "h_ayer": 8999.0,
-   "h_min7": 8999.0
   },
   {
    "id": "1300440493",
@@ -25153,6 +25081,22 @@
    "h_dias": 3,
    "h_min": 506.0,
    "h_ayer": 506.0
+  },
+  {
+   "id": "1302825396",
+   "name": "Lasko DUO Comfort Ventilador de Torre y Calefactor Eléctrico 2 en 1 de 42 pulgadas con Control Remoto",
+   "url": "https://www.elektra.mx/lasko-duo-comfort-ventilador-de-torre-y-calefactor-electrico-2-en-1-de-42-pulgadas-con-control-remoto-1302825396/p",
+   "img": "https://elektra.vteximg.com.br/arquivos/ids/38622008/LaskoDUO.jpg?v=639330770521500000",
+   "category": "Línea blanca",
+   "price_old": 8999.0,
+   "price_new": 4299.0,
+   "pct": 52.2,
+   "amount": 4700.0,
+   "ends": "",
+   "first_seen": 1797584641.4305437,
+   "in_stock": true,
+   "h_dias": 1,
+   "h_min": 4299.0
   },
   {
    "id": "1301159464",
@@ -29411,6 +29355,24 @@
    "h_ayer": 1399.0
   },
   {
+   "id": "1301948350",
+   "name": "Horno de Microondas Koblenz MWKM-07IRA 0.7 Pies Cúbicos Silver",
+   "url": "https://www.elektra.mx/horno-de-microondas-koblenz-mwkm-07ira-0-7-pies-cubicos-silver-11002632/p",
+   "img": "https://elektra.vteximg.com.br/arquivos/ids/36579144/11002632.jpg?v=639300326750770000",
+   "category": "Línea blanca",
+   "price_old": 2999.0,
+   "price_new": 1299.0,
+   "pct": 56.7,
+   "amount": 1700.0,
+   "ends": "",
+   "first_seen": 1797397442.4706216,
+   "in_stock": true,
+   "h_dias": 37,
+   "h_min": 1299.0,
+   "h_ayer": 1399.0,
+   "h_min7": 1299.0
+  },
+  {
    "id": "1301470878",
    "name": "Chefman Multicooker 10L Freidora Digital Asador Deshidratador y Horno de Convección",
    "url": "https://www.elektra.mx/chefman-multicooker-10l-freidora-digital-asador-deshidratador-y-horno-de-conveccion-1301470878/p",
@@ -29891,23 +29853,6 @@
    "h_ayer": 523.0
   },
   {
-   "id": "1302094963",
-   "name": "Congelador MABE CHM9PPL0 9 Pies Cúbicos Blanco",
-   "url": "https://www.elektra.mx/congelador-mabe-chm9ppl0 9-pies-cubicos-blanco-7005110/p",
-   "img": "https://elektra.vteximg.com.br/arquivos/ids/37235154/7005110.jpg?v=639308062168100000",
-   "category": "Línea blanca",
-   "price_old": 11999.0,
-   "price_new": 6199.0,
-   "pct": 48.3,
-   "amount": 5800.0,
-   "ends": "",
-   "first_seen": 1797397442.4706216,
-   "in_stock": true,
-   "h_dias": 4,
-   "h_min": 6199.0,
-   "h_ayer": 6199.0
-  },
-  {
    "id": "1300660821",
    "name": "Set de 2 Mesas Laterales Luck Turquesa",
    "url": "https://www.elektra.mx/set-de-2-mesas-laterales-luck-turquesa-1300660821/p",
@@ -29940,24 +29885,6 @@
    "h_dias": 3,
    "h_min": 399.0,
    "h_ayer": 399.0
-  },
-  {
-   "id": "1300712375",
-   "name": "Refrigerador Mabe 19 Pies Top Mount RMS510IAMRE0 Platinum",
-   "url": "https://www.elektra.mx/refrigerador-mabe-19-pies-top-mount-rms510iamre0-7003364-1300712375/p",
-   "img": "https://elektra.vteximg.com.br/arquivos/ids/37232014/7003364.jpg?v=639308047499270000",
-   "category": "Línea blanca",
-   "price_old": 22499.0,
-   "price_new": 12299.0,
-   "pct": 45.3,
-   "amount": 10200.0,
-   "ends": "",
-   "first_seen": 1797397442.4706216,
-   "in_stock": true,
-   "h_dias": 10,
-   "h_min": 12299.0,
-   "h_ayer": 12299.0,
-   "h_min7": 12299.0
   },
   {
    "id": "1301488455",
@@ -34532,41 +34459,6 @@
    "h_dias": 3,
    "h_min": 1648.0,
    "h_ayer": 1648.0
-  },
-  {
-   "id": "1301948350",
-   "name": "Horno de Microondas Koblenz MWKM-07IRA 0.7 Pies Cúbicos Silver",
-   "url": "https://www.elektra.mx/horno-de-microondas-koblenz-mwkm-07ira-0-7-pies-cubicos-silver-11002632/p",
-   "img": "https://elektra.vteximg.com.br/arquivos/ids/36579144/11002632.jpg?v=639300326750770000",
-   "category": "Línea blanca",
-   "price_old": 2999.0,
-   "price_new": 1399.0,
-   "pct": 53.4,
-   "amount": 1600.0,
-   "ends": "",
-   "first_seen": 1797397442.4706216,
-   "in_stock": true,
-   "h_dias": 37,
-   "h_min": 1399.0,
-   "h_ayer": 1399.0,
-   "h_min7": 1399.0
-  },
-  {
-   "id": "1302742649",
-   "name": "Calefactor eléctrico efecto chimenea Fornello mio 2 en 1 para pared o piso con control remoto y pantalla digital gris",
-   "url": "https://www.elektra.mx/calefactor-electrico-efecto-chimenea-fornello-mio-2-en-1-para-pared-o-piso-con-control-remoto-y-pantalla-digital-gris-1302742649/p",
-   "img": "https://elektra.vteximg.com.br/arquivos/ids/37992841/7503063840031.jpeg.jpg?v=639318332083930000",
-   "category": "Línea blanca",
-   "price_old": 2999.0,
-   "price_new": 1399.0,
-   "pct": 53.4,
-   "amount": 1600.0,
-   "ends": "",
-   "first_seen": 1797397442.4706216,
-   "in_stock": true,
-   "h_dias": 4,
-   "h_min": 1399.0,
-   "h_ayer": 1399.0
   },
   {
    "id": "1300510004",
@@ -40140,6 +40032,23 @@
    "h_ayer": 801.0
   },
   {
+   "id": "1300611664",
+   "name": "Refrigerador Hisense 7 Pies Single Door RR63D6WGX Silver",
+   "url": "https://www.elektra.mx/refrigerador-hisense-7-pies-cubicos-rr63d6wgx-7003166-1300611664/p",
+   "img": "https://elektra.vteximg.com.br/arquivos/ids/36579035/7003166.jpg?v=639300325145170000",
+   "category": "Línea blanca",
+   "price_old": 8299.0,
+   "price_new": 4599.0,
+   "pct": 44.6,
+   "amount": 3700.0,
+   "ends": "",
+   "first_seen": 1797584641.4305437,
+   "in_stock": true,
+   "h_dias": 7,
+   "h_min": 4599.0,
+   "h_min7": 4599.0
+  },
+  {
    "id": "1300521131",
    "name": "Perfume Arabe Lattafa Lail Maleki 100Ml Edp Spray - Unisex",
    "url": "https://www.elektra.mx/perfume-arabe-lattafa-lail-maleki-100ml-edp-spray-unisex-1300521131/p",
@@ -43669,6 +43578,54 @@
    "h_ayer": 999.0
   },
   {
+   "id": "1302512533",
+   "name": "Licuadora Oster Kaliman BLSTKAP-WPB 550 W, 2 Velocidades + Pulso, Vaso de Plástico 1.25 L, Acople Metálico, Pica Hielo, Blanca",
+   "url": "https://www.elektra.mx/licuadora-oster-kaliman-blstkap-wpb-550-w-2-velocidades-pulso-vaso-de-plastico-125-l-acople-metalico-pica-hielo-blanca-1302512533/p",
+   "img": "https://elektra.vteximg.com.br/arquivos/ids/35850613/Licuadora-Oster-Kaliman-BLSTKAP-WPB-550-W-2-Velocidades.jpg?v=639292546332070000",
+   "category": "Línea blanca",
+   "price_old": 1999.0,
+   "price_new": 999.0,
+   "pct": 50.0,
+   "amount": 1000.0,
+   "ends": "",
+   "first_seen": 1797584641.4305437,
+   "in_stock": true,
+   "h_dias": 1,
+   "h_min": 999.0
+  },
+  {
+   "id": "1302511863",
+   "name": "BATIDORA DE MANO 6 VEL COLOR BLANCA 250W (2121773) MARCA OSTER",
+   "url": "https://www.elektra.mx/batidora-de-mano-6-vel-color-blanca-250w-2121773-marca-oster-1302511863/p",
+   "img": "https://elektra.vteximg.com.br/arquivos/ids/35847885/BATIDORA-OSTER-2121773-BLANCA.jpg?v=639292534182630000",
+   "category": "Línea blanca",
+   "price_old": 1999.0,
+   "price_new": 999.0,
+   "pct": 50.0,
+   "amount": 1000.0,
+   "ends": "",
+   "first_seen": 1797584641.4305437,
+   "in_stock": true,
+   "h_dias": 1,
+   "h_min": 999.0
+  },
+  {
+   "id": "1302511819",
+   "name": "Batidora de Inmersión Oster Versátil FPSTHB2610W 250 W, 2 Velocidades + Turbo, Cuchilla Acero Inoxidable, Vaso Medidor 700 ml, Blanca",
+   "url": "https://www.elektra.mx/batidora-de-inmersion-oster-versatil-fpsthb2610w-250-w-2-velocidades-turbo-cuchilla-acero-inoxidable-vaso-medidor-700-ml-blanca-1302511819/p",
+   "img": "https://elektra.vteximg.com.br/arquivos/ids/35847723/Modern-X-letter-Logo.jpg?v=639292533385100000",
+   "category": "Línea blanca",
+   "price_old": 1999.0,
+   "price_new": 999.0,
+   "pct": 50.0,
+   "amount": 1000.0,
+   "ends": "",
+   "first_seen": 1797584641.4305437,
+   "in_stock": true,
+   "h_dias": 1,
+   "h_min": 999.0
+  },
+  {
    "id": "1300870726",
    "name": "Chamarra Motociclista Hebotech Chicago Gris M",
    "url": "https://www.elektra.mx/chamarra-motociclista-hebotech-chicago-gris-m-34006994/p",
@@ -44279,6 +44236,22 @@
    "h_dias": 4,
    "h_min": 978.0,
    "h_ayer": 978.0
+  },
+  {
+   "id": "1302611523",
+   "name": "Horno de Microondas Hisense HMMS3411BMV 1.4 Pies Cúbicos Negro",
+   "url": "https://www.elektra.mx/horno-de-microondas-hisense-hmms3411bmv-1-4-pies-cubicos-negro-11002682/p",
+   "img": "https://elektra.vteximg.com.br/arquivos/ids/37632202/11002682.jpg?v=639313343380470000",
+   "category": "Línea blanca",
+   "price_old": 4699.0,
+   "price_new": 2599.0,
+   "pct": 44.7,
+   "amount": 2100.0,
+   "ends": "",
+   "first_seen": 1797584641.4305437,
+   "in_stock": true,
+   "h_dias": 1,
+   "h_min": 2599.0
   },
   {
    "id": "1301836879",
@@ -46245,6 +46218,23 @@
    "h_dias": 4,
    "h_min": 699.0,
    "h_ayer": 699.0
+  },
+  {
+   "id": "1302089850",
+   "name": "Máquina de Algodón de Azúcar SOKANY SK-07072 500 W Azul",
+   "url": "https://www.elektra.mx/maquina-de-algodon-de-azucar-sokany-sk-07072-500-w-azul-1302089850/p",
+   "img": "https://elektra.vteximg.com.br/arquivos/ids/33627958/583719264105.jpg?v=639264651831630000",
+   "category": "Línea blanca",
+   "price_old": 1399.0,
+   "price_new": 699.0,
+   "pct": 50.0,
+   "amount": 700.0,
+   "ends": "",
+   "first_seen": 1797584641.4305437,
+   "in_stock": true,
+   "h_dias": 7,
+   "h_min": 699.0,
+   "h_min7": 699.0
   },
   {
    "id": "1300703204",
@@ -48729,6 +48719,22 @@
    "h_dias": 3,
    "h_min": 304.0,
    "h_ayer": 304.0
+  },
+  {
+   "id": "1300613162",
+   "name": "Combo Plancha y Plancha de Vapor Daewoo",
+   "url": "https://www.elektra.mx/combo-plancha-y-plancha-de-vapor-daewoo-10006370-1300613162/p",
+   "img": "https://elektra.vteximg.com.br/arquivos/ids/12384098/10006370.jpg?v=638803483462500000",
+   "category": "Línea blanca",
+   "price_old": 1299.0,
+   "price_new": 679.0,
+   "pct": 47.7,
+   "amount": 620.0,
+   "ends": "",
+   "first_seen": 1797584641.4305437,
+   "in_stock": true,
+   "h_dias": 1,
+   "h_min": 679.0
   },
   {
    "id": "1301926503",

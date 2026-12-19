@@ -1,6 +1,6 @@
 {
- "generated_at": 1797653093.446546,
- "generated_at_str": "18/12/2026 22:04",
+ "generated_at": 1797656711.5914571,
+ "generated_at_str": "18/12/2026 23:05",
  "thresholds": {
   "min_pct": 25.0,
   "min_amount": 1500.0
@@ -2561,6 +2561,25 @@
    "h_ayer": 10499.0,
    "h_min7": 10499.0,
    "h_min90": 10499.0
+  },
+  {
+   "id": "681794",
+   "name": "LG Torre de Lavado Eléctrica 22Kg/22Kg",
+   "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Linea-Blanca/Lavadoras-y-Secadoras/LG-Torre-de-Lavado-Electrica-22Kg22Kg/p/681794",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h2f/h0d/364485061574686.jpg",
+   "category": "Linea Blanca y Cocina",
+   "price_old": 49999.0,
+   "price_new": 35999.0,
+   "pct": 28.0,
+   "amount": 14000.0,
+   "starts": "2026-12-14T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797235508.8218617,
+   "h_dias": 79,
+   "h_min": 34799.0,
+   "h_ayer": 35999.0,
+   "h_min7": 35999.0
   },
   {
    "id": "732632",
@@ -7700,25 +7719,6 @@
    "in_stock": true,
    "first_seen": 1796457916.9673562,
    "h_dias": 79,
-   "h_min": 1499.25,
-   "h_ayer": 1499.25,
-   "h_min7": 1499.25
-  },
-  {
-   "id": "752040",
-   "name": "Harley Davidson HD50148@55002 Armazón oftálmico",
-   "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Harley-Davidson-HD5014855002-Armazon-oftalmico/p/752040",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/hd6/h8e/522143037784094.jpg",
-   "category": "Optica",
-   "price_old": 1999.0,
-   "price_new": 1499.25,
-   "pct": 25.0,
-   "amount": 499.75,
-   "starts": "2026-11-16T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1794830690.8061035,
-   "h_dias": 32,
    "h_min": 1499.25,
    "h_ayer": 1499.25,
    "h_min7": 1499.25

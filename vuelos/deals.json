@@ -1,6 +1,6 @@
 {
- "generated_at": 1797660243.4684963,
- "generated_at_str": "19/12/2026 00:04",
+ "generated_at": 1797663843.8789113,
+ "generated_at_str": "19/12/2026 01:04",
  "origins": [
   "MEX",
   "GDL",
@@ -30,6 +30,26 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270211-872c71b5/"
   },
   {
+   "id": "9ea399ae8e243123947f4791ea72fcbc",
+   "kind": "flight",
+   "origin": "GDL",
+   "origin_name": "Guadalajara",
+   "destination": "MEX",
+   "destination_name": "Ciudad de México",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 866.0,
+   "currency": "MXN",
+   "departure_at": "2027-02-15T06:14:00-06:00",
+   "return_at": "",
+   "duration": 72,
+   "link": "https://www.aviasales.com/search/GDL1502MEX1?t=VB18026720401802676360000072GDLNLU_9ea399ae8e243123947f4791ea72fcbc_3583&search_date=19122026&expected_price_uuid=01a28cff-bdc2-8031-6cd7-6213cc0a4157&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=yzYfkN9557Y_v9Irq_MiGA&expected_price_source=share&expected_price_currency=mxn&expected_price=866",
+   "title": "Flight deals from Guadalajara to Mexico City",
+   "micro": "/oferta/vuelos/vuelo-guadalajara-ciudad-de-mexico-20270215-9ea399ae/"
+  },
+  {
    "id": "44ae0f414b5b8b3f738f7cd6e29a540f",
    "kind": "flight",
    "origin": "MEX",
@@ -50,24 +70,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guadalajara-20270125-44ae0f41/"
   },
   {
-   "id": "de19ce2c883ce51697e377e6ec6d9d24",
+   "id": "8e5aefc94a7eb1c51b3978fdab6fc8b2",
    "kind": "flight",
-   "origin": "GDL",
-   "origin_name": "Guadalajara",
-   "destination": "MEX",
-   "destination_name": "Ciudad de México",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "VER",
+   "destination_name": "Veracruz",
    "airline": "VB",
    "airline_title": "Viva Aerobus",
    "logo": "https://pics.avs.io/600/310/VB.png",
    "logo_tipo": "lockup",
-   "price": 1437.0,
+   "price": 1340.0,
    "currency": "MXN",
-   "departure_at": "2027-02-19T18:00:00-06:00",
+   "departure_at": "2027-03-04T18:28:00-06:00",
    "return_at": "",
-   "duration": 73,
-   "link": "https://www.aviasales.com/search/GDL1902MEX1?t=VB18030600001803064380000073GDLNLU_de19ce2c883ce51697e377e6ec6d9d24_5943&search_date=19122026&expected_price_uuid=01a28c1e-d539-8031-2935-4eefdd4074e5&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=wGpYTj1G2-ewMjjDbQbleQ&expected_price_source=share&expected_price_currency=mxn&expected_price=1437",
-   "title": "Flight deals from Guadalajara to Mexico City",
-   "micro": "/oferta/vuelos/vuelo-guadalajara-ciudad-de-mexico-20270219-de19ce2c/"
+   "duration": 60,
+   "link": "https://www.aviasales.com/search/MEX0403VER1?t=VB18041848801804188480000060NLUVER_8e5aefc94a7eb1c51b3978fdab6fc8b2_5542&search_date=19122026&expected_price_uuid=01a28cf8-fff5-8031-2a2c-51ad156ef9d9&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=zd9XP2FBfh1ItES1tCEJRw&expected_price_source=share&expected_price_currency=mxn&expected_price=1340",
+   "title": "Flight deals from Mexico City to Veracruz",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-veracruz-20270304-8e5aefc9/"
   },
   {
    "id": "cd596420ed1accc4f661c7adbeca92b4",
@@ -108,26 +128,6 @@
    "link": "https://www.aviasales.com/search/MEX1101LIM1?t=Y417997048001799729700000355MEXLIM_a719e958e78be8bdba64fdebe41e3507_21480&search_date=19122026&expected_price_uuid=01a28c4d-13e2-8031-2b98-45e367eddd37&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=AfVV86GkYWKy9Hv5LaMWAA&expected_price_source=share&expected_price_currency=mxn&expected_price=5193",
    "title": "Flight deals from Mexico City to Lima",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-lima-20270111-a719e958/"
-  },
-  {
-   "id": "d2045be4255ff8d8f7f24b3dff180aa8",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "HAV",
-   "destination_name": "La Habana",
-   "airline": "CM",
-   "airline_title": "Copa Airlines",
-   "logo": "https://pics.avs.io/600/150/CM.png",
-   "logo_tipo": "",
-   "price": 5716.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-01T01:20:00-06:00",
-   "return_at": "",
-   "duration": 546,
-   "link": "https://www.aviasales.com/search/MEX0101HAV1?t=CM17987664001798802760000546MEXPTYHAV_d2045be4255ff8d8f7f24b3dff180aa8_23645&search_date=19122026&expected_price_uuid=01a28bb0-e38c-8030-2fd5-d9eb57ccc646&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH1%7CR0%7CTBC1&itinerary_key=Wiu-bX_1mLZM1Z3ZgDg1_w&expected_price_source=share&expected_price_currency=mxn&expected_price=5716",
-   "title": "Flight deals from Mexico City to Havana",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-habana-20270101-d2045be4/"
   },
   {
    "id": "c5484824b28df9c5fe60bbbbf2a63c2e",

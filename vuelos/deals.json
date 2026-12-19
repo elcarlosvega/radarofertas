@@ -1,6 +1,6 @@
 {
- "generated_at": 1797649443.6589622,
- "generated_at_str": "18/12/2026 21:04",
+ "generated_at": 1797653043.3821247,
+ "generated_at_str": "18/12/2026 22:04",
  "origins": [
   "MEX",
   "GDL",
@@ -250,24 +250,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tokio-20261228-52599003/"
   },
   {
-   "id": "12aaec25e14c7c702064c1b8da3899bd",
+   "id": "700bfa9144027fb945871b637d16ec2f",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "HKG",
-   "destination_name": "Hong Kong",
-   "airline": "AM",
-   "airline_title": "Aeromexico",
-   "logo": "https://pics.avs.io/600/106/AM.png",
+   "destination": "EVN",
+   "destination_name": "Ereván",
+   "airline": "TK",
+   "airline_title": "Turkish Airlines",
+   "logo": "https://pics.avs.io/600/150/TK.png",
    "logo_tipo": "",
-   "price": 26679.0,
+   "price": 26667.0,
    "currency": "MXN",
-   "departure_at": "2026-12-22T21:45:00-06:00",
+   "departure_at": "2027-10-01T09:00:00-05:00",
    "return_at": "",
-   "duration": 1540,
-   "link": "https://www.aviasales.com/search/MEX2212HKG1?t=AM17979759001798118700001540MEXNRTHKG_12aaec25e14c7c702064c1b8da3899bd_110166&search_date=18122026&expected_price_uuid=01a28b87-1eb2-8040-69c9-6bf20e8e68d8&static_fare_key=TY%7CP1%7CH0%7CL1_2_0%7CCH0%7CR0%7CTBC1&itinerary_key=tNBRTahwc-OFfSKG0-HLag&expected_price_source=share&expected_price_currency=mxn&expected_price=26679",
-   "title": "Flight deals from Mexico City to Hong Kong",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-hong-kong-20261222-12aaec25/"
+   "duration": 1300,
+   "link": "https://www.aviasales.com/search/MEX0110EVN1?t=TK18223812001822495200001300MEXISTEVN_700bfa9144027fb945871b637d16ec2f_110312&search_date=19122026&expected_price_uuid=01a28c65-76bf-8031-610d-af7d93c9e385&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=TI09WS9xJTZXk9RsDYFIdQ&expected_price_source=share&expected_price_currency=mxn&expected_price=26667",
+   "title": "Flight deals from Mexico City to Yerevan",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-erevan-20271001-700bfa91/"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "generated_at": 1797685442.519303,
- "generated_at_str": "19/12/2026 07:04",
+ "generated_at": 1797689042.6667194,
+ "generated_at_str": "19/12/2026 08:04",
  "origins": [
   "MEX",
   "GDL",
@@ -170,6 +170,26 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-santo-domingo-20261228-c5484824/"
   },
   {
+   "id": "9474701bcadbf77d4419f09debeed393",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "SAO",
+   "destination_name": "São Paulo",
+   "airline": "DM",
+   "airline_title": "Arajet",
+   "logo": "https://pics.avs.io/600/232/DM.png",
+   "logo_tipo": "lockup",
+   "price": 7041.0,
+   "currency": "MXN",
+   "departure_at": "2027-03-23T23:36:00-06:00",
+   "return_at": "",
+   "duration": 1189,
+   "link": "https://www.aviasales.com/search/MEX2303SAO1?t=DM18058449601805927100001189NLUPUJGRU_9474701bcadbf77d4419f09debeed393_29128&search_date=19122026&expected_price_uuid=01a28e84-ccba-8030-a296-3aaa9f1d945b&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=d6k3p-B3sp7l1ZaJklQIhQ&expected_price_source=share&expected_price_currency=mxn&expected_price=7041",
+   "title": "Flight deals from Mexico City to Sao Paulo",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-sao-paulo-20270323-9474701b/"
+  },
+  {
    "id": "887fa6a03777d8d18c971879c3cc6256",
    "kind": "flight",
    "origin": "MEX",
@@ -188,26 +208,6 @@
    "link": "https://www.aviasales.com/search/MEX0103SCL1?t=LA18038631001803917700000730MEXBOGSCL_887fa6a03777d8d18c971879c3cc6256_38959&search_date=19122026&expected_price_uuid=01a28e08-0005-8031-61bb-6f0db7180c71&static_fare_key=TY%7CP0%7CH0%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=ct7-kN_NFxAN1o_tVdcgPA&expected_price_source=share&expected_price_currency=mxn&expected_price=9418",
    "title": "Flight deals from Mexico City to Santiago",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-santiago-de-chile-20270301-887fa6a0/"
-  },
-  {
-   "id": "bfee27588bb07bad25648d2caadc031c",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "CCS",
-   "destination_name": "Caracas",
-   "airline": "CM",
-   "airline_title": "Copa Airlines",
-   "logo": "https://pics.avs.io/600/150/CM.png",
-   "logo_tipo": "",
-   "price": 11467.0,
-   "currency": "MXN",
-   "departure_at": "2027-02-15T01:20:00-06:00",
-   "return_at": "",
-   "duration": 527,
-   "link": "https://www.aviasales.com/search/MEX1502CCS1?t=CM18026544001802693220000527MEXPTYCCS_bfee27588bb07bad25648d2caadc031c_47437&search_date=19122026&expected_price_uuid=01a28def-7f66-8030-23bd-eaeb530bb1ff&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=2F2dtOuBaCZFW-Wd5E78eg&expected_price_source=share&expected_price_currency=mxn&expected_price=11467",
-   "title": "Flight deals from Mexico City to Caracas",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-caracas-20270215-bfee2758/"
   },
   {
    "id": "9f72ec509465649b12f503464aecb16e",

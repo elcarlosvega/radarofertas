@@ -1,6 +1,6 @@
 {
- "generated_at": 1797642243.3984044,
- "generated_at_str": "18/12/2026 19:04",
+ "generated_at": 1797645843.464213,
+ "generated_at_str": "18/12/2026 20:04",
  "origins": [
   "MEX",
   "GDL",
@@ -70,26 +70,6 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-municipio-de-tulum-20270112-29b62a16/"
   },
   {
-   "id": "671f5ca69b7282fbcda029c3f1cd4493",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "MIA",
-   "destination_name": "Miami",
-   "airline": "AA",
-   "airline_title": "American Airlines",
-   "logo": "https://pics.avs.io/600/150/AA.png",
-   "logo_tipo": "",
-   "price": 1110.0,
-   "currency": "MXN",
-   "departure_at": "2026-12-22T12:36:00-06:00",
-   "return_at": "",
-   "duration": 204,
-   "link": "https://www.aviasales.com/search/MEX2212MIA1?t=AA17979429601797958800000204MEXMIA_671f5ca69b7282fbcda029c3f1cd4493_4572&search_date=18122026&expected_price_uuid=01a28a8f-53de-8040-2290-079948bd8d94&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VLWiKar8ZIqJHpTlUPp7_Q&expected_price_source=share&expected_price_currency=mxn&expected_price=1110",
-   "title": "Flight deals from Mexico City to Miami",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-miami-20261222-671f5ca6/"
-  },
-  {
    "id": "ef7024ac0d699fa1803337ba154d7511",
    "kind": "flight",
    "origin": "GDL",
@@ -128,26 +108,6 @@
    "link": "https://www.aviasales.com/search/MEX2701HOU1?t=VB18010765201801084620000135NLUIAH_21af2da1a34c8e5e3c6a9eae30b96a57_12749&search_date=18122026&expected_price_uuid=01a28b4b-353c-8030-ab95-0bb3f15acd26&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=eapfw81LBCr3n_gwbalxBQ&expected_price_source=share&expected_price_currency=mxn&expected_price=3096",
    "title": "Flight deals from Mexico City to Houston",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-houston-20270127-21af2da1/"
-  },
-  {
-   "id": "9d5456e593d40091105e8799706d2e0a",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "TYO",
-   "destination_name": "Tokio",
-   "airline": "UA",
-   "airline_title": "United Airlines",
-   "logo": "https://pics.avs.io/600/150/UA.png",
-   "logo_tipo": "",
-   "price": 3986.0,
-   "currency": "MXN",
-   "departure_at": "2026-12-22T14:17:00-06:00",
-   "return_at": "",
-   "duration": 3478,
-   "link": "https://www.aviasales.com/search/MEX2212TYO1?t=UA17979490201798211700003478MEXORDNRT_9d5456e593d40091105e8799706d2e0a_16459&search_date=18122026&expected_price_uuid=01a28b8e-2791-8040-628d-85a133eadd3b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IW6NmYAq1yStOKPObL_LVw&expected_price_source=share&expected_price_currency=mxn&expected_price=3986",
-   "title": "Flight deals from Mexico City to Tokyo",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tokio-20261222-9d5456e5/"
   },
   {
    "id": "d2045be4255ff8d8f7f24b3dff180aa8",
@@ -228,6 +188,46 @@
    "link": "https://www.aviasales.com/search/MEX1701SEL1?t=AM18002109001800339000001235MEXMTYICN_d0cd37c42231a2cec51f2046a2df89c9_54087&search_date=18122026&expected_price_uuid=01a28b8d-4eef-8040-6486-7295cb9c0c4d&static_fare_key=TY%7CP0%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=-SaBHcsN9BDDAN2daIPNkQ&expected_price_source=share&expected_price_currency=mxn&expected_price=13098",
    "title": "Flight deals from Mexico City to Seoul",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-seul-20270117-d0cd37c4/"
+  },
+  {
+   "id": "52599003571ba377e0cbc4d8619172e4",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "TYO",
+   "destination_name": "Tokio",
+   "airline": "NH",
+   "airline_title": "All Nippon Airways",
+   "logo": "https://pics.avs.io/600/150/NH.png",
+   "logo_tipo": "",
+   "price": 20105.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-28T06:15:00-06:00",
+   "return_at": "",
+   "duration": 885,
+   "link": "https://www.aviasales.com/search/MEX2812TYO1?t=NH17984385001798545600000885MEXNRT_52599003571ba377e0cbc4d8619172e4_83018&search_date=18122026&expected_price_uuid=01a28b95-2979-8040-60bc-38a024a2add1&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=--BCPtNwYjICIrIGFt1uvg&expected_price_source=share&expected_price_currency=mxn&expected_price=20105",
+   "title": "Flight deals from Mexico City to Tokyo",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tokio-20261228-52599003/"
+  },
+  {
+   "id": "12aaec25e14c7c702064c1b8da3899bd",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "HKG",
+   "destination_name": "Hong Kong",
+   "airline": "AM",
+   "airline_title": "Aeromexico",
+   "logo": "https://pics.avs.io/600/106/AM.png",
+   "logo_tipo": "",
+   "price": 26679.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-22T21:45:00-06:00",
+   "return_at": "",
+   "duration": 1540,
+   "link": "https://www.aviasales.com/search/MEX2212HKG1?t=AM17979759001798118700001540MEXNRTHKG_12aaec25e14c7c702064c1b8da3899bd_110166&search_date=18122026&expected_price_uuid=01a28b87-1eb2-8040-69c9-6bf20e8e68d8&static_fare_key=TY%7CP1%7CH0%7CL1_2_0%7CCH0%7CR0%7CTBC1&itinerary_key=tNBRTahwc-OFfSKG0-HLag&expected_price_source=share&expected_price_currency=mxn&expected_price=26679",
+   "title": "Flight deals from Mexico City to Hong Kong",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-hong-kong-20261222-12aaec25/"
   }
  ]
 }

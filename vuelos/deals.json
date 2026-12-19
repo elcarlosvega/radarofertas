@@ -1,6 +1,6 @@
 {
- "generated_at": 1797707043.920614,
- "generated_at_str": "19/12/2026 13:04",
+ "generated_at": 1797710642.930861,
+ "generated_at_str": "19/12/2026 14:04",
  "origins": [
   "MEX",
   "GDL",
@@ -130,24 +130,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ciudad-de-panama-20270107-ae063235/"
   },
   {
-   "id": "9474701bcadbf77d4419f09debeed393",
+   "id": "3a34edcf3f804c5f56564288e70c50f1",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "SAO",
-   "destination_name": "São Paulo",
+   "destination": "BOG",
+   "destination_name": "Bogotá",
    "airline": "DM",
    "airline_title": "Arajet",
    "logo": "https://pics.avs.io/600/232/DM.png",
    "logo_tipo": "lockup",
-   "price": 7041.0,
+   "price": 4585.0,
    "currency": "MXN",
-   "departure_at": "2027-03-23T23:36:00-06:00",
+   "departure_at": "2027-04-01T23:34:00-06:00",
    "return_at": "",
-   "duration": 1189,
-   "link": "https://www.aviasales.com/search/MEX2303SAO1?t=DM18058449601805927100001189NLUPUJGRU_9474701bcadbf77d4419f09debeed393_29128&search_date=19122026&expected_price_uuid=01a28e84-ccba-8030-a296-3aaa9f1d945b&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=d6k3p-B3sp7l1ZaJklQIhQ&expected_price_source=share&expected_price_currency=mxn&expected_price=7041",
-   "title": "Flight deals from Mexico City to Sao Paulo",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-sao-paulo-20270323-9474701b/"
+   "duration": 526,
+   "link": "https://www.aviasales.com/search/MEX0104BOG1?t=DM18066224401806657600000526NLUSDQBOG_3a34edcf3f804c5f56564288e70c50f1_18967&search_date=19122026&expected_price_uuid=01a28fb9-5fd0-8030-ac2a-0676f750f7d1&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=FMVoiYAsc2edDrGhKYh2aA&expected_price_source=share&expected_price_currency=mxn&expected_price=4585",
+   "title": "Flight deals from Mexico City to Bogota",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-bogota-20270401-3a34edcf/"
   },
   {
    "id": "68c5c2f9a6777b6cd88da097022129f4",
@@ -170,7 +170,7 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-seul-20270119-68c5c2f9/"
   },
   {
-   "id": "020b5ff579cf770080a9ec1531636ea9",
+   "id": "06534830e807e5e435993779a0108695",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -182,12 +182,12 @@
    "logo_tipo": "",
    "price": 17167.0,
    "currency": "MXN",
-   "departure_at": "2027-06-11T17:05:00-05:00",
+   "departure_at": "2027-05-31T16:55:00-05:00",
    "return_at": "",
-   "duration": 1000,
-   "link": "https://www.aviasales.com/search/MEX1106IST1?t=AM18127335001812825900001000MEXCDGIST_020b5ff579cf770080a9ec1531636ea9_71015&search_date=19122026&expected_price_uuid=01a28f99-f77d-8030-6f51-99e8101a2cc9&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=cuVn0LUpwj5omx2lp4u3Cg&expected_price_source=share&expected_price_currency=mxn&expected_price=17167",
+   "duration": 1010,
+   "link": "https://www.aviasales.com/search/MEX3105IST1?t=AM18117825001811875500001010MEXCDGIST_06534830e807e5e435993779a0108695_71015&search_date=19122026&expected_price_uuid=01a28f9f-3d48-8030-22e2-e4d704ec6206&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=TllNt1CgO1rwMKeYG3n3mQ&expected_price_source=share&expected_price_currency=mxn&expected_price=17167",
    "title": "Flight deals from Mexico City to Istanbul",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270611-020b5ff5/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270531-06534830/"
   }
  ]
 }

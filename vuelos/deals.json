@@ -1,6 +1,6 @@
 {
- "generated_at": 1797663843.8789113,
- "generated_at_str": "19/12/2026 01:04",
+ "generated_at": 1797667443.613998,
+ "generated_at_str": "19/12/2026 02:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,6 +9,26 @@
   "VER"
  ],
  "deals": [
+  {
+   "id": "09ad0c6133eb0e663d79106274b711ba",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "GDL",
+   "destination_name": "Guadalajara",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 499.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-25T19:52:00-06:00",
+   "return_at": "",
+   "duration": 67,
+   "link": "https://www.aviasales.com/search/MEX2501GDL1?t=Y418009067201800910740000067TLCGDL_09ad0c6133eb0e663d79106274b711ba_2066&search_date=19122026&expected_price_uuid=01a28d08-427d-8030-aa86-750e4ca66822&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=s_nJnOQxjwwPl2AIRhp5Jw&expected_price_source=share&expected_price_currency=mxn&expected_price=499",
+   "title": "Flight deals from Mexico City to Guadalajara",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guadalajara-20270125-09ad0c61/"
+  },
   {
    "id": "872c71b554f199b42150b6d409c38e6a",
    "kind": "flight",
@@ -48,26 +68,6 @@
    "link": "https://www.aviasales.com/search/GDL1502MEX1?t=VB18026720401802676360000072GDLNLU_9ea399ae8e243123947f4791ea72fcbc_3583&search_date=19122026&expected_price_uuid=01a28cff-bdc2-8031-6cd7-6213cc0a4157&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=yzYfkN9557Y_v9Irq_MiGA&expected_price_source=share&expected_price_currency=mxn&expected_price=866",
    "title": "Flight deals from Guadalajara to Mexico City",
    "micro": "/oferta/vuelos/vuelo-guadalajara-ciudad-de-mexico-20270215-9ea399ae/"
-  },
-  {
-   "id": "44ae0f414b5b8b3f738f7cd6e29a540f",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "GDL",
-   "destination_name": "Guadalajara",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 886.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-25T08:15:00-06:00",
-   "return_at": "",
-   "duration": 74,
-   "link": "https://www.aviasales.com/search/MEX2501GDL1?t=VB18008649001800869340000074NLUGDL_44ae0f414b5b8b3f738f7cd6e29a540f_3663&search_date=19122026&expected_price_uuid=01a28ca4-61e3-8040-2ca2-8fee459f19d4&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=HcFL72o-gP7fKfh7nfBTZw&expected_price_source=share&expected_price_currency=mxn&expected_price=885",
-   "title": "Flight deals from Mexico City to Guadalajara",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guadalajara-20270125-44ae0f41/"
   },
   {
    "id": "8e5aefc94a7eb1c51b3978fdab6fc8b2",

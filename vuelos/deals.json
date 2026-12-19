@@ -1,6 +1,6 @@
 {
- "generated_at": 1797714242.7500975,
- "generated_at_str": "19/12/2026 15:04",
+ "generated_at": 1797717842.7657595,
+ "generated_at_str": "19/12/2026 16:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,26 +9,6 @@
   "VER"
  ],
  "deals": [
-  {
-   "id": "c05e4c4c87891f4d3a1a23a5b6ec7852",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "SJD",
-   "destination_name": "Los Cabos",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 1061.0,
-   "currency": "MXN",
-   "departure_at": "2027-03-01T12:11:00-06:00",
-   "return_at": "",
-   "duration": 127,
-   "link": "https://www.aviasales.com/search/MEX0103SJD1?t=VB18039030601803907080000127TLCSJD_c05e4c4c87891f4d3a1a23a5b6ec7852_4387&search_date=19122026&expected_price_uuid=01a28ee4-93bb-8030-2df1-679f9e4ac87e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-qzfGqUqTJjnqP517HALRA&expected_price_source=share&expected_price_currency=mxn&expected_price=1061",
-   "title": "Flight deals from Mexico City to San Jose Del Cabo",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-los-cabos-20270301-c05e4c4c/"
-  },
   {
    "id": "37c81d5dc6beb62d9ed1b1f2607ce450",
    "kind": "flight",
@@ -90,6 +70,26 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-bogota-20270602-9e7d50f6/"
   },
   {
+   "id": "5b33841d3737fdc2facb283217b5c4f7",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "TIJ",
+   "destination_name": "Tijuana",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 2958.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-20T07:05:00-06:00",
+   "return_at": "",
+   "duration": 215,
+   "link": "https://www.aviasales.com/search/MEX2012TIJ1?t=VB17977503001797756000000215NLUTIJ_5b33841d3737fdc2facb283217b5c4f7_12235&search_date=19122026&expected_price_uuid=01a28f07-3f05-8031-66da-c4df56f0f492&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=YD5QFgw8LEknthzEuvdNVw&expected_price_source=share&expected_price_currency=mxn&expected_price=2958",
+   "title": "Flight deals from Mexico City to Tijuana",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tijuana-20261220-5b33841d/"
+  },
+  {
    "id": "61341c42de50c5a8b1f7b22f4f3fbd7c",
    "kind": "flight",
    "origin": "MEX",
@@ -110,24 +110,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-buenos-aires-20270112-61341c42/"
   },
   {
-   "id": "14beee68dae75b1a9712089cfb850b0b",
+   "id": "874f1f364b7ecb45ddce862d1859f82e",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "SJU",
-   "destination_name": "San Juan",
-   "airline": "DM",
-   "airline_title": "Arajet",
-   "logo": "https://pics.avs.io/600/232/DM.png",
-   "logo_tipo": "lockup",
-   "price": 6746.0,
+   "destination": "RIO",
+   "destination_name": "Río de Janeiro",
+   "airline": "CM",
+   "airline_title": "Copa Airlines",
+   "logo": "https://pics.avs.io/600/150/CM.png",
+   "logo_tipo": "",
+   "price": 9982.0,
    "currency": "MXN",
-   "departure_at": "2027-01-20T17:05:00-06:00",
+   "departure_at": "2027-02-17T09:10:00-06:00",
    "return_at": "",
-   "duration": 1189,
-   "link": "https://www.aviasales.com/search/MEX2001SJU1?t=DM18004647001800543240001189NLUPUJSJU_14beee68dae75b1a9712089cfb850b0b_27907&search_date=19122026&expected_price_uuid=01a28ec9-8d4b-8040-6a7c-799dbebeb2e8&static_fare_key=TY%7CP1%7CH0%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=VNwMwfK1McWI4LdI3hOIeA&expected_price_source=share&expected_price_currency=mxn&expected_price=6746",
-   "title": "Flight deals from Mexico City to San Juan",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-san-juan-20270120-14beee68/"
+   "duration": 740,
+   "link": "https://www.aviasales.com/search/MEX1702RIO1?t=CM18028554001802910600000740MEXPTYGIG_874f1f364b7ecb45ddce862d1859f82e_41294&search_date=19122026&expected_price_uuid=01a28fc6-8248-8030-a0aa-0a1073397cd7&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9oWb6JLtD882qJ6z4491_Q&expected_price_source=share&expected_price_currency=mxn&expected_price=9982",
+   "title": "Flight deals from Mexico City to Rio de Janeiro",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-rio-de-janeiro-20270217-874f1f36/"
   },
   {
    "id": "08bddbce2d61795d9f3ba5df4a13b862",

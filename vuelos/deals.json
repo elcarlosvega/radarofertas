@@ -1,6 +1,6 @@
 {
- "generated_at": 1797674643.7175665,
- "generated_at_str": "19/12/2026 04:04",
+ "generated_at": 1797678243.8159454,
+ "generated_at_str": "19/12/2026 05:04",
  "origins": [
   "MEX",
   "GDL",
@@ -190,7 +190,7 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-seul-20270119-68c5c2f9/"
   },
   {
-   "id": "1913a769998cb52f5ba18fe3e2223ee3",
+   "id": "9f72ec509465649b12f503464aecb16e",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -202,12 +202,12 @@
    "logo_tipo": "",
    "price": 17167.0,
    "currency": "MXN",
-   "departure_at": "2027-06-07T17:05:00-05:00",
+   "departure_at": "2027-06-05T17:05:00-05:00",
    "return_at": "",
    "duration": 1000,
-   "link": "https://www.aviasales.com/search/MEX0706IST1?t=AM18123879001812480300001000MEXCDGIST_1913a769998cb52f5ba18fe3e2223ee3_71015&search_date=19122026&expected_price_uuid=01a28d9d-7570-8031-6a0d-5ab5adbdff05&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=cuVn0LUpwj5omx2lp4u3Cg&expected_price_source=share&expected_price_currency=mxn&expected_price=17167",
+   "link": "https://www.aviasales.com/search/MEX0506IST1?t=AM18122151001812307500001000MEXCDGIST_9f72ec509465649b12f503464aecb16e_71015&search_date=19122026&expected_price_uuid=01a28d7a-e1c0-8031-2ebd-a80e4c502f87&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=cuVn0LUpwj5omx2lp4u3Cg&expected_price_source=share&expected_price_currency=mxn&expected_price=17167",
    "title": "Flight deals from Mexico City to Istanbul",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270607-1913a769/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270605-9f72ec50/"
   }
  ]
 }

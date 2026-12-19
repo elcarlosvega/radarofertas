@@ -1,6 +1,6 @@
 {
- "generated_at": 1797663907.764478,
- "generated_at_str": "19/12/2026 01:05",
+ "generated_at": 1797667489.398014,
+ "generated_at_str": "19/12/2026 02:04",
  "thresholds": {
   "min_pct": 25.0,
   "min_amount": 1500.0
@@ -325,7 +325,7 @@
    "starts": "2026-12-15T06:00:00.000Z",
    "ends": "2026-12-28T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1797663907.764478,
+   "first_seen": 1797663915.9299278,
    "h_dias": 6,
    "h_min": 1199.0,
    "h_ayer": 1549.0
@@ -651,7 +651,7 @@
    "starts": "2026-12-19T06:00:00.000Z",
    "ends": "2026-12-20T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1797663907.764478,
+   "first_seen": 1797663915.9299278,
    "h_dias": 84,
    "h_min": 15999.0,
    "h_min7": 15999.0
@@ -784,7 +784,7 @@
    "starts": "2026-12-19T06:00:00.000Z",
    "ends": "2026-12-20T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1797663907.764478,
+   "first_seen": 1797663915.9299278,
    "h_dias": 31,
    "h_min": 22999.0,
    "h_min7": 22999.0
@@ -1650,25 +1650,6 @@
    "h_min": 797.3,
    "h_ayer": 797.3,
    "h_min7": 797.3
-  },
-  {
-   "id": "538402",
-   "name": "Herradura Reposado Tequila 950 ml",
-   "url": "https://www.costco.com.mx/Licores-y-Gourmet/Licores/Tequila/Herradura-Reposado-Tequila-950-ml/p/538402",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/hf9/h09/12463993258014.jpg",
-   "category": "Licores y Gourmet",
-   "price_old": 1099.0,
-   "price_new": 769.3,
-   "pct": 30.0,
-   "amount": 329.7,
-   "starts": "2026-11-23T06:00:00.000Z",
-   "ends": "2026-12-21T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1795421239.8403583,
-   "h_dias": 72,
-   "h_min": 769.3,
-   "h_ayer": 769.3,
-   "h_min7": 769.3
   },
   {
    "id": "631538",
@@ -2932,6 +2913,25 @@
    "h_ayer": 15999.0,
    "h_min7": 15999.0,
    "h_min90": 15999.0
+  },
+  {
+   "id": "1942257",
+   "name": "Marcy Gimnasio Multifuncional",
+   "url": "https://www.costco.com.mx/Deportes/Aparatos-de-Ejercicio/Estaciones-de-Gimnasio/Marcy-Gimnasio-Multifuncional/p/1942257",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h9c/h81/380667631108126.jpg",
+   "category": "Deportes",
+   "price_old": 10999.0,
+   "price_new": 7999.0,
+   "pct": 27.3,
+   "amount": 3000.0,
+   "starts": "2026-12-14T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797235508.8218617,
+   "h_dias": 63,
+   "h_min": 6999.0,
+   "h_ayer": 7999.0,
+   "h_min7": 7999.0
   },
   {
    "id": "702184",
@@ -4759,6 +4759,25 @@
    "h_ayer": 2999.0,
    "h_min7": 2999.0,
    "h_min90": 2999.0
+  },
+  {
+   "id": "692480",
+   "name": "The Yamazaki Single Malt 12 Años Whisky Japonés 700 ml",
+   "url": "https://www.costco.com.mx/Licores-y-Gourmet/Licores/Whisky/The-Yamazaki-Single-Malt-12-Anos-Whisky-Japones-700-ml/p/692480",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/hfd/h00/311217329831966.jpg",
+   "category": "Licores y Gourmet",
+   "price_old": 3999.0,
+   "price_new": 2999.25,
+   "pct": 25.0,
+   "amount": 999.75,
+   "starts": "2026-12-15T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797347109.245006,
+   "h_dias": 23,
+   "h_min": 2799.3,
+   "h_ayer": 2999.25,
+   "h_min7": 2999.25
   },
   {
    "id": "704767",
@@ -9225,7 +9244,7 @@
    "starts": "2026-12-19T06:00:00.000Z",
    "ends": "2026-12-28T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1797663907.764478,
+   "first_seen": 1797663915.9299278,
    "h_dias": 30,
    "h_min": 36999.0,
    "h_min7": 36999.0
@@ -9282,7 +9301,7 @@
    "starts": "2026-12-19T06:00:00.000Z",
    "ends": "2026-12-20T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1797663907.764478,
+   "first_seen": 1797663915.9299278,
    "h_dias": 11,
    "h_min": 34499.0,
    "h_min7": 34499.0
@@ -9615,7 +9634,7 @@
    "starts": "2026-12-19T06:00:00.000Z",
    "ends": "2026-12-20T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1797663907.764478,
+   "first_seen": 1797663915.9299278,
    "h_dias": 49,
    "h_min": 49999.0,
    "h_min7": 49999.0
@@ -9671,7 +9690,7 @@
    "starts": "2026-12-19T06:00:00.000Z",
    "ends": "2026-12-20T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1797663907.764478,
+   "first_seen": 1797663915.9299278,
    "h_dias": 34,
    "h_min": 24999.0,
    "h_min7": 29999.0
@@ -10043,7 +10062,7 @@
    "starts": "2026-12-19T06:00:00.000Z",
    "ends": "2026-12-28T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1797663907.764478,
+   "first_seen": 1797663915.9299278,
    "h_dias": 67,
    "h_min": 33999.0,
    "h_min7": 34999.0
@@ -10061,7 +10080,7 @@
    "starts": "2026-12-19T06:00:00.000Z",
    "ends": "2026-12-28T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1797663907.764478,
+   "first_seen": 1797663915.9299278,
    "h_dias": 82,
    "h_min": 33999.0,
    "h_min7": 34999.0
@@ -10079,7 +10098,7 @@
    "starts": "2026-12-19T06:00:00.000Z",
    "ends": "2026-12-28T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1797663907.764478,
+   "first_seen": 1797663915.9299278,
    "h_dias": 73,
    "h_min": 34999.0,
    "h_min7": 34999.0
@@ -10547,7 +10566,7 @@
    "starts": "2026-12-19T06:00:00.000Z",
    "ends": "2026-12-28T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1797663907.764478,
+   "first_seen": 1797663915.9299278,
    "h_dias": 52,
    "h_min": 22999.0,
    "h_min7": 22999.0
@@ -10565,7 +10584,7 @@
    "starts": "2026-12-19T06:00:00.000Z",
    "ends": "2026-12-28T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1797663907.764478,
+   "first_seen": 1797663915.9299278,
    "h_dias": 77,
    "h_min": 22999.0,
    "h_min7": 22999.0
@@ -10583,7 +10602,7 @@
    "starts": "2026-12-19T06:00:00.000Z",
    "ends": "2026-12-28T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1797663907.764478,
+   "first_seen": 1797663915.9299278,
    "h_dias": 74,
    "h_min": 22999.0,
    "h_min7": 22999.0
@@ -10782,6 +10801,25 @@
    "h_min7": 10899.0
   },
   {
+   "id": "2749064",
+   "name": "Dyson, Secadora Supersonic Nural, Incluye sérum post-estilizado",
+   "url": "https://www.costco.com.mx/Salud-y-Belleza/Belleza-y-Cuidado-Personal/Cuidado-del-Cabello/Dyson-Secadora-Supersonic-Nural-Incluye-serum-post-estilizado/p/2749064",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h18/hb7/502211957882910.jpg",
+   "category": "Salud y Belleza",
+   "price_old": 9299.0,
+   "price_new": 7299.0,
+   "pct": 21.5,
+   "amount": 2000.0,
+   "starts": "2026-12-03T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1796285118.984071,
+   "h_dias": 35,
+   "h_min": 6499.0,
+   "h_ayer": 7299.0,
+   "h_min7": 7299.0
+  },
+  {
    "id": "648101",
    "name": "Casio Celviano Piano Digital",
    "url": "https://www.costco.com.mx/Electronicos/Instrumentos-Musicales/Pianos-y-Teclados/Casio-Celviano-Piano-Digital/p/648101",
@@ -10956,6 +10994,25 @@
    "h_ayer": 10999.0,
    "h_min7": 10999.0,
    "h_min90": 10799.0
+  },
+  {
+   "id": "3847868",
+   "name": "Dyson, Multiestilizador Airwrap I.d. incluye sérum post-estilizado",
+   "url": "https://www.costco.com.mx/Salud-y-Belleza/Belleza-y-Cuidado-Personal/Cuidado-del-Cabello/Dyson-Multiestilizador-Airwrap-Id-incluye-serum-post-estilizado/p/3847868",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/ha5/hd5/502211960897566.jpg",
+   "category": "Salud y Belleza",
+   "price_old": 12599.0,
+   "price_new": 9899.0,
+   "pct": 21.4,
+   "amount": 2700.0,
+   "starts": "2026-11-16T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1794949548.7839646,
+   "h_dias": 52,
+   "h_min": 9899.0,
+   "h_ayer": 9899.0,
+   "h_min7": 9899.0
   },
   {
    "id": "647965",
@@ -11814,6 +11871,25 @@
    "h_min90": 14999.0
   },
   {
+   "id": "679555",
+   "name": "Dyson Aspiradora Inalámbrica V15 Detect Extra",
+   "url": "https://www.costco.com.mx/Electrodomesticos/Electrodomesticos-del-Hogar/Aspiradoras/Dyson-Aspiradora-Inalambrica-V15-Detect-Extra/p/679555",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h46/h70/167820260474910.jpg",
+   "category": "Electrodomesticos",
+   "price_old": 15999.0,
+   "price_new": 12799.0,
+   "pct": 20.0,
+   "amount": 3200.0,
+   "starts": "2026-12-07T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1796630726.303228,
+   "h_dias": 77,
+   "h_min": 11999.0,
+   "h_ayer": 12799.0,
+   "h_min7": 12799.0
+  },
+  {
    "id": "688026",
    "name": "América, Bliss, Juego de Colchón y Box Queen Size",
    "url": "https://www.costco.com.mx/Muebles/Colchones-y-Box/Queen-Size/America-Bliss-Juego-de-Colchon-y-Box-Queen-Size/p/688026",
@@ -11852,6 +11928,26 @@
    "h_ayer": 12799.0,
    "h_min7": 12799.0,
    "h_min90": 11499.0
+  },
+  {
+   "id": "1856726",
+   "name": "NordicTrack Caminadora T Series 7",
+   "url": "https://www.costco.com.mx/Deportes/Aparatos-de-Ejercicio/Caminadoras/NordicTrack-Caminadora-T-Series-7/p/1856726",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/he2/h23/472881201578014.jpg",
+   "category": "Deportes",
+   "price_old": 14999.0,
+   "price_new": 11999.0,
+   "pct": 20.0,
+   "amount": 3000.0,
+   "starts": "2026-12-14T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797231915.9768093,
+   "h_dias": 120,
+   "h_min": 9999.0,
+   "h_ayer": 11999.0,
+   "h_min7": 10999.0,
+   "h_min90": 9999.0
   },
   {
    "id": "687078",
@@ -16712,7 +16808,7 @@
    "starts": "2026-12-19T06:00:00.000Z",
    "ends": "2026-12-20T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1797663907.764478,
+   "first_seen": 1797663915.9299278,
    "h_dias": 14,
    "h_min": 52999.0,
    "h_min7": 52999.0
@@ -16735,6 +16831,24 @@
    "h_min": 11999.0,
    "h_ayer": 12799.0,
    "h_min7": 12799.0
+  },
+  {
+   "id": "707059",
+   "name": "Apple Watch Ultra 4 (GPS + Celular) 49mm Titanio Natural + Correa Milanese Titanio - Talla L",
+   "url": "https://www.costco.com.mx/Electronicos/Apple/Apple-Watch/Apple-Watch-Ultra-4-GPS-Celular-49mm-Titanio-Natural-Correa-Milanese-Titanio-Talla-L/p/707059",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/hcc/ha6/509690051067934.jpg",
+   "category": "Electronicos",
+   "price_old": 21499.0,
+   "price_new": 18999.0,
+   "pct": 11.6,
+   "amount": 2500.0,
+   "starts": "2026-12-18T06:00:00.000Z",
+   "ends": "2026-12-21T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797577517.5310602,
+   "h_dias": 6,
+   "h_min": 16499.0,
+   "h_ayer": 16499.0
   },
   {
    "id": "707062",
@@ -17426,7 +17540,7 @@
    "starts": "2026-12-19T06:00:00.000Z",
    "ends": "2026-12-20T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1797663907.764478,
+   "first_seen": 1797663915.9299278,
    "h_dias": 26,
    "h_min": 38999.0,
    "h_min7": 42699.0

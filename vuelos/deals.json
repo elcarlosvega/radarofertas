@@ -1,6 +1,6 @@
 {
- "generated_at": 1797692642.537381,
- "generated_at_str": "19/12/2026 09:04",
+ "generated_at": 1797696242.508461,
+ "generated_at_str": "19/12/2026 10:04",
  "origins": [
   "MEX",
   "GDL",
@@ -50,24 +50,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270116-1074c274/"
   },
   {
-   "id": "37c81d5dc6beb62d9ed1b1f2607ce450",
+   "id": "c05e4c4c87891f4d3a1a23a5b6ec7852",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "TGZ",
-   "destination_name": "Tuxtla Gutiérrez",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
-   "logo_tipo": "",
-   "price": 1101.0,
+   "destination": "SJD",
+   "destination_name": "Los Cabos",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 1061.0,
    "currency": "MXN",
-   "departure_at": "2027-02-19T06:30:00-06:00",
+   "departure_at": "2027-03-01T12:11:00-06:00",
    "return_at": "",
-   "duration": 490,
-   "link": "https://www.aviasales.com/search/MEX1902TGZ1?t=Y418030186001803048000000490TLCCUNTGZ_37c81d5dc6beb62d9ed1b1f2607ce450_4556&search_date=19122026&expected_price_uuid=01a28da3-1b7e-8030-a38c-115fef890c3b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OB3lKaUP7Pj5F_H9ialwpA&expected_price_source=share&expected_price_currency=mxn&expected_price=1101",
-   "title": "Flight deals from Mexico City to Tuxtla Gutierrez",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tuxtla-gutierrez-20270219-37c81d5d/"
+   "duration": 127,
+   "link": "https://www.aviasales.com/search/MEX0103SJD1?t=VB18039030601803907080000127TLCSJD_c05e4c4c87891f4d3a1a23a5b6ec7852_4387&search_date=19122026&expected_price_uuid=01a28ee4-93bb-8030-2df1-679f9e4ac87e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-qzfGqUqTJjnqP517HALRA&expected_price_source=share&expected_price_currency=mxn&expected_price=1061",
+   "title": "Flight deals from Mexico City to San Jose Del Cabo",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-los-cabos-20270301-c05e4c4c/"
   },
   {
    "id": "5d1f0ac7d04846a2f5eb5d302458267b",
@@ -110,24 +110,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ciudad-de-panama-20270107-ae063235/"
   },
   {
-   "id": "0d085541f068d06bd67cd42882b0d601",
+   "id": "5cb8a27e229525099b39984fb7376964",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
    "destination": "LIM",
    "destination_name": "Lima",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
-   "logo_tipo": "",
-   "price": 5007.0,
+   "airline": "DM",
+   "airline_title": "Arajet",
+   "logo": "https://pics.avs.io/600/232/DM.png",
+   "logo_tipo": "lockup",
+   "price": 4486.0,
    "currency": "MXN",
-   "departure_at": "2027-01-14T22:00:00-06:00",
+   "departure_at": "2027-04-01T10:06:00-06:00",
    "return_at": "",
-   "duration": 355,
-   "link": "https://www.aviasales.com/search/MEX1401LIM1?t=Y417999640001799988900000355MEXLIM_0d085541f068d06bd67cd42882b0d601_20714&search_date=19122026&expected_price_uuid=01a28d99-d001-8030-2a9d-b1755da27f39&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=AfVV86GkYWKy9Hv5LaMWAA&expected_price_source=share&expected_price_currency=mxn&expected_price=5007",
+   "duration": 804,
+   "link": "https://www.aviasales.com/search/MEX0104LIM1?t=DM18065739601806625800000804NLUPUJLIM_5cb8a27e229525099b39984fb7376964_18555&search_date=19122026&expected_price_uuid=01a28e04-f422-8040-617e-2f6828df315f&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=1Nn97LobLgrVHLgii9F-WQ&expected_price_source=share&expected_price_currency=mxn&expected_price=4485",
    "title": "Flight deals from Mexico City to Lima",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-lima-20270114-0d085541/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-lima-20270401-5cb8a27e/"
   },
   {
    "id": "c5484824b28df9c5fe60bbbbf2a63c2e",
@@ -190,24 +190,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-santiago-de-chile-20270301-887fa6a0/"
   },
   {
-   "id": "9f72ec509465649b12f503464aecb16e",
+   "id": "96dc336167f4d14d0299919ec858f275",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "IST",
-   "destination_name": "Estambul",
+   "destination": "SEL",
+   "destination_name": "Seúl",
    "airline": "AM",
    "airline_title": "Aeromexico",
    "logo": "https://pics.avs.io/600/106/AM.png",
    "logo_tipo": "",
-   "price": 17167.0,
+   "price": 13380.0,
    "currency": "MXN",
-   "departure_at": "2027-06-05T17:05:00-05:00",
+   "departure_at": "2027-01-16T20:05:00-06:00",
    "return_at": "",
-   "duration": 1000,
-   "link": "https://www.aviasales.com/search/MEX0506IST1?t=AM18122151001812307500001000MEXCDGIST_9f72ec509465649b12f503464aecb16e_71015&search_date=19122026&expected_price_uuid=01a28d7a-e1c0-8031-2ebd-a80e4c502f87&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=cuVn0LUpwj5omx2lp4u3Cg&expected_price_source=share&expected_price_currency=mxn&expected_price=17167",
-   "title": "Flight deals from Mexico City to Istanbul",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270605-9f72ec50/"
+   "duration": 1145,
+   "link": "https://www.aviasales.com/search/MEX1601SEL1?t=AM18001299001800252600001145MEXICN_96dc336167f4d14d0299919ec858f275_55350&search_date=19122026&expected_price_uuid=01a28ee7-62b8-8030-a6e7-e72044ac872b&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=3ylSEfNKyOlF26jsHh6iug&expected_price_source=share&expected_price_currency=mxn&expected_price=13380",
+   "title": "Flight deals from Mexico City to Seoul",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-seul-20270116-96dc3361/"
   }
  ]
 }

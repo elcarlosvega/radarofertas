@@ -1,6 +1,6 @@
 {
- "generated_at": 1797800647.9957519,
- "generated_at_str": "20/12/2026 15:04",
+ "generated_at": 1797804242.9045804,
+ "generated_at_str": "20/12/2026 16:04",
  "origins": [
   "MEX",
   "GDL",
@@ -90,6 +90,26 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-san-jose-20270414-7057569d/"
   },
   {
+   "id": "d2e817e758b500e5cd0962c5f5687315",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "CTG",
+   "destination_name": "Cartagena de Indias",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 3337.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-25T19:23:00-06:00",
+   "return_at": "",
+   "duration": 239,
+   "link": "https://www.aviasales.com/search/MEX2512CTG1?t=VB17982265801798244520000239NLUCTG_d2e817e758b500e5cd0962c5f5687315_13871&search_date=20122026&expected_price_uuid=01a29553-d595-8040-2b21-74b5c989f642&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zUtWGsQhGQFLp1xCMrmZdA&expected_price_source=share&expected_price_currency=mxn&expected_price=3337",
+   "title": "Flight deals from Mexico City to Cartagena",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cartagena-de-indias-20261225-d2e817e7/"
+  },
+  {
    "id": "223e7feab101f25acd10c2d23b40f312",
    "kind": "flight",
    "origin": "MEX",
@@ -105,7 +125,7 @@
    "departure_at": "2026-12-25T19:23:00-06:00",
    "return_at": "",
    "duration": 260,
-   "link": "https://www.aviasales.com/search/MEX2512MDE1?t=VB17982265801798245780000260NLUMDE_223e7feab101f25acd10c2d23b40f312_16809&search_date=20122026&expected_price_uuid=01a29522-c412-8040-2783-217846033e66&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mW1rasWUvRt2xdQzl0DsLQ&expected_price_source=share&expected_price_currency=mxn&expected_price=4043",
+   "link": "https://www.aviasales.com/search/MEX2512MDE1?t=VB17982265801798245780000260NLUMDE_223e7feab101f25acd10c2d23b40f312_16809&search_date=20122026&expected_price_uuid=01a29542-15fd-8040-27d3-25ee3fa96fe1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mW1rasWUvRt2xdQzl0DsLQ&expected_price_source=share&expected_price_currency=mxn&expected_price=4043",
    "title": "Flight deals from Mexico City to Medellin",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-medellin-20261225-223e7fea/"
   },
@@ -130,7 +150,7 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-buenos-aires-20261224-dbf47a83/"
   },
   {
-   "id": "0864d8417fc83c05cfaeb19485dd656c",
+   "id": "07b79f6f1b2fec46a3be5be96ea85eae",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -140,14 +160,14 @@
    "airline_title": "Aeromexico",
    "logo": "https://pics.avs.io/600/106/AM.png",
    "logo_tipo": "",
-   "price": 13015.0,
+   "price": 13841.0,
    "currency": "MXN",
-   "departure_at": "2027-01-26T18:35:00-06:00",
+   "departure_at": "2027-01-20T18:35:00-06:00",
    "return_at": "",
    "duration": 1235,
-   "link": "https://www.aviasales.com/search/MEX2601SEL1?t=AM18009885001801116600001235MEXMTYICN_0864d8417fc83c05cfaeb19485dd656c_54101&search_date=20122026&expected_price_uuid=01a29495-462e-8030-abea-e5041c01bcb0&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=-SaBHcsN9BDDAN2daIPNkQ&expected_price_source=share&expected_price_currency=mxn&expected_price=13015",
+   "link": "https://www.aviasales.com/search/MEX2001SEL1?t=AM18004701001800598200001235MEXMTYICN_07b79f6f1b2fec46a3be5be96ea85eae_57541&search_date=20122026&expected_price_uuid=01a2956c-38fa-8030-a77f-3ff9d70fddb6&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=-SaBHcsN9BDDAN2daIPNkQ&expected_price_source=share&expected_price_currency=mxn&expected_price=13841",
    "title": "Flight deals from Mexico City to Seoul",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-seul-20270126-0864d841/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-seul-20270120-07b79f6f/"
   },
   {
    "id": "d752508e103048dce718675a9fb0b3a4",
@@ -168,26 +188,6 @@
    "link": "https://www.aviasales.com/search/MEX2004IST1?t=AM18082407001808340300001120MEXCDGIST_d752508e103048dce718675a9fb0b3a4_71037&search_date=20122026&expected_price_uuid=01a29525-5b6f-8031-6483-005a28767c3a&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=1Qr7tmsPjn-wjTT71Ds8cQ&expected_price_source=share&expected_price_currency=mxn&expected_price=17088",
    "title": "Flight deals from Mexico City to Istanbul",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270420-d752508e/"
-  },
-  {
-   "id": "ca89c5717372dd64de9dda001dfede88",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "TYO",
-   "destination_name": "Tokio",
-   "airline": "AM",
-   "airline_title": "Aeromexico",
-   "logo": "https://pics.avs.io/600/106/AM.png",
-   "logo_tipo": "",
-   "price": 20737.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-12T22:00:00-06:00",
-   "return_at": "",
-   "duration": 1050,
-   "link": "https://www.aviasales.com/search/MEX1201TYO1?t=AM17997912001799908200001050MEXMTYNRT_ca89c5717372dd64de9dda001dfede88_86202&search_date=20122026&expected_price_uuid=01a29415-69b7-8031-6a62-fdf3376cbb84&static_fare_key=TY%7CP1%7CH1%7CL1_2_50%7CCH0%7CR0%7CTBC1&itinerary_key=0qiN9XM-tlN4z-R4Zt6iGg&expected_price_source=share&expected_price_currency=mxn&expected_price=20737",
-   "title": "Flight deals from Mexico City to Tokyo",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tokio-20270112-ca89c571/"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "generated_at": 1797771843.1232636,
- "generated_at_str": "20/12/2026 07:04",
+ "generated_at": 1797775442.6359076,
+ "generated_at_str": "20/12/2026 08:04",
  "origins": [
   "MEX",
   "GDL",
@@ -90,44 +90,24 @@
    "micro": "/oferta/vuelos/vuelo-guadalajara-cancun-20261222-01525553/"
   },
   {
-   "id": "a97d0f04b440831674a71523e51085cd",
+   "id": "44639df7162c7ef18977e18d9070b238",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "GUA",
-   "destination_name": "Guatemala",
+   "destination": "MDE",
+   "destination_name": "Medellín",
    "airline": "VB",
    "airline_title": "Viva Aerobus",
    "logo": "https://pics.avs.io/600/310/VB.png",
    "logo_tipo": "lockup",
-   "price": 3501.0,
+   "price": 3394.0,
    "currency": "MXN",
-   "departure_at": "2026-12-24T20:05:00-06:00",
+   "departure_at": "2027-02-17T19:31:00-06:00",
    "return_at": "",
-   "duration": 1057,
-   "link": "https://www.aviasales.com/search/MEX2412GUA1?t=VB17981427001798206120001057NLUCUNGUA_a97d0f04b440831674a71523e51085cd_14482&search_date=20122026&expected_price_uuid=01a29239-e0fa-8030-a4f3-c7d07b59c6a5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qHfHQK6TyyOz_vryzKC2WQ&expected_price_source=share&expected_price_currency=mxn&expected_price=3501",
-   "title": "Flight deals from Mexico City to Guatemala City",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guatemala-20261224-a97d0f04/"
-  },
-  {
-   "id": "44232ff1c3b5f6bf58994d9bf0ccce78",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "BOG",
-   "destination_name": "Bogotá",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
-   "logo_tipo": "",
-   "price": 4425.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-13T00:45:00-06:00",
-   "return_at": "",
-   "duration": 266,
-   "link": "https://www.aviasales.com/search/MEX1301BOG1?t=Y417998011001799820660000266NLUBOG_44232ff1c3b5f6bf58994d9bf0ccce78_18368&search_date=20122026&expected_price_uuid=01a292a4-2266-8030-69a8-e0a85ec63a16&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LdzqgVdAwq03V9TQBIt9hQ&expected_price_source=share&expected_price_currency=mxn&expected_price=4425",
-   "title": "Flight deals from Mexico City to Bogota",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-bogota-20270113-44232ff1/"
+   "duration": 259,
+   "link": "https://www.aviasales.com/search/MEX1702MDE1?t=VB18028926601802911800000259NLUMDE_44639df7162c7ef18977e18d9070b238_14086&search_date=20122026&expected_price_uuid=01a29388-3db6-8040-6a57-3df707a7c8a4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PtbjSUmT0mjO5d6jGqiCaA&expected_price_source=share&expected_price_currency=mxn&expected_price=3394",
+   "title": "Flight deals from Mexico City to Medellin",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-medellin-20270217-44639df7/"
   },
   {
    "id": "480174572b740f96f340b261b48e4e1f",
@@ -208,6 +188,26 @@
    "link": "https://www.aviasales.com/search/MEX2001MGA1?t=AM18004347001800444600000165MEXMGA_08bddbce2d61795d9f3ba5df4a13b862_46996&search_date=20122026&expected_price_uuid=01a2928e-bc11-8030-2535-636b57dd6da4&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=GL5RW-0T0ZcF0SLv0X3t5w&expected_price_source=share&expected_price_currency=mxn&expected_price=11361",
    "title": "Flight deals from Mexico City to Managua",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-managua-20270120-08bddbce/"
+  },
+  {
+   "id": "68c5c2f9a6777b6cd88da097022129f4",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "SEL",
+   "destination_name": "Seúl",
+   "airline": "AM",
+   "airline_title": "Aeromexico",
+   "logo": "https://pics.avs.io/600/106/AM.png",
+   "logo_tipo": "",
+   "price": 13035.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-19T18:35:00-06:00",
+   "return_at": "",
+   "duration": 1235,
+   "link": "https://www.aviasales.com/search/MEX1901SEL1?t=AM18003837001800511800001235MEXMTYICN_68c5c2f9a6777b6cd88da097022129f4_54101&search_date=20122026&expected_price_uuid=01a2938f-4316-8040-2777-9fcec913f3ca&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=-SaBHcsN9BDDAN2daIPNkQ&expected_price_source=share&expected_price_currency=mxn&expected_price=13035",
+   "title": "Flight deals from Mexico City to Seoul",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-seul-20270119-68c5c2f9/"
   }
  ]
 }

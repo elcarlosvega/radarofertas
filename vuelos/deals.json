@@ -1,6 +1,6 @@
 {
- "generated_at": 1797753843.262204,
- "generated_at_str": "20/12/2026 02:04",
+ "generated_at": 1797757442.6084054,
+ "generated_at_str": "20/12/2026 03:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,26 +9,6 @@
   "VER"
  ],
  "deals": [
-  {
-   "id": "d7942b5cf67ef964fe39e79407f42b3e",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "PXM",
-   "destination_name": "Puerto Escondido",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
-   "logo_tipo": "",
-   "price": 1147.0,
-   "currency": "MXN",
-   "departure_at": "2027-10-04T11:10:00-05:00",
-   "return_at": "",
-   "duration": 76,
-   "link": "https://www.aviasales.com/search/MEX0410PXM1?t=Y418226482001822652760000076MEXPXM_d7942b5cf67ef964fe39e79407f42b3e_4745&search_date=20122026&expected_price_uuid=01a29200-9079-8030-66bf-6e9c8e7a7713&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Gs2cF7PKEQYiEXMk_4s_MQ&expected_price_source=share&expected_price_currency=mxn&expected_price=1147",
-   "title": "Flight deals from Mexico City to Puerto Escondido",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-puerto-escondido-20271004-d7942b5c/"
-  },
   {
    "id": "4920c783b5da6d3fd87961e5bff9f529",
    "kind": "flight",
@@ -108,6 +88,26 @@
    "link": "https://www.aviasales.com/search/MEX0403DXB1?t=SV18041806801804338000002022NLUGDLEWRJFKJEDDXB_9dd9b53cf17021754adf73636e46db05_46026&search_date=20122026&expected_price_uuid=01a291a9-7a03-8040-6898-132bfbb213f9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VA5TMhlmZB6wkuwM02yEAw&expected_price_source=share&expected_price_currency=mxn&expected_price=11126",
    "title": "Flight deals from Mexico City to Dubai",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-dubai-20270304-9dd9b53c/"
+  },
+  {
+   "id": "08bddbce2d61795d9f3ba5df4a13b862",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "MGA",
+   "destination_name": "Managua",
+   "airline": "AM",
+   "airline_title": "Aeromexico",
+   "logo": "https://pics.avs.io/600/106/AM.png",
+   "logo_tipo": "",
+   "price": 11361.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-20T08:45:00-06:00",
+   "return_at": "",
+   "duration": 165,
+   "link": "https://www.aviasales.com/search/MEX2001MGA1?t=AM18004347001800444600000165MEXMGA_08bddbce2d61795d9f3ba5df4a13b862_46996&search_date=20122026&expected_price_uuid=01a2928e-bc11-8030-2535-636b57dd6da4&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=GL5RW-0T0ZcF0SLv0X3t5w&expected_price_source=share&expected_price_currency=mxn&expected_price=11361",
+   "title": "Flight deals from Mexico City to Managua",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-managua-20270120-08bddbce/"
   },
   {
    "id": "3f27d3639a606d1ae5518d1215ecf5b8",

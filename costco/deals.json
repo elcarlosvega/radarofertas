@@ -1,6 +1,6 @@
 {
- "generated_at": 1797876309.453082,
- "generated_at_str": "21/12/2026 12:05",
+ "generated_at": 1797883441.701161,
+ "generated_at_str": "21/12/2026 14:04",
  "thresholds": {
   "min_pct": 25.0,
   "min_amount": 1500.0
@@ -2960,7 +2960,7 @@
    "starts": "2026-12-21T06:00:00.000Z",
    "ends": "2026-12-25T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1797876309.453082,
+   "first_seen": 1797876317.6968179,
    "h_dias": 1,
    "h_min": 54999.0
   },
@@ -8667,7 +8667,7 @@
    "starts": "2026-12-21T06:00:00.000Z",
    "ends": "2027-01-19T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1797876309.453082,
+   "first_seen": 1797876317.6968179,
    "h_dias": 12,
    "h_min": 1349.25,
    "h_min7": 1349.25
@@ -9695,7 +9695,7 @@
    "starts": "2026-12-21T06:00:00.000Z",
    "ends": "2027-01-18T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1797876309.453082,
+   "first_seen": 1797876317.6968179,
    "h_dias": 32,
    "h_min": 996.75,
    "h_min7": 996.75
@@ -13424,25 +13424,6 @@
    "h_min7": 6499.0
   },
   {
-   "id": "674755",
-   "name": "Epiphone, Paquete Guitarra Eléctrica Les Paul Edición Sunburst",
-   "url": "https://www.costco.com.mx/Electronicos/Instrumentos-Musicales/Instrumentos-de-Cuerda/Epiphone-Paquete-Guitarra-Electrica-Les-Paul-Edicion-Sunburst/p/674755",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/hde/h92/120703038226462.jpg",
-   "category": "Electronicos",
-   "price_old": 7999.0,
-   "price_new": 6499.0,
-   "pct": 18.8,
-   "amount": 1500.0,
-   "starts": "2026-12-07T06:00:00.000Z",
-   "ends": "2027-01-01T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1796630726.303228,
-   "h_dias": 69,
-   "h_min": 6499.0,
-   "h_ayer": 6499.0,
-   "h_min7": 6499.0
-  },
-  {
    "id": "648337",
    "name": "Samsung Campana de Pared 90cm",
    "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Linea-Blanca/Estufas-y-Campanas/Samsung-Campana-de-Pared-90cm/p/648337",
@@ -16250,26 +16231,6 @@
    "h_ayer": 35999.0,
    "h_min7": 33999.0,
    "h_min90": 28999.0
-  },
-  {
-   "id": "674605",
-   "name": "Whirlpool Lavasecadora Eléctrica 20Kg",
-   "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Linea-Blanca/Lavadoras-y-Secadoras/Whirlpool-Lavasecadora-Electrica-20Kg/p/674605",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h6d/hbb/504676863082526.jpg",
-   "category": "Linea Blanca y Cocina",
-   "price_old": 34999.0,
-   "price_new": 29999.0,
-   "pct": 14.3,
-   "amount": 5000.0,
-   "starts": "2026-12-21T06:00:00.000Z",
-   "ends": "2026-12-28T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1797840319.2937095,
-   "h_dias": 111,
-   "h_min": 18999.0,
-   "h_ayer": 28999.0,
-   "h_min7": 28999.0,
-   "h_min90": 18999.0
   },
   {
    "id": "662783",
@@ -19687,24 +19648,6 @@
    "h_min": 119999.0,
    "h_min7": 144999.0,
    "h_min90": 119999.0
-  },
-  {
-   "id": "697596",
-   "name": "DELL Alienware Aurora ACT 1250 Desktop Gaming Tower NVIDIA GeForce RTX 5070 Intel Core Ultra 7 32GB 1TB SSD",
-   "url": "https://www.costco.com.mx/Computadoras-y-Tablets/Computadoras-y-Laptops/Gamers/DELL-Alienware-Aurora-ACT-1250-Desktop-Gaming-Tower-NVIDIA-GeForce-RTX-5070-Intel-Core-Ultra-7-32GB-1TB-SSD/p/697596",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/hd4/hd0/438164201078814.jpg",
-   "category": "Computadoras y Tablets",
-   "price_old": 52999.0,
-   "price_new": 47999.0,
-   "pct": 9.4,
-   "amount": 5000.0,
-   "starts": "2026-12-21T06:00:00.000Z",
-   "ends": "2026-12-22T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1797840319.2937095,
-   "h_dias": 76,
-   "h_min": 46499.0,
-   "h_min7": 47999.0
   },
   {
    "id": "703817",

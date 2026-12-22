@@ -1,6 +1,6 @@
 {
- "generated_at": 1797905042.718759,
- "generated_at_str": "21/12/2026 20:04",
+ "generated_at": 1797908642.4284132,
+ "generated_at_str": "21/12/2026 21:04",
  "origins": [
   "MEX",
   "GDL",
@@ -110,26 +110,6 @@
    "micro": "/oferta/vuelos/vuelo-monterrey-cancun-20270113-dec45022/"
   },
   {
-   "id": "61cc60731ab157be41f870a91a85f961",
-   "kind": "flight",
-   "origin": "GDL",
-   "origin_name": "Guadalajara",
-   "destination": "ORL",
-   "destination_name": "Orlando",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
-   "logo_tipo": "",
-   "price": 4925.0,
-   "currency": "MXN",
-   "departure_at": "2026-12-22T09:00:00-06:00",
-   "return_at": "",
-   "duration": 208,
-   "link": "https://www.aviasales.com/search/GDL2212ORL1?t=Y417979300001797946080000208GDLMCO_61cc60731ab157be41f870a91a85f961_20413&search_date=21122026&expected_price_uuid=01a29a42-1196-8040-6cb7-f7a483dee5a1&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=3yu9G9HUj18vQABQiYdFEw&expected_price_source=share&expected_price_currency=mxn&expected_price=4925",
-   "title": "Flight deals from Guadalajara to Orlando",
-   "micro": "/oferta/vuelos/vuelo-guadalajara-orlando-20261222-61cc6073/"
-  },
-  {
    "id": "7b693d69b9bbd4952adef0e418eb18eb",
    "kind": "flight",
    "origin": "MEX",
@@ -180,12 +160,12 @@
    "airline_title": "Arajet",
    "logo": "https://pics.avs.io/600/232/DM.png",
    "logo_tipo": "lockup",
-   "price": 6677.0,
+   "price": 6675.0,
    "currency": "MXN",
    "departure_at": "2027-01-04T16:46:00-06:00",
    "return_at": "",
    "duration": 826,
-   "link": "https://www.aviasales.com/search/MEX0401BUE1?t=DM17990811601799141520000826NLUPUJEZE_54acc490eb018db663121c1e01d62a6f_27652&search_date=22122026&expected_price_uuid=01a29b0e-c02f-8040-6432-54b4af79d61c&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=hdJWvZ925lhseM22dQRTdA&expected_price_source=share&expected_price_currency=mxn&expected_price=6677",
+   "link": "https://www.aviasales.com/search/MEX0401BUE1?t=DM17990811601799141520000826NLUPUJEZE_54acc490eb018db663121c1e01d62a6f_27652&search_date=22122026&expected_price_uuid=01a29b0e-c02f-8040-6432-54b4af79d61c&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=hdJWvZ925lhseM22dQRTdA&expected_price_source=share&expected_price_currency=mxn&expected_price=6675",
    "title": "Flight deals from Mexico City to Buenos Aires",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-buenos-aires-20270104-54acc490/"
   },
@@ -250,24 +230,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270328-e622d1df/"
   },
   {
-   "id": "ad374020cf4dbfaa9677561ab335fa88",
+   "id": "05ba9d9477fc6747e8f878f1be374790",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "BJS",
-   "destination_name": "Pekín",
-   "airline": "HU",
-   "airline_title": "Hainan Airlines",
-   "logo": "https://pics.avs.io/600/150/HU.png",
+   "destination": "CPT",
+   "destination_name": "Ciudad del Cabo",
+   "airline": "AF",
+   "airline_title": "Air France",
+   "logo": "https://pics.avs.io/600/150/AF.png",
    "logo_tipo": "",
-   "price": 22626.0,
+   "price": 18427.0,
    "currency": "MXN",
-   "departure_at": "2027-01-20T04:55:00-06:00",
+   "departure_at": "2027-02-01T22:20:00-06:00",
    "return_at": "",
-   "duration": 1085,
-   "link": "https://www.aviasales.com/search/MEX2001BJS1?t=HU18004209001800536400001085MEXTIJPEK_ad374020cf4dbfaa9677561ab335fa88_93798&search_date=21122026&expected_price_uuid=01a29aa3-3462-8040-aa69-14c875b699ea&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=WCk7YH5Pr6uDsJubYrMUUA&expected_price_source=share&expected_price_currency=mxn&expected_price=22626",
-   "title": "Flight deals from Mexico City to Beijing",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-pekin-20270120-ad374020/"
+   "duration": 1445,
+   "link": "https://www.aviasales.com/search/MEX0102CPT1?t=AF18015204001801635900001445MEXCDGCPT_05ba9d9477fc6747e8f878f1be374790_76443&search_date=22122026&expected_price_uuid=01a29ba1-dce1-8040-ae83-ea5a2c4efe15&static_fare_key=TY%7CP1%7CH0%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=kTqrPDKaosYHGPMBlkFfMA&expected_price_source=share&expected_price_currency=mxn&expected_price=18427",
+   "title": "Flight deals from Mexico City to Cape Town",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ciudad-del-cabo-20270201-05ba9d94/"
   }
  ]
 }

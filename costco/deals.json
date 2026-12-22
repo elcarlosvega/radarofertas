@@ -1,6 +1,6 @@
 {
- "generated_at": 1797962686.040373,
- "generated_at_str": "22/12/2026 12:04",
+ "generated_at": 1797966325.4630802,
+ "generated_at_str": "22/12/2026 13:05",
  "thresholds": {
   "min_pct": 25.0,
   "min_amount": 1500.0
@@ -2050,7 +2050,7 @@
    "starts": "2026-12-21T06:00:00.000Z",
    "ends": "2027-01-04T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1797962686.040373,
+   "first_seen": 1797962695.2530496,
    "h_dias": 15,
    "h_min": 1348.29,
    "h_min7": 1348.29
@@ -3005,6 +3005,24 @@
    "h_ayer": 54999.0
   },
   {
+   "id": "685135",
+   "name": "LG Refrigerador Instaview 31' French Door",
+   "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Linea-Blanca/Refrigeradores-y-Congeladores/LG-Refrigerador-Instaview-31-French-Door/p/685135",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h69/h3b/237555204554782.jpg",
+   "category": "Linea Blanca y Cocina",
+   "price_old": 76999.0,
+   "price_new": 54999.0,
+   "pct": 28.6,
+   "amount": 22000.0,
+   "starts": "2026-12-21T06:00:00.000Z",
+   "ends": "2027-01-19T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797966325.4630802,
+   "h_dias": 52,
+   "h_min": 47999.0,
+   "h_min7": 54999.0
+  },
+  {
    "id": "674919",
    "name": "LG Lavasecadora Eléctrica 22Kg/13Kg con Pedestal",
    "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Linea-Blanca/Lavadoras-y-Secadoras/LG-Lavasecadora-Electrica-22Kg13Kg-con-Pedestal/p/674919",
@@ -3371,25 +3389,6 @@
    "h_min": 999.0,
    "h_ayer": 999.0,
    "h_min7": 999.0
-  },
-  {
-   "id": "684411",
-   "name": "Samsung Bespoke Centro de Lavado Blanco de Gas 22Kg/24Kg",
-   "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Linea-Blanca/Lavadoras-y-Secadoras/Samsung-Bespoke-Centro-de-Lavado-Blanco-de-Gas-22Kg24Kg/p/684411",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/he1/h4f/452706639675422.jpg",
-   "category": "Linea Blanca y Cocina",
-   "price_old": 42199.0,
-   "price_new": 30199.0,
-   "pct": 28.4,
-   "amount": 12000.0,
-   "starts": "2026-12-21T06:00:00.000Z",
-   "ends": "2026-12-28T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1797840319.2937095,
-   "h_dias": 62,
-   "h_min": 29199.0,
-   "h_ayer": 30199.0,
-   "h_min7": 30199.0
   },
   {
    "id": "647977",
@@ -14614,6 +14613,25 @@
    "h_min7": 22499.0
   },
   {
+   "id": "707540",
+   "name": "Lenovo Idea Tab Pro Gen 2 13\" 3.5K Snapdragon 8S Gen 4 8GB 256GB UFS Gris Nube + Keyboard 2 en 1 & Tab Pen Plus",
+   "url": "https://www.costco.com.mx/Computadoras-y-Tablets/Tablets/Tablets/Lenovo-Idea-Tab-Pro-Gen-2-13-35K-Snapdragon-8S-Gen-4-8GB-256GB-UFS-Gris-Nube-Keyboard-2-en-1-Tab-Pen-Plus/p/707540",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/hca/he9/525869573865502.jpg",
+   "category": "Computadoras y Tablets",
+   "price_old": 14499.0,
+   "price_new": 11999.0,
+   "pct": 17.2,
+   "amount": 2500.0,
+   "starts": "2026-12-21T06:00:00.000Z",
+   "ends": "2026-12-25T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797840319.2937095,
+   "h_dias": 12,
+   "h_min": 11499.0,
+   "h_ayer": 11999.0,
+   "h_min7": 11499.0
+  },
+  {
    "id": "524576",
    "name": "Sealy, Montgomery, Colchón Individual",
    "url": "https://www.costco.com.mx/c/Sealy-Montgomery-Colchon-Individual/p/524576",
@@ -16297,24 +16315,6 @@
    "h_ayer": 25499.0,
    "h_min7": 25499.0,
    "h_min90": 24999.0
-  },
-  {
-   "id": "703093",
-   "name": "NordicTrack Caminadora T Series 10.5",
-   "url": "https://www.costco.com.mx/Deportes/Aparatos-de-Ejercicio/Caminadoras/NordicTrack-Caminadora-T-Series-105/p/703093",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h82/h60/520288637386782.jpg",
-   "category": "Deportes",
-   "price_old": 19999.0,
-   "price_new": 16999.0,
-   "pct": 15.0,
-   "amount": 3000.0,
-   "starts": "2026-12-21T06:00:00.000Z",
-   "ends": "2027-01-19T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1797836710.699885,
-   "h_dias": 2,
-   "h_min": 16999.0,
-   "h_ayer": 16999.0
   },
   {
    "id": "697097",
@@ -19266,25 +19266,6 @@
    "h_min7": 24999.0
   },
   {
-   "id": "5921193",
-   "name": "Violanti, Cama King Gris",
-   "url": "https://www.costco.com.mx/Muebles/Recamara/Bases-de-Cama/Violanti-Cama-King-Gris/p/5921193",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h1a/h67/368463169060894.jpg",
-   "category": "Muebles",
-   "price_old": 13999.0,
-   "price_new": 12499.0,
-   "pct": 10.7,
-   "amount": 1500.0,
-   "starts": "2026-12-21T06:00:00.000Z",
-   "ends": "2027-01-04T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1797840319.2937095,
-   "h_dias": 66,
-   "h_min": 11899.0,
-   "h_ayer": 12499.0,
-   "h_min7": 12499.0
-  },
-  {
    "id": "705978",
    "name": "Bosch Horno Eléctrico 68cm",
    "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Linea-Blanca/Hornos-y-Parrillas/Bosch-Horno-Electrico-68cm/p/705978",
@@ -19479,25 +19460,6 @@
    "name": "Apple Watch Ultra 4 (GPS + Celular) 49mm Titanio Negro + Correa Alpine Borgoña - Talla L",
    "url": "https://www.costco.com.mx/Electronicos/Apple/Apple-Watch/Apple-Watch-Ultra-4-GPS-Celular-49mm-Titanio-Negro-Correa-Alpine-Borgona-Talla-L/p/707067",
    "img": "https://www.costco.com.mx/medias/sys_master/products/he6/hdb/509690028589086.jpg",
-   "category": "Electronicos",
-   "price_old": 18999.0,
-   "price_new": 16999.0,
-   "pct": 10.5,
-   "amount": 2000.0,
-   "starts": "2026-12-21T06:00:00.000Z",
-   "ends": "2027-01-04T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1797840319.2937095,
-   "h_dias": 9,
-   "h_min": 16999.0,
-   "h_ayer": 16999.0,
-   "h_min7": 16999.0
-  },
-  {
-   "id": "707049",
-   "name": "Apple Watch Ultra 4 (GPS + Celular) 49mm Titanio Natural + Correa Ocean Gris Translúcido - Unitalla",
-   "url": "https://www.costco.com.mx/Electronicos/Apple/Apple-Watch/Apple-Watch-Ultra-4-GPS-Celular-49mm-Titanio-Natural-Correa-Ocean-Gris-Translucido-Unitalla/p/707049",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h23/h1e/505913715425310.jpg",
    "category": "Electronicos",
    "price_old": 18999.0,
    "price_new": 16999.0,

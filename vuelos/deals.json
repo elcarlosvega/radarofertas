@@ -1,6 +1,6 @@
 {
- "generated_at": 1797984242.7358344,
- "generated_at_str": "22/12/2026 18:04",
+ "generated_at": 1797987842.6994932,
+ "generated_at_str": "22/12/2026 19:04",
  "origins": [
   "MEX",
   "GDL",
@@ -70,26 +70,6 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270112-14dea311/"
   },
   {
-   "id": "bd481eac89bfdf196f7c17ba43f42f3f",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "MID",
-   "destination_name": "Mérida",
-   "airline": "AM",
-   "airline_title": "Aeromexico",
-   "logo": "https://pics.avs.io/600/106/AM.png",
-   "logo_tipo": "",
-   "price": 1244.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-05T15:10:00-06:00",
-   "return_at": "",
-   "duration": 109,
-   "link": "https://www.aviasales.com/search/MEX0501MID1?t=AM17991618001799168340000109NLUMID_bd481eac89bfdf196f7c17ba43f42f3f_5153&search_date=22122026&expected_price_uuid=01a29f07-d9a4-8031-66db-0e16b6df2a92&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=M1Udx7fDOofiPs1A7M7cuQ&expected_price_source=share&expected_price_currency=mxn&expected_price=1244",
-   "title": "Flight deals from Mexico City to Merida",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-merida-20270105-bd481eac/"
-  },
-  {
    "id": "c58e2833bb8147b8b8c8a1cd45798aaf",
    "kind": "flight",
    "origin": "GDL",
@@ -110,26 +90,6 @@
    "micro": "/oferta/vuelos/vuelo-guadalajara-ciudad-de-mexico-20261225-c58e2833/"
   },
   {
-   "id": "b702ae52a7677d9a0378a4b82cadb47b",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "GUA",
-   "destination_name": "Guatemala",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
-   "logo_tipo": "",
-   "price": 2512.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-11T18:55:00-06:00",
-   "return_at": "",
-   "duration": 114,
-   "link": "https://www.aviasales.com/search/MEX1101GUA1?t=Y417996937001799700540000114MEXGUA_b702ae52a7677d9a0378a4b82cadb47b_10408&search_date=22122026&expected_price_uuid=01a29eeb-852f-8031-6e99-b1e0cb53c925&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cK71aofVtl7V8UW2Xwg63A&expected_price_source=share&expected_price_currency=mxn&expected_price=2512",
-   "title": "Flight deals from Mexico City to Guatemala City",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guatemala-20270111-b702ae52/"
-  },
-  {
    "id": "bcd811a9f1986471debd03a1ed1464a4",
    "kind": "flight",
    "origin": "MEX",
@@ -148,6 +108,26 @@
    "link": "https://www.aviasales.com/search/MEX2201PUJ1?t=DM18006375001800660540000264NLUPUJ_bcd811a9f1986471debd03a1ed1464a4_14016&search_date=22122026&expected_price_uuid=01a2a006-ac8c-8031-2951-42573d9fdcee&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wzttcNdMf_OV4faXbkV3Zg&expected_price_source=share&expected_price_currency=mxn&expected_price=3383",
    "title": "Flight deals from Mexico City to Punta Cana",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-punta-cana-20270122-bcd811a9/"
+  },
+  {
+   "id": "74fc6f1a26c3d9d78e62d91120da5b9e",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "BOG",
+   "destination_name": "Bogotá",
+   "airline": "AM",
+   "airline_title": "Aeromexico",
+   "logo": "https://pics.avs.io/600/106/AM.png",
+   "logo_tipo": "",
+   "price": 3556.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-31T18:40:00-06:00",
+   "return_at": "",
+   "duration": 290,
+   "link": "https://www.aviasales.com/search/MEX3112BOG1?t=AM17987424001798763400000290MEXBOG_74fc6f1a26c3d9d78e62d91120da5b9e_14731&search_date=23122026&expected_price_uuid=01a2a03e-d8d6-8040-a5aa-d337286c4d88&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oJ2BG4lLI04KFmKhzdVgGg&expected_price_source=share&expected_price_currency=mxn&expected_price=3556",
+   "title": "Flight deals from Mexico City to Bogota",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-bogota-20261231-74fc6f1a/"
   },
   {
    "id": "9a249b8955b3e72ef2513201bf910f67",
@@ -208,6 +188,26 @@
    "link": "https://www.aviasales.com/search/GDL0103MDE1?t=AM18039075601803942300000519GDLMEXMDE_3909396151742a79adcf69ea573bfd94_23226&search_date=22122026&expected_price_uuid=01a29f7a-1910-8031-6b05-e0487ac43537&static_fare_key=TY%7CP0%7CH0%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=93frws5ZDxun7z-qFtWPag&expected_price_source=share&expected_price_currency=mxn&expected_price=5607",
    "title": "Flight deals from Guadalajara to Medellin",
    "micro": "/oferta/vuelos/vuelo-guadalajara-medellin-20270301-39093961/"
+  },
+  {
+   "id": "8366e3ed65266dc5ecf05a98a8283464",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "BUE",
+   "destination_name": "Buenos Aires",
+   "airline": "LA",
+   "airline_title": "LATAM Airlines Group",
+   "logo": "https://pics.avs.io/600/150/LA.png",
+   "logo_tipo": "",
+   "price": 6021.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-30T19:50:00-06:00",
+   "return_at": "",
+   "duration": 710,
+   "link": "https://www.aviasales.com/search/MEX3012BUE1?t=LA17986602001798713600000710MEXSCLEZE_8366e3ed65266dc5ecf05a98a8283464_24944&search_date=23122026&expected_price_uuid=01a2a047-7318-8040-2299-7a7e43ddf0b7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=67YoDh_AOQdOB-Jyp1m7GA&expected_price_source=share&expected_price_currency=mxn&expected_price=6021",
+   "title": "Flight deals from Mexico City to Buenos Aires",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-buenos-aires-20261230-8366e3ed/"
   },
   {
    "id": "9125c916e46facb3b1dc876220bb41d7",

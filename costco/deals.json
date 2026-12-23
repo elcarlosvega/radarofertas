@@ -1,6 +1,6 @@
 {
- "generated_at": 1797980712.9424505,
- "generated_at_str": "22/12/2026 17:05",
+ "generated_at": 1797984285.4566836,
+ "generated_at_str": "22/12/2026 18:04",
  "thresholds": {
   "min_pct": 25.0,
   "min_amount": 1500.0
@@ -4572,7 +4572,7 @@
    "starts": "2026-12-21T06:00:00.000Z",
    "ends": "2027-01-19T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1797980712.9424505,
+   "first_seen": 1797980721.9334543,
    "h_dias": 108,
    "h_min": 11499.0,
    "h_min7": 14999.0,
@@ -14249,7 +14249,7 @@
    "starts": "2026-12-21T06:00:00.000Z",
    "ends": "2026-12-27T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1797980712.9424505,
+   "first_seen": 1797980721.9334543,
    "h_dias": 31,
    "h_min": 8199.0,
    "h_min7": 8199.0
@@ -14267,7 +14267,7 @@
    "starts": "2026-12-21T06:00:00.000Z",
    "ends": "2026-12-27T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1797980712.9424505,
+   "first_seen": 1797980721.9334543,
    "h_dias": 30,
    "h_min": 8199.0,
    "h_min7": 8199.0
@@ -14309,6 +14309,26 @@
    "h_min": 19999.0,
    "h_ayer": 22999.0,
    "h_min7": 22999.0
+  },
+  {
+   "id": "700078",
+   "name": "Montbrook Home, Justine, Sofá Cama",
+   "url": "https://www.costco.com.mx/Muebles/Sofas-y-Sillones/Sofa-Cama/Montbrook-Home-Justine-Sofa-Cama/p/700078",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h7b/h61/399318123216926.jpg",
+   "category": "Muebles",
+   "price_old": 13999.0,
+   "price_new": 11499.0,
+   "pct": 17.9,
+   "amount": 2500.0,
+   "starts": "2026-12-21T06:00:00.000Z",
+   "ends": "2027-01-04T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797840319.2937095,
+   "h_dias": 120,
+   "h_min": 10999.0,
+   "h_ayer": 11499.0,
+   "h_min7": 11499.0,
+   "h_min90": 10999.0
   },
   {
    "id": "648152",
@@ -16341,7 +16361,7 @@
    "starts": "2026-12-21T06:00:00.000Z",
    "ends": "2027-01-04T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1797980712.9424505,
+   "first_seen": 1797980721.9334543,
    "h_dias": 30,
    "h_min": 16899.0,
    "h_min7": 16899.0

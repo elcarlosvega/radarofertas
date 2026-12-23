@@ -1,6 +1,6 @@
 {
- "generated_at": 1798056242.8161364,
- "generated_at_str": "23/12/2026 14:04",
+ "generated_at": 1798059842.7953453,
+ "generated_at_str": "23/12/2026 15:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,6 +9,26 @@
   "VER"
  ],
  "deals": [
+  {
+   "id": "bc2c9840ecd5566f4584c157627ee84d",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "MTY",
+   "destination_name": "Monterrey",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 536.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-31T07:59:00-06:00",
+   "return_at": "",
+   "duration": 601,
+   "link": "https://www.aviasales.com/search/MEX3112MTY1?t=Y417987039401798740000000601TLCGDLMTY_bc2c9840ecd5566f4584c157627ee84d_2237&search_date=23122026&expected_price_uuid=01a2a4a2-e4ce-8030-6261-dc877b956a29&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-eqSPJ-I1ezILqvv8VIvUQ&expected_price_source=share&expected_price_currency=mxn&expected_price=536",
+   "title": "Flight deals from Mexico City to Monterrey",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-monterrey-20261231-bc2c9840/"
+  },
   {
    "id": "1bc455390e4715fb5b37477066e4f0e6",
    "kind": "flight",
@@ -100,12 +120,12 @@
    "airline_title": "Viva Aerobus",
    "logo": "https://pics.avs.io/600/310/VB.png",
    "logo_tipo": "lockup",
-   "price": 1088.0,
+   "price": 1089.0,
    "currency": "MXN",
    "departure_at": "2027-01-13T10:43:00-06:00",
    "return_at": "",
    "duration": 81,
-   "link": "https://www.aviasales.com/search/MEX1301PVR1?t=VB17998369801799841840000081TLCPVR_d40bda8b088873287dc1ad4ee0fc6d74_4543&search_date=23122026&expected_price_uuid=01a2a396-c87a-8030-ad08-f7d3024a4475&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=fMiZcPCPdddFSZEKEOIvqw&expected_price_source=share&expected_price_currency=mxn&expected_price=1088",
+   "link": "https://www.aviasales.com/search/MEX1301PVR1?t=VB17998369801799841840000081TLCPVR_d40bda8b088873287dc1ad4ee0fc6d74_4543&search_date=23122026&expected_price_uuid=01a2a396-c87a-8030-ad08-f7d3024a4475&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=fMiZcPCPdddFSZEKEOIvqw&expected_price_source=share&expected_price_currency=mxn&expected_price=1089",
    "title": "Flight deals from Mexico City to Puerto Vallarta",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-puerto-vallarta-20270113-d40bda8b/"
   },
@@ -170,26 +190,6 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-hermosillo-20261225-5b65dceb/"
   },
   {
-   "id": "cfb75d742c8c61ea23bd8c43053e171e",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "HAV",
-   "destination_name": "La Habana",
-   "airline": "CM",
-   "airline_title": "Copa Airlines",
-   "logo": "https://pics.avs.io/600/150/CM.png",
-   "logo_tipo": "",
-   "price": 5635.0,
-   "currency": "MXN",
-   "departure_at": "2026-12-31T15:30:00-06:00",
-   "return_at": "",
-   "duration": 631,
-   "link": "https://www.aviasales.com/search/MEX3112HAV1?t=CM17987310001798772460000631MEXPTYHAV_cfb75d742c8c61ea23bd8c43053e171e_23399&search_date=23122026&expected_price_uuid=01a2a340-a301-8030-eebf-ceca65c09c2f&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH1%7CR0%7CTBC1&itinerary_key=Pmwm40TKd78yrZPdBCFrPg&expected_price_source=share&expected_price_currency=mxn&expected_price=5635",
-   "title": "Flight deals from Mexico City to Havana",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-habana-20261231-cfb75d74/"
-  },
-  {
    "id": "0e59e4f818b8e84c14d501997f92a1c9",
    "kind": "flight",
    "origin": "MEX",
@@ -200,12 +200,12 @@
    "airline_title": "Copa Airlines",
    "logo": "https://pics.avs.io/600/150/CM.png",
    "logo_tipo": "",
-   "price": 7626.0,
+   "price": 7627.0,
    "currency": "MXN",
    "departure_at": "2027-01-02T05:55:00-06:00",
    "return_at": "",
    "duration": 683,
-   "link": "https://www.aviasales.com/search/MEX0201SCL1?t=CM17988693001798921080000683MEXPTYSCL_0e59e4f818b8e84c14d501997f92a1c9_31830&search_date=23122026&expected_price_uuid=01a2a40c-047b-8031-2380-583d88c18499&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UPaLuOEu6lvdLEZBmDdn2w&expected_price_source=share&expected_price_currency=mxn&expected_price=7626",
+   "link": "https://www.aviasales.com/search/MEX0201SCL1?t=CM17988693001798921080000683MEXPTYSCL_0e59e4f818b8e84c14d501997f92a1c9_31830&search_date=23122026&expected_price_uuid=01a2a40c-047b-8031-2380-583d88c18499&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UPaLuOEu6lvdLEZBmDdn2w&expected_price_source=share&expected_price_currency=mxn&expected_price=7627",
    "title": "Flight deals from Mexico City to Santiago",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-santiago-de-chile-20270102-0e59e4f8/"
   },
@@ -220,12 +220,12 @@
    "airline_title": "ZIPAIR",
    "logo": "https://pics.avs.io/600/150/ZG.png",
    "logo_tipo": "",
-   "price": 8348.0,
+   "price": 8349.0,
    "currency": "MXN",
    "departure_at": "2027-01-23T00:25:00-06:00",
    "return_at": "",
    "duration": 1280,
-   "link": "https://www.aviasales.com/search/MEX2301TYO1?t=ZG18006639001800794700001280MEXYVRNRT_d7c90490e3e5bfa623e0b42107b100a7_34843&search_date=23122026&expected_price_uuid=01a2a3f5-17f6-8030-6c1b-19efa93331ea&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FSk-frJTCOYPSAnVz876nA&expected_price_source=share&expected_price_currency=mxn&expected_price=8348",
+   "link": "https://www.aviasales.com/search/MEX2301TYO1?t=ZG18006639001800794700001280MEXYVRNRT_d7c90490e3e5bfa623e0b42107b100a7_34843&search_date=23122026&expected_price_uuid=01a2a3f5-17f6-8030-6c1b-19efa93331ea&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FSk-frJTCOYPSAnVz876nA&expected_price_source=share&expected_price_currency=mxn&expected_price=8349",
    "title": "Flight deals from Mexico City to Tokyo",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tokio-20270123-d7c90490/"
   }

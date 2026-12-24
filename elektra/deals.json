@@ -1,6 +1,6 @@
 {
- "generated_at": 1798117441.9321635,
- "generated_at_str": "24/12/2026 07:04",
+ "generated_at": 1798121041.8878717,
+ "generated_at_str": "24/12/2026 08:04",
  "thresholds": {
   "min_pct": 40.0,
   "min_amount": 300.0
@@ -1455,6 +1455,24 @@
    "amount": 3679.0,
    "ends": "",
    "first_seen": 1797419041.4832628,
+   "in_stock": true,
+   "h_dias": 9,
+   "h_min": 920.0,
+   "h_ayer": 920.0,
+   "h_min7": 920.0
+  },
+  {
+   "id": "1300380948",
+   "name": "vivo Y18 128GB AT&T Negro",
+   "url": "https://www.elektra.mx/vivo-y28-128gb-at-t-negro-31061895/p",
+   "img": "https://elektra.vteximg.com.br/arquivos/ids/13726838/31061895.jpg?v=638846105795500000",
+   "category": "Telefonía",
+   "price_old": 4599.0,
+   "price_new": 920.0,
+   "pct": 80.0,
+   "amount": 3679.0,
+   "ends": "",
+   "first_seen": 1798121041.8878717,
    "in_stock": true,
    "h_dias": 9,
    "h_min": 920.0,
@@ -4654,6 +4672,22 @@
    "h_min7": 2100.0
   },
   {
+   "id": "1300563713",
+   "name": "Honor X8c 256GB Libre Verde",
+   "url": "https://www.elektra.mx/honor-x8c-256gb-libre-verde-31062388-1300563713/p",
+   "img": "https://elektra.vteximg.com.br/arquivos/ids/14082075/31062388.jpg?v=638863942633270000",
+   "category": "Telefonía",
+   "price_old": 6999.0,
+   "price_new": 2100.0,
+   "pct": 70.0,
+   "amount": 4899.0,
+   "ends": "",
+   "first_seen": 1798121041.8878717,
+   "in_stock": true,
+   "h_dias": 1,
+   "h_min": 2100.0
+  },
+  {
    "id": "1300362306",
    "name": "vivo Y28 256GB AT&T Negro",
    "url": "https://www.elektra.mx/vivo-y28-256gb-at-t-negro-31061868/p",
@@ -5114,23 +5148,6 @@
    "h_min": 8794.0,
    "h_ayer": 8794.0,
    "h_min7": 8794.0
-  },
-  {
-   "id": "1302556647",
-   "name": "Xiaomi 15T Pro 512GB Gris Reacondicionado",
-   "url": "https://www.elektra.mx/xiaomi-15t-pro-512gb-gris-reacondicionado-1302556647/p",
-   "img": "https://elektra.vteximg.com.br/arquivos/ids/36330167/1_82bd0fee-9b58-42c4-87bb-c0fecfaeff12.jpeg.jpg?v=639298424509730000",
-   "category": "Telefonía",
-   "price_old": 26399.0,
-   "price_new": 10299.0,
-   "pct": 61.0,
-   "amount": 16100.0,
-   "ends": "",
-   "first_seen": 1797991442.5391185,
-   "in_stock": true,
-   "h_dias": 3,
-   "h_min": 10299.0,
-   "h_ayer": 10299.0
   },
   {
    "id": "1300612862",
@@ -24367,23 +24384,6 @@
    "h_min7": 366.0
   },
   {
-   "id": "1302547751",
-   "name": "Realme 7 5G 128GB Azul Reacondicionado",
-   "url": "https://www.elektra.mx/realme-7-5g-128gb-azul-reacondicionado-1302547751/p",
-   "img": "https://elektra.vteximg.com.br/arquivos/ids/36241606/Disenosintitulo-2026-02-04T082348.198.jpeg.jpg?v=639295939348370000",
-   "category": "Telefonía",
-   "price_old": 5399.0,
-   "price_new": 2299.0,
-   "pct": 57.4,
-   "amount": 3100.0,
-   "ends": "",
-   "first_seen": 1797923041.6182163,
-   "in_stock": true,
-   "h_dias": 3,
-   "h_min": 2299.0,
-   "h_ayer": 2299.0
-  },
-  {
    "id": "1300289819",
    "name": "Silla De Ruedas Electrica 5 Vel 6 Km Comodidad Premium",
    "url": "https://www.elektra.mx/silla-de-ruedas-electrica-5-vel-6-km-comodidad-premium-1300289819/p",
@@ -31831,6 +31831,24 @@
    "h_min7": 720.0
   },
   {
+   "id": "1300363497",
+   "name": "Honor X6b 256GB AT&T Morado",
+   "url": "https://www.elektra.mx/honor-x6b-256gb-at-t-morado-31061762/p",
+   "img": "https://elektra.vteximg.com.br/arquivos/ids/7452570/31061762.jpg?v=638653951681030000",
+   "category": "Telefonía",
+   "price_old": 3699.0,
+   "price_new": 1665.0,
+   "pct": 55.0,
+   "amount": 2034.0,
+   "ends": "",
+   "first_seen": 1798121041.8878717,
+   "in_stock": true,
+   "h_dias": 9,
+   "h_min": 1665.0,
+   "h_ayer": 1665.0,
+   "h_min7": 1665.0
+  },
+  {
    "id": "1300363495",
    "name": "Honor X6b 256GB AT&T Verde",
    "url": "https://www.elektra.mx/honor-x6b-256gb-at-t-verde-31061756/p",
@@ -33115,6 +33133,23 @@
    "h_min": 234.0,
    "h_ayer": 245.0,
    "h_min7": 234.0
+  },
+  {
+   "id": "1300381861",
+   "name": "iPhone 14 128GB eSIM Reacondicionado",
+   "url": "https://www.elektra.mx/iphone-14-128gb-reacondicionado-1300381861/p",
+   "img": "https://elektra.vteximg.com.br/arquivos/ids/31295278/812759014081.jpg?v=639220933881400000",
+   "category": "Telefonía",
+   "price_old": 11499.0,
+   "price_new": 5999.0,
+   "pct": 47.8,
+   "amount": 5500.0,
+   "ends": "",
+   "first_seen": 1798121041.8878717,
+   "in_stock": true,
+   "h_dias": 19,
+   "h_min": 5799.0,
+   "h_min7": 5799.0
   },
   {
    "id": "1300385444",
@@ -35644,24 +35679,6 @@
    "in_stock": true,
    "h_dias": 7,
    "h_min": 2999.0,
-   "h_ayer": 2999.0,
-   "h_min7": 2999.0
-  },
-  {
-   "id": "1301968701",
-   "name": "CUBOT A20 4+128GB PINK",
-   "url": "https://www.elektra.mx/cubot-a20-4128gb-pink-1301968701/p",
-   "img": "https://elektra.vteximg.com.br/arquivos/ids/30560113/735179549288-principal.jpg?v=639192329163770000",
-   "category": "Telefonía",
-   "price_old": 5999.0,
-   "price_new": 2999.0,
-   "pct": 50.0,
-   "amount": 3000.0,
-   "ends": "",
-   "first_seen": 1797667442.3256276,
-   "in_stock": true,
-   "h_dias": 7,
-   "h_min": 2359.0,
    "h_ayer": 2999.0,
    "h_min7": 2999.0
   },
@@ -52509,24 +52526,6 @@
    "h_min7": 289.0
   },
   {
-   "id": "1300238563",
-   "name": "Teléfono De Escritorio Select Sound 8340B",
-   "url": "https://www.elektra.mx/telefono-de-escritorio-select-sound-8340b-1300238563/p",
-   "img": "https://elektra.vteximg.com.br/arquivos/ids/32957631/imagef2c3e8c74b8345759c379792569f524fjpeg.jpg?v=639259645284030000",
-   "category": "Telefonía",
-   "price_old": 599.0,
-   "price_new": 289.0,
-   "pct": 51.8,
-   "amount": 310.0,
-   "ends": "",
-   "first_seen": 1797419041.4832628,
-   "in_stock": true,
-   "h_dias": 9,
-   "h_min": 289.0,
-   "h_ayer": 289.0,
-   "h_min7": 289.0
-  },
-  {
    "id": "1301064441",
    "name": "Playera REEBOK Mujer TS0132 AMARILLO BASIC COTTON TEE",
    "url": "https://www.elektra.mx/playera-reebok-mujer-ts0132-amarillo-basic-cotton-tee-1301064441/p",
@@ -54042,6 +54041,23 @@
    "h_min": 749.0,
    "h_ayer": 749.0,
    "h_min7": 749.0
+  },
+  {
+   "id": "1302742627",
+   "name": "SAMSUNG CARGADOR DE PARED CON CABLE 45W C-C ORIGINAL",
+   "url": "https://www.elektra.mx/samsung-cargador-de-pared-con-cable-45w-c-c-original-1302742627/p",
+   "img": "https://elektra.vteximg.com.br/arquivos/ids/37992734/934615782026.jpg?v=639318331572970000",
+   "category": "Telefonía",
+   "price_old": 799.0,
+   "price_new": 418.0,
+   "pct": 47.7,
+   "amount": 381.0,
+   "ends": "",
+   "first_seen": 1798121041.8878717,
+   "in_stock": true,
+   "h_dias": 8,
+   "h_min": 418.0,
+   "h_min7": 418.0
   },
   {
    "id": "1300751981",

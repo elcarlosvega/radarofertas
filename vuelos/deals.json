@@ -1,6 +1,6 @@
 {
- "generated_at": 1798142643.6249876,
- "generated_at_str": "24/12/2026 14:04",
+ "generated_at": 1798146243.1818264,
+ "generated_at_str": "24/12/2026 15:04",
  "origins": [
   "MEX",
   "GDL",
@@ -150,6 +150,26 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tijuana-20261225-40113dd6/"
   },
   {
+   "id": "25edac4cd7ba6f1fe379450018880e2a",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "PAR",
+   "destination_name": "París",
+   "airline": "WS",
+   "airline_title": "WestJet",
+   "logo": "https://pics.avs.io/600/150/WS.png",
+   "logo_tipo": "",
+   "price": 6421.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-25T00:25:00-06:00",
+   "return_at": "",
+   "duration": 3125,
+   "link": "https://www.aviasales.com/search/MEX2501PAR1?t=WS18008367001801049400003125MEXYVRYYCCDG_25edac4cd7ba6f1fe379450018880e2a_26529&search_date=24122026&expected_price_uuid=01a2a9a9-ad72-8040-6f1f-2f449c10a162&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VzZafxk3GDK0L1g9lh_vZQ&expected_price_source=share&expected_price_currency=mxn&expected_price=6421",
+   "title": "Flight deals from Mexico City to Paris",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-paris-20270125-25edac4c/"
+  },
+  {
    "id": "48b14b687bff4de21d1ba4d49637ecd9",
    "kind": "flight",
    "origin": "MEX",
@@ -170,26 +190,6 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-sao-paulo-20270302-48b14b68/"
   },
   {
-   "id": "b17812c5fa090c49be4114689d1de358",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "BJS",
-   "destination_name": "Pekín",
-   "airline": "HX",
-   "airline_title": "Hong Kong Airlines",
-   "logo": "https://pics.avs.io/600/150/HX.png",
-   "logo_tipo": "",
-   "price": 10298.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-25T00:25:00-06:00",
-   "return_at": "",
-   "duration": 2775,
-   "link": "https://www.aviasales.com/search/MEX2501BJS1?t=HX18008367001801053600002775MEXYVRHKGPKX_b17812c5fa090c49be4114689d1de358_42543&search_date=24122026&expected_price_uuid=01a2a939-430a-8031-2a1e-a264bf864f09&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xEiaC2Hmf10neEIAd6k8Kw&expected_price_source=share&expected_price_currency=mxn&expected_price=10298",
-   "title": "Flight deals from Mexico City to Beijing",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-pekin-20270125-b17812c5/"
-  },
-  {
    "id": "18913a2e1066d85ac303c9832e2b3d21",
    "kind": "flight",
    "origin": "MEX",
@@ -200,12 +200,12 @@
    "airline_title": "Iberia",
    "logo": "https://pics.avs.io/600/150/IB.png",
    "logo_tipo": "",
-   "price": 11939.0,
+   "price": 11938.0,
    "currency": "MXN",
    "departure_at": "2026-12-24T20:30:00-06:00",
    "return_at": "",
    "duration": 820,
-   "link": "https://www.aviasales.com/search/MEX2412BCN1?t=IB17981442001798218600000820MEXMADBCN_18913a2e1066d85ac303c9832e2b3d21_49325&search_date=24122026&expected_price_uuid=01a2a903-8355-8031-6918-d54960055482&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=2VvkJjveLm37xM8Gfco0qg&expected_price_source=share&expected_price_currency=mxn&expected_price=11939",
+   "link": "https://www.aviasales.com/search/MEX2412BCN1?t=IB17981442001798218600000820MEXMADBCN_18913a2e1066d85ac303c9832e2b3d21_49325&search_date=24122026&expected_price_uuid=01a2a903-8355-8031-6918-d54960055482&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=2VvkJjveLm37xM8Gfco0qg&expected_price_source=share&expected_price_currency=mxn&expected_price=11938",
    "title": "Flight deals from Mexico City to Barcelona",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-barcelona-20261224-18913a2e/"
   },

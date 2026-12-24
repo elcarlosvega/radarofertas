@@ -1,6 +1,6 @@
 {
- "generated_at": 1798131905.1330528,
- "generated_at_str": "24/12/2026 11:05",
+ "generated_at": 1798135492.4295657,
+ "generated_at_str": "24/12/2026 12:04",
  "thresholds": {
   "min_pct": 25.0,
   "min_amount": 1500.0
@@ -723,6 +723,25 @@
    "name": "Apple Watch Series 11 (GPS + Celular) 42mm Aluminio Gris Espacial + Correa Deportiva Negra - Talla S/M",
    "url": "https://www.costco.com.mx/Electronicos/Apple/Apple-Watch/Apple-Watch-Series-11-GPS-Celular-42mm-Aluminio-Gris-Espacial-Correa-Deportiva-Negra-Talla-SM/p/696665",
    "img": "https://www.costco.com.mx/medias/sys_master/products/hdb/hc9/382581202026526.jpg",
+   "category": "Electronicos",
+   "price_old": 11499.0,
+   "price_new": 7999.0,
+   "pct": 30.4,
+   "amount": 3500.0,
+   "starts": "2026-12-21T06:00:00.000Z",
+   "ends": "2027-01-04T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797840319.2937095,
+   "h_dias": 35,
+   "h_min": 7999.0,
+   "h_ayer": 7999.0,
+   "h_min7": 7999.0
+  },
+  {
+   "id": "696664",
+   "name": "Apple Watch Series 11 (GPS + Celular) 42mm Aluminio Negro Azabache + Correa Deportiva Negra - Talla M/L",
+   "url": "https://www.costco.com.mx/Electronicos/Apple/Apple-Watch/Apple-Watch-Series-11-GPS-Celular-42mm-Aluminio-Negro-Azabache-Correa-Deportiva-Negra-Talla-ML/p/696664",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h27/h8e/382581198815262.jpg",
    "category": "Electronicos",
    "price_old": 11499.0,
    "price_new": 7999.0,
@@ -3453,25 +3472,6 @@
    "h_ayer": 6499.0,
    "h_min7": 6499.0,
    "h_min90": 6299.0
-  },
-  {
-   "id": "696525",
-   "name": "LG Refrigerador Instaview 12' Bottom Mount",
-   "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Linea-Blanca/Refrigeradores-y-Congeladores/LG-Refrigerador-Instaview-12-Bottom-Mount/p/696525",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h0a/h57/382581177253918.jpg",
-   "category": "Linea Blanca y Cocina",
-   "price_old": 28999.0,
-   "price_new": 20999.0,
-   "pct": 27.6,
-   "amount": 8000.0,
-   "starts": "2026-12-05T06:00:00.000Z",
-   "ends": "2026-12-25T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1796659517.4263759,
-   "h_dias": 84,
-   "h_min": 20999.0,
-   "h_ayer": 20999.0,
-   "h_min7": 20999.0
   },
   {
    "id": "685324",
@@ -18604,6 +18604,25 @@
    "h_min": 13999.0,
    "h_ayer": 14999.0,
    "h_min7": 14999.0
+  },
+  {
+   "id": "707059",
+   "name": "Apple Watch Ultra 4 (GPS + Celular) 49mm Titanio Natural + Correa Milanese Titanio - Talla L",
+   "url": "https://www.costco.com.mx/Electronicos/Apple/Apple-Watch/Apple-Watch-Ultra-4-GPS-Celular-49mm-Titanio-Natural-Correa-Milanese-Titanio-Talla-L/p/707059",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/hcc/ha6/509690051067934.jpg",
+   "category": "Electronicos",
+   "price_old": 21499.0,
+   "price_new": 18999.0,
+   "pct": 11.6,
+   "amount": 2500.0,
+   "starts": "2026-12-21T06:00:00.000Z",
+   "ends": "2027-01-04T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797840319.2937095,
+   "h_dias": 11,
+   "h_min": 16499.0,
+   "h_ayer": 18999.0,
+   "h_min7": 16499.0
   },
   {
    "id": "707063",

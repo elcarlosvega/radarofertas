@@ -1,6 +1,6 @@
 {
- "generated_at": 1798149843.0081282,
- "generated_at_str": "24/12/2026 16:04",
+ "generated_at": 1798153443.033656,
+ "generated_at_str": "24/12/2026 17:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,26 +9,6 @@
   "VER"
  ],
  "deals": [
-  {
-   "id": "6f43ba291557139a2f1afed498fa54d0",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "OAX",
-   "destination_name": "Oaxaca de Juárez",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
-   "logo_tipo": "",
-   "price": 530.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-03T06:55:00-06:00",
-   "return_at": "",
-   "duration": 77,
-   "link": "https://www.aviasales.com/search/MEX0301OAX1?t=Y417989593001798963920000077MEXOAX_6f43ba291557139a2f1afed498fa54d0_2191&search_date=24122026&expected_price_uuid=01a2a8cd-dc8d-8040-2285-e916d8438335&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=b6hpbQ2qY1nBwIjBHWxoNQ&expected_price_source=share&expected_price_currency=mxn&expected_price=530",
-   "title": "Flight deals from Mexico City to Oaxaca",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-oaxaca-de-juarez-20270103-6f43ba29/"
-  },
   {
    "id": "46d153849802e04e621dc044e7987219",
    "kind": "flight",
@@ -188,6 +168,26 @@
    "link": "https://www.aviasales.com/search/MEX1901TYO1?t=ZG18003183001800450000001295MEXYVRNRT_2ab5078ca470fd2860c5e327edc724c4_34670&search_date=24122026&expected_price_uuid=01a2aa0d-adb7-8030-e3be-55bb8eeaba9b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-ZLMx3pcaB6YMxWqG0ZSow&expected_price_source=share&expected_price_currency=mxn&expected_price=8391",
    "title": "Flight deals from Mexico City to Tokyo",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tokio-20270119-2ab5078c/"
+  },
+  {
+   "id": "b17812c5fa090c49be4114689d1de358",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "BJS",
+   "destination_name": "Pekín",
+   "airline": "HX",
+   "airline_title": "Hong Kong Airlines",
+   "logo": "https://pics.avs.io/600/150/HX.png",
+   "logo_tipo": "",
+   "price": 10298.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-25T00:25:00-06:00",
+   "return_at": "",
+   "duration": 2775,
+   "link": "https://www.aviasales.com/search/MEX2501BJS1?t=HX18008367001801053600002775MEXYVRHKGPKX_b17812c5fa090c49be4114689d1de358_42543&search_date=24122026&expected_price_uuid=01a2a939-430a-8031-2a1e-a264bf864f09&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xEiaC2Hmf10neEIAd6k8Kw&expected_price_source=share&expected_price_currency=mxn&expected_price=10298",
+   "title": "Flight deals from Mexico City to Beijing",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-pekin-20270125-b17812c5/"
   },
   {
    "id": "18913a2e1066d85ac303c9832e2b3d21",

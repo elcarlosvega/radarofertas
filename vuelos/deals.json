@@ -1,6 +1,6 @@
 {
- "generated_at": 1798200243.1397161,
- "generated_at_str": "25/12/2026 06:04",
+ "generated_at": 1798203843.0550618,
+ "generated_at_str": "25/12/2026 07:04",
  "origins": [
   "MEX",
   "GDL",
@@ -88,26 +88,6 @@
    "link": "https://www.aviasales.com/search/MEX3101GUA1?t=Y418014217001801428540000114MEXGUA_7cfe94c2e6625493a6d4a7b92bc316c0_7299&search_date=25122026&expected_price_uuid=01a2ac71-f7ee-8031-6df6-b428e7e18792&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cK71aofVtl7V8UW2Xwg63A&expected_price_source=share&expected_price_currency=mxn&expected_price=1767",
    "title": "Flight deals from Mexico City to Guatemala City",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guatemala-20270131-7cfe94c2/"
-  },
-  {
-   "id": "a8452b943c2a0daf82795b1ef30e1dc8",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "MDE",
-   "destination_name": "Medellín",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 3543.0,
-   "currency": "MXN",
-   "departure_at": "2027-02-01T19:31:00-06:00",
-   "return_at": "",
-   "duration": 259,
-   "link": "https://www.aviasales.com/search/MEX0102MDE1?t=VB18015102601801529400000259NLUMDE_a8452b943c2a0daf82795b1ef30e1dc8_14638&search_date=25122026&expected_price_uuid=01a2abeb-41eb-8030-68ec-1be24ec3ca2b&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=PtbjSUmT0mjO5d6jGqiCaA&expected_price_source=share&expected_price_currency=mxn&expected_price=3543",
-   "title": "Flight deals from Mexico City to Medellin",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-medellin-20270201-a8452b94/"
   },
   {
    "id": "50f528762a6326139a0617264e326388",
@@ -208,6 +188,46 @@
    "link": "https://www.aviasales.com/search/MEX2602MAD1?t=IB18036462001803708000000610MEXMAD_ea066f972e0c114264b063fb6d2729b4_47035&search_date=25122026&expected_price_uuid=01a2aca3-fcda-8030-a1e4-f77e53538361&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=XyvrW2fF-cMSMCDg2qmKVw&expected_price_source=share&expected_price_currency=mxn&expected_price=11385",
    "title": "Flight deals from Mexico City to Madrid",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ciudad-de-madrid-20270226-ea066f97/"
+  },
+  {
+   "id": "00c1565e944e9bb3e6cd87bf56387070",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "BJS",
+   "destination_name": "Pekín",
+   "airline": "HX",
+   "airline_title": "Hong Kong Airlines",
+   "logo": "https://pics.avs.io/600/150/HX.png",
+   "logo_tipo": "",
+   "price": 12553.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-18T00:25:00-06:00",
+   "return_at": "",
+   "duration": 3185,
+   "link": "https://www.aviasales.com/search/MEX1801BJS1?t=HX18002319001800473400003185MEXYVRHKGPEK_00c1565e944e9bb3e6cd87bf56387070_51860&search_date=25122026&expected_price_uuid=01a2ad1d-6160-8030-adff-4b1dea7dffba&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PI22fGr-gqmCm3Mjnw7Uhw&expected_price_source=share&expected_price_currency=mxn&expected_price=12553",
+   "title": "Flight deals from Mexico City to Beijing",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-pekin-20270118-00c1565e/"
+  },
+  {
+   "id": "eec4cf983334a602cde163e8666c6a6e",
+   "kind": "flight",
+   "origin": "MTY",
+   "origin_name": "Monterrey",
+   "destination": "PAR",
+   "destination_name": "París",
+   "airline": "AA",
+   "airline_title": "American Airlines",
+   "logo": "https://pics.avs.io/600/150/AA.png",
+   "logo_tipo": "",
+   "price": 12650.0,
+   "currency": "MXN",
+   "departure_at": "2027-11-01T12:31:00-06:00",
+   "return_at": "",
+   "duration": 814,
+   "link": "https://www.aviasales.com/search/MTY0111PAR1?t=AA18250722601825146300000814MTYDFWCDG_eec4cf983334a602cde163e8666c6a6e_52258&search_date=25122026&expected_price_uuid=01a2ad18-34df-8030-e996-3d74e45597e4&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=JdCZHASxOXTxf1s4BF6KDw&expected_price_source=share&expected_price_currency=mxn&expected_price=12650",
+   "title": "Flight deals from Monterrey to Paris",
+   "micro": "/oferta/vuelos/vuelo-monterrey-paris-20271101-eec4cf98/"
   }
  ]
 }

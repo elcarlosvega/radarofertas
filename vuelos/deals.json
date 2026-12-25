@@ -1,6 +1,6 @@
 {
- "generated_at": 1798229043.3744283,
- "generated_at_str": "25/12/2026 14:04",
+ "generated_at": 1798232642.902249,
+ "generated_at_str": "25/12/2026 15:04",
  "origins": [
   "MEX",
   "GDL",
@@ -90,44 +90,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tijuana-20270205-7ae74be7/"
   },
   {
-   "id": "06ad966eea85bafeada45a8c876a40d3",
+   "id": "ca4e4a6912b38ae7ccb94e91f473cb30",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "GUA",
-   "destination_name": "Guatemala",
+   "destination": "LAS",
+   "destination_name": "Las Vegas",
    "airline": "Y4",
    "airline_title": "Volaris",
    "logo": "https://pics.avs.io/600/136/Y4.png",
    "logo_tipo": "",
-   "price": 2255.0,
+   "price": 2283.0,
    "currency": "MXN",
-   "departure_at": "2027-03-26T06:32:00-06:00",
+   "departure_at": "2027-01-27T12:05:00-06:00",
    "return_at": "",
-   "duration": 444,
-   "link": "https://www.aviasales.com/search/MEX2603GUA1?t=Y418060427201806069360000444NLUGDLGUA_06ad966eea85bafeada45a8c876a40d3_9315&search_date=25122026&expected_price_uuid=01a2ad9d-b625-8030-623b-b3662ed983b4&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TKMvCqV99dgfbe-UFLn10g&expected_price_source=share&expected_price_currency=mxn&expected_price=2255",
-   "title": "Flight deals from Mexico City to Guatemala City",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guatemala-20270326-06ad966e/"
-  },
-  {
-   "id": "5bc1eee79cf9033e5bdb10676115e44e",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "PTY",
-   "destination_name": "Ciudad de Panamá",
-   "airline": "AM",
-   "airline_title": "Aeromexico",
-   "logo": "https://pics.avs.io/600/106/AM.png",
-   "logo_tipo": "",
-   "price": 3280.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-05T08:45:00-06:00",
-   "return_at": "",
-   "duration": 230,
-   "link": "https://www.aviasales.com/search/MEX0501PTY1?t=AM17991387001799156100000230MEXPTY_5bc1eee79cf9033e5bdb10676115e44e_13550&search_date=25122026&expected_price_uuid=01a2ad91-72ff-8030-680b-92f05ac538ab&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=N2NpFg64LZK2PV6OoajILA&expected_price_source=share&expected_price_currency=mxn&expected_price=3280",
-   "title": "Flight deals from Mexico City to Panama City",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ciudad-de-panama-20270105-5bc1eee7/"
+   "duration": 233,
+   "link": "https://www.aviasales.com/search/MEX2701LAS1?t=Y418010515001801058280000233MEXLAS_ca4e4a6912b38ae7ccb94e91f473cb30_9431&search_date=25122026&expected_price_uuid=01a2aef5-bf81-8040-6784-cd5be7d84bbd&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=25P_QIwO_QX2wkEZ6bYFGA&expected_price_source=share&expected_price_currency=mxn&expected_price=2283",
+   "title": "Flight deals from Mexico City to Las Vegas",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-las-vegas-20270127-ca4e4a69/"
   },
   {
    "id": "f837011817736447087b99d9264120c6",
@@ -188,6 +168,26 @@
    "link": "https://www.aviasales.com/search/MEX1101SDQ1?t=DM17997104401799732940000255NLUSDQ_ebad11134e251bc964ab28f2d4ea1228_17713&search_date=25122026&expected_price_uuid=01a2ae52-2e6b-8030-6473-c47fd78f4902&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PP9fLdOXS8nq6PBWJdtZ1w&expected_price_source=share&expected_price_currency=mxn&expected_price=4288",
    "title": "Flight deals from Mexico City to Santo Domingo",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-santo-domingo-20270111-ebad1113/"
+  },
+  {
+   "id": "078df697d34517a40708923034a0bfa2",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "AUH",
+   "destination_name": "Abu Dhabi",
+   "airline": "TK",
+   "airline_title": "Turkish Airlines",
+   "logo": "https://pics.avs.io/600/150/TK.png",
+   "logo_tipo": "",
+   "price": 27805.0,
+   "currency": "MXN",
+   "departure_at": "2027-02-01T09:20:00-06:00",
+   "return_at": "",
+   "duration": 1445,
+   "link": "https://www.aviasales.com/search/MEX0102AUH1?t=TK18014736001801596300001445MEXISTAUH_078df697d34517a40708923034a0bfa2_114869&search_date=25122026&expected_price_uuid=01a2ae7d-0ba2-8040-aee3-9de5c77e3cdd&static_fare_key=TY%7CP0%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=5BRYQCkQBwjE2dpcMT-BtQ&expected_price_source=share&expected_price_currency=mxn&expected_price=27805",
+   "title": "Flight deals from Mexico City to Abu Dhabi",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-abu-dhabi-20270201-078df697/"
   }
  ]
 }

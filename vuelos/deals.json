@@ -1,6 +1,6 @@
 {
- "generated_at": 1798232642.902249,
- "generated_at_str": "25/12/2026 15:04",
+ "generated_at": 1798236243.0022624,
+ "generated_at_str": "25/12/2026 16:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,26 +9,6 @@
   "VER"
  ],
  "deals": [
-  {
-   "id": "d47696078ba33230f833407b76ff47e8",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "GDL",
-   "destination_name": "Guadalajara",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
-   "logo_tipo": "",
-   "price": 536.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-06T19:52:00-06:00",
-   "return_at": "",
-   "duration": 67,
-   "link": "https://www.aviasales.com/search/MEX0601GDL1?t=Y417992651201799269140000067TLCGDL_d47696078ba33230f833407b76ff47e8_2215&search_date=25122026&expected_price_uuid=01a2adc2-567c-8031-6c80-3926972cf5ea&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=s_nJnOQxjwwPl2AIRhp5Jw&expected_price_source=share&expected_price_currency=mxn&expected_price=536",
-   "title": "Flight deals from Mexico City to Guadalajara",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guadalajara-20270106-d4769607/"
-  },
   {
    "id": "4534e884b69bfe5492f5cf32105f8062",
    "kind": "flight",
@@ -70,26 +50,6 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-paz-20270207-b4cd76b6/"
   },
   {
-   "id": "7ae74be7be959e31a90ff2981dc89f1e",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "TIJ",
-   "destination_name": "Tijuana",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 1503.0,
-   "currency": "MXN",
-   "departure_at": "2027-02-05T12:22:00-06:00",
-   "return_at": "",
-   "duration": 501,
-   "link": "https://www.aviasales.com/search/MEX0502TIJ1?t=VB18018301201801852980000501NLUMTYTIJ_7ae74be7be959e31a90ff2981dc89f1e_6208&search_date=25122026&expected_price_uuid=01a2ae98-92c0-8030-a437-4e6d9e525d37&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Y1TtVSW6IcEiEPiLvV2nVA&expected_price_source=share&expected_price_currency=mxn&expected_price=1503",
-   "title": "Flight deals from Mexico City to Tijuana",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tijuana-20270205-7ae74be7/"
-  },
-  {
    "id": "ca4e4a6912b38ae7ccb94e91f473cb30",
    "kind": "flight",
    "origin": "MEX",
@@ -108,6 +68,26 @@
    "link": "https://www.aviasales.com/search/MEX2701LAS1?t=Y418010515001801058280000233MEXLAS_ca4e4a6912b38ae7ccb94e91f473cb30_9431&search_date=25122026&expected_price_uuid=01a2aef5-bf81-8040-6784-cd5be7d84bbd&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=25P_QIwO_QX2wkEZ6bYFGA&expected_price_source=share&expected_price_currency=mxn&expected_price=2283",
    "title": "Flight deals from Mexico City to Las Vegas",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-las-vegas-20270127-ca4e4a69/"
+  },
+  {
+   "id": "c0ae71085195d490b82f9a64394d020f",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "LIM",
+   "destination_name": "Lima",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 3496.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-21T22:00:00-06:00",
+   "return_at": "",
+   "duration": 355,
+   "link": "https://www.aviasales.com/search/MEX2101LIM1?t=Y418005688001800593700000355MEXLIM_c0ae71085195d490b82f9a64394d020f_14444&search_date=25122026&expected_price_uuid=01a2af1c-4cbc-8040-2b22-c2b14127538a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AfVV86GkYWKy9Hv5LaMWAA&expected_price_source=share&expected_price_currency=mxn&expected_price=3496",
+   "title": "Flight deals from Mexico City to Lima",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-lima-20270121-c0ae7108/"
   },
   {
    "id": "f837011817736447087b99d9264120c6",
@@ -170,24 +150,44 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-santo-domingo-20270111-ebad1113/"
   },
   {
-   "id": "078df697d34517a40708923034a0bfa2",
+   "id": "1fbc2cffcbee44b3e41acc16e450dbc8",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "AUH",
-   "destination_name": "Abu Dhabi",
-   "airline": "TK",
-   "airline_title": "Turkish Airlines",
-   "logo": "https://pics.avs.io/600/150/TK.png",
+   "destination": "BUE",
+   "destination_name": "Buenos Aires",
+   "airline": "LA",
+   "airline_title": "LATAM Airlines Group",
+   "logo": "https://pics.avs.io/600/150/LA.png",
    "logo_tipo": "",
-   "price": 27805.0,
+   "price": 5982.0,
    "currency": "MXN",
-   "departure_at": "2027-02-01T09:20:00-06:00",
+   "departure_at": "2027-01-19T19:50:00-06:00",
    "return_at": "",
-   "duration": 1445,
-   "link": "https://www.aviasales.com/search/MEX0102AUH1?t=TK18014736001801596300001445MEXISTAUH_078df697d34517a40708923034a0bfa2_114869&search_date=25122026&expected_price_uuid=01a2ae7d-0ba2-8040-aee3-9de5c77e3cdd&static_fare_key=TY%7CP0%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=5BRYQCkQBwjE2dpcMT-BtQ&expected_price_source=share&expected_price_currency=mxn&expected_price=27805",
-   "title": "Flight deals from Mexico City to Abu Dhabi",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-abu-dhabi-20270201-078df697/"
+   "duration": 710,
+   "link": "https://www.aviasales.com/search/MEX1901BUE1?t=LA18003882001800441600000710MEXSCLEZE_1fbc2cffcbee44b3e41acc16e450dbc8_24713&search_date=25122026&expected_price_uuid=01a2af17-c339-8040-686c-a16aeff49984&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=fcY1dl5F1hStibc10DKIyg&expected_price_source=share&expected_price_currency=mxn&expected_price=5982",
+   "title": "Flight deals from Mexico City to Buenos Aires",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-buenos-aires-20270119-1fbc2cff/"
+  },
+  {
+   "id": "eb16e8bbc39459a7904975a7369f3c98",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "TYO",
+   "destination_name": "Tokio",
+   "airline": "NH",
+   "airline_title": "All Nippon Airways",
+   "logo": "https://pics.avs.io/600/150/NH.png",
+   "logo_tipo": "",
+   "price": 19476.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-10T06:15:00-06:00",
+   "return_at": "",
+   "duration": 885,
+   "link": "https://www.aviasales.com/search/MEX1001TYO1?t=NH17995617001799668800000885MEXNRT_eb16e8bbc39459a7904975a7369f3c98_80460&search_date=25122026&expected_price_uuid=01a2af17-76c4-8030-6a5f-e816f13a963a&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=--BCPtNwYjICIrIGFt1uvg&expected_price_source=share&expected_price_currency=mxn&expected_price=19476",
+   "title": "Flight deals from Mexico City to Tokyo",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tokio-20270110-eb16e8bb/"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "generated_at": 1798225443.4603977,
- "generated_at_str": "25/12/2026 13:04",
+ "generated_at": 1798229043.3744283,
+ "generated_at_str": "25/12/2026 14:04",
  "origins": [
   "MEX",
   "GDL",
@@ -68,6 +68,26 @@
    "link": "https://www.aviasales.com/search/MEX0702LAP1?t=VB18020262001802031000000140NLULAP_b4cd76b669ea1ff1aa4d043a2d66b9e7_3734&search_date=25122026&expected_price_uuid=01a2ae06-1d07-8030-2358-47d0ab20b31f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=y0-rjX2p7Ja4_-K_9RwMnw&expected_price_source=share&expected_price_currency=mxn&expected_price=904",
    "title": "Flight deals from Mexico City to La Paz",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-paz-20270207-b4cd76b6/"
+  },
+  {
+   "id": "7ae74be7be959e31a90ff2981dc89f1e",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "TIJ",
+   "destination_name": "Tijuana",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 1503.0,
+   "currency": "MXN",
+   "departure_at": "2027-02-05T12:22:00-06:00",
+   "return_at": "",
+   "duration": 501,
+   "link": "https://www.aviasales.com/search/MEX0502TIJ1?t=VB18018301201801852980000501NLUMTYTIJ_7ae74be7be959e31a90ff2981dc89f1e_6208&search_date=25122026&expected_price_uuid=01a2ae98-92c0-8030-a437-4e6d9e525d37&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Y1TtVSW6IcEiEPiLvV2nVA&expected_price_source=share&expected_price_currency=mxn&expected_price=1503",
+   "title": "Flight deals from Mexico City to Tijuana",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tijuana-20270205-7ae74be7/"
   },
   {
    "id": "06ad966eea85bafeada45a8c876a40d3",
@@ -168,26 +188,6 @@
    "link": "https://www.aviasales.com/search/MEX1101SDQ1?t=DM17997104401799732940000255NLUSDQ_ebad11134e251bc964ab28f2d4ea1228_17713&search_date=25122026&expected_price_uuid=01a2ae52-2e6b-8030-6473-c47fd78f4902&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PP9fLdOXS8nq6PBWJdtZ1w&expected_price_source=share&expected_price_currency=mxn&expected_price=4288",
    "title": "Flight deals from Mexico City to Santo Domingo",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-santo-domingo-20270111-ebad1113/"
-  },
-  {
-   "id": "078df697d34517a40708923034a0bfa2",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "AUH",
-   "destination_name": "Abu Dhabi",
-   "airline": "TK",
-   "airline_title": "Turkish Airlines",
-   "logo": "https://pics.avs.io/600/150/TK.png",
-   "logo_tipo": "",
-   "price": 27805.0,
-   "currency": "MXN",
-   "departure_at": "2027-02-01T09:20:00-06:00",
-   "return_at": "",
-   "duration": 1445,
-   "link": "https://www.aviasales.com/search/MEX0102AUH1?t=TK18014736001801596300001445MEXISTAUH_078df697d34517a40708923034a0bfa2_114869&search_date=25122026&expected_price_uuid=01a2ae7d-0ba2-8040-aee3-9de5c77e3cdd&static_fare_key=TY%7CP0%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=5BRYQCkQBwjE2dpcMT-BtQ&expected_price_source=share&expected_price_currency=mxn&expected_price=27805",
-   "title": "Flight deals from Mexico City to Abu Dhabi",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-abu-dhabi-20270201-078df697/"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "generated_at": 1798214643.2644994,
- "generated_at_str": "25/12/2026 10:04",
+ "generated_at": 1798218243.2300656,
+ "generated_at_str": "25/12/2026 11:04",
  "origins": [
   "MEX",
   "GDL",
@@ -28,6 +28,26 @@
    "link": "https://www.aviasales.com/search/MEX0601GDL1?t=Y417992651201799269140000067TLCGDL_d47696078ba33230f833407b76ff47e8_2215&search_date=25122026&expected_price_uuid=01a2adc2-567c-8031-6c80-3926972cf5ea&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=s_nJnOQxjwwPl2AIRhp5Jw&expected_price_source=share&expected_price_currency=mxn&expected_price=536",
    "title": "Flight deals from Mexico City to Guadalajara",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guadalajara-20270106-d4769607/"
+  },
+  {
+   "id": "b4cd76b669ea1ff1aa4d043a2d66b9e7",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "LAP",
+   "destination_name": "La Paz",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 904.0,
+   "currency": "MXN",
+   "departure_at": "2027-02-07T18:50:00-06:00",
+   "return_at": "",
+   "duration": 140,
+   "link": "https://www.aviasales.com/search/MEX0702LAP1?t=VB18020262001802031000000140NLULAP_b4cd76b669ea1ff1aa4d043a2d66b9e7_3734&search_date=25122026&expected_price_uuid=01a2ae06-1d07-8030-2358-47d0ab20b31f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=y0-rjX2p7Ja4_-K_9RwMnw&expected_price_source=share&expected_price_currency=mxn&expected_price=904",
+   "title": "Flight deals from Mexico City to La Paz",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-paz-20270207-b4cd76b6/"
   },
   {
    "id": "06ad966eea85bafeada45a8c876a40d3",
@@ -70,6 +90,26 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ciudad-de-panama-20270105-5bc1eee7/"
   },
   {
+   "id": "ae82848d35d7e33ccc0e043ebd5aea75",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "BOG",
+   "destination_name": "Bogotá",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 4107.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-07T22:27:00-06:00",
+   "return_at": "",
+   "duration": 1510,
+   "link": "https://www.aviasales.com/search/MEX0701BOG1?t=VB17993608201799455020001510NLUGDLBOG_ae82848d35d7e33ccc0e043ebd5aea75_16968&search_date=25122026&expected_price_uuid=01a2adf5-f98e-8031-2e30-34f00d197136&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=rr42hFksn9fXJOtgiJ5avQ&expected_price_source=share&expected_price_currency=mxn&expected_price=4107",
+   "title": "Flight deals from Mexico City to Bogota",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-bogota-20270107-ae82848d/"
+  },
+  {
    "id": "8b75cb9fec8714bce4b25ce92b02d919",
    "kind": "flight",
    "origin": "MTY",
@@ -110,26 +150,6 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-belgrado-20270123-3270aacd/"
   },
   {
-   "id": "d4a6dedd4b3b9f3a794224e2616125c1",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "CUZ",
-   "destination_name": "Cusco",
-   "airline": "AM",
-   "airline_title": "Aeromexico",
-   "logo": "https://pics.avs.io/600/106/AM.png",
-   "logo_tipo": "",
-   "price": 10894.0,
-   "currency": "MXN",
-   "departure_at": "2027-03-01T10:50:00-06:00",
-   "return_at": "",
-   "duration": 580,
-   "link": "https://www.aviasales.com/search/MEX0103CUZ1?t=AM18038982001803936600000580MEXLIMCUZ_d4a6dedd4b3b9f3a794224e2616125c1_45004&search_date=25122026&expected_price_uuid=01a2ace9-1db2-8030-253e-6c3c0e0be223&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=pu8SQ2ysZ_h74ymgUPluMw&expected_price_source=share&expected_price_currency=mxn&expected_price=10894",
-   "title": "Flight deals from Mexico City to Cusco",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cusco-20270301-d4a6dedd/"
-  },
-  {
    "id": "ad036dbb2553af14987a723190a41fb9",
    "kind": "flight",
    "origin": "MEX",
@@ -168,26 +188,6 @@
    "link": "https://www.aviasales.com/search/MEX1411MAD1?t=IB18261966001826258400000610MEXMAD_80a2338387dfdf20395f7a1290d03ce9_48121&search_date=25122026&expected_price_uuid=01a2ad81-9c4b-8030-28ab-5947225dae29&static_fare_key=TY%7CP0%7CH1%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=XyvrW2fF-cMSMCDg2qmKVw&expected_price_source=share&expected_price_currency=mxn&expected_price=11648",
    "title": "Flight deals from Mexico City to Madrid",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ciudad-de-madrid-20271114-80a23383/"
-  },
-  {
-   "id": "00c1565e944e9bb3e6cd87bf56387070",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "BJS",
-   "destination_name": "Pekín",
-   "airline": "HX",
-   "airline_title": "Hong Kong Airlines",
-   "logo": "https://pics.avs.io/600/150/HX.png",
-   "logo_tipo": "",
-   "price": 12553.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-18T00:25:00-06:00",
-   "return_at": "",
-   "duration": 3185,
-   "link": "https://www.aviasales.com/search/MEX1801BJS1?t=HX18002319001800473400003185MEXYVRHKGPEK_00c1565e944e9bb3e6cd87bf56387070_51860&search_date=25122026&expected_price_uuid=01a2ad1d-6160-8030-adff-4b1dea7dffba&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PI22fGr-gqmCm3Mjnw7Uhw&expected_price_source=share&expected_price_currency=mxn&expected_price=12553",
-   "title": "Flight deals from Mexico City to Beijing",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-pekin-20270118-00c1565e/"
   },
   {
    "id": "eec4cf983334a602cde163e8666c6a6e",

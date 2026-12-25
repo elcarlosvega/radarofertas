@@ -1,6 +1,6 @@
 {
- "generated_at": 1798182243.4320326,
- "generated_at_str": "25/12/2026 01:04",
+ "generated_at": 1798185843.4355083,
+ "generated_at_str": "25/12/2026 02:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,6 +9,26 @@
   "VER"
  ],
  "deals": [
+  {
+   "id": "c4e3055ee9f618832ca7b796ec609770",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "PVR",
+   "destination_name": "Puerto Vallarta",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 278.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-17T14:20:00-06:00",
+   "return_at": "",
+   "duration": 90,
+   "link": "https://www.aviasales.com/search/MEX1701PVR1?t=Y418001956001800201000000090TLCPVR_c4e3055ee9f618832ca7b796ec609770_1149&search_date=25122026&expected_price_uuid=01a2ac24-e66a-8030-ed59-f7b1330cddb0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SmnrDR7z0ZsOJESEzlAcxw&expected_price_source=share&expected_price_currency=mxn&expected_price=278",
+   "title": "Flight deals from Mexico City to Puerto Vallarta",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-puerto-vallarta-20270117-c4e3055e/"
+  },
   {
    "id": "a8452b943c2a0daf82795b1ef30e1dc8",
    "kind": "flight",
@@ -50,6 +70,26 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guatemala-20270501-7f384473/"
   },
   {
+   "id": "50f528762a6326139a0617264e326388",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "BOG",
+   "destination_name": "Bogotá",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 3798.0,
+   "currency": "MXN",
+   "departure_at": "2027-08-10T19:41:00-05:00",
+   "return_at": "",
+   "duration": 271,
+   "link": "https://www.aviasales.com/search/MEX1008BOG1?t=VB18179268601817946720000271NLUBOG_50f528762a6326139a0617264e326388_15691&search_date=25122026&expected_price_uuid=01a2ac11-c68c-8030-e5c4-21c9f0828a4b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mrBo8T_Ltcqe8-oN25YU0A&expected_price_source=share&expected_price_currency=mxn&expected_price=3798",
+   "title": "Flight deals from Mexico City to Bogota",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-bogota-20270810-50f52876/"
+  },
+  {
    "id": "f837011817736447087b99d9264120c6",
    "kind": "flight",
    "origin": "MEX",
@@ -68,6 +108,26 @@
    "link": "https://www.aviasales.com/search/MEX2101PUJ1?t=DM18005259601800549000000264NLUPUJ_f837011817736447087b99d9264120c6_17565&search_date=25122026&expected_price_uuid=01a2ab63-38d7-8040-298b-c9bd68bb3067&static_fare_key=TY%7CP0%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=pLCc7J-BpS3YHjQY3L1nlg&expected_price_source=share&expected_price_currency=mxn&expected_price=4252",
    "title": "Flight deals from Mexico City to Punta Cana",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-punta-cana-20270121-f8370118/"
+  },
+  {
+   "id": "bfef812950006f5e1a743ca77f04ed4e",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "HAV",
+   "destination_name": "La Habana",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 7386.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-10T17:47:00-06:00",
+   "return_at": "",
+   "duration": 838,
+   "link": "https://www.aviasales.com/search/MEX1001HAV1?t=VB17996032201799657100000838TLCCUNHAV_bfef812950006f5e1a743ca77f04ed4e_30511&search_date=25122026&expected_price_uuid=01a2ac15-ca17-8030-60f3-9f82f8cfe011&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=-qV5kI0zXhjzsQL7QPmsgw&expected_price_source=share&expected_price_currency=mxn&expected_price=7386",
+   "title": "Flight deals from Mexico City to Havana",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-habana-20270110-bfef8129/"
   },
   {
    "id": "7d5107f038f54cddd634377e1b954f19",

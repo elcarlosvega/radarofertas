@@ -1,6 +1,6 @@
 {
- "generated_at": 1798160643.202987,
- "generated_at_str": "24/12/2026 19:04",
+ "generated_at": 1798164242.9601142,
+ "generated_at_str": "24/12/2026 20:04",
  "origins": [
   "MEX",
   "GDL",
@@ -110,6 +110,26 @@
    "micro": "/oferta/vuelos/vuelo-guadalajara-cancun-20270106-9431c753/"
   },
   {
+   "id": "b305a0db751adc1a1bc2f10928eef7a0",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "QRO",
+   "destination_name": "Municipio de Querétaro",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 2533.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-25T19:00:00-06:00",
+   "return_at": "",
+   "duration": 255,
+   "link": "https://www.aviasales.com/search/MEX2512QRO1?t=Y417982252001798240500000255MEXMTYQRO_b305a0db751adc1a1bc2f10928eef7a0_10464&search_date=24122026&expected_price_uuid=01a2aa39-588c-8030-2eb7-281ddef664da&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=Cx3CVffCeEsrcpmnvOyP6Q&expected_price_source=share&expected_price_currency=mxn&expected_price=2533",
+   "title": "Flight deals from Mexico City to Queretaro",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-municipio-de-queretaro-20261225-b305a0db/"
+  },
+  {
    "id": "c5484824b28df9c5fe60bbbbf2a63c2e",
    "kind": "flight",
    "origin": "MEX",
@@ -148,26 +168,6 @@
    "link": "https://www.aviasales.com/search/MEX2501PAR1?t=WS18008367001801049400003125MEXYVRYYCCDG_25edac4cd7ba6f1fe379450018880e2a_26529&search_date=24122026&expected_price_uuid=01a2a9a9-ad72-8040-6f1f-2f449c10a162&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VzZafxk3GDK0L1g9lh_vZQ&expected_price_source=share&expected_price_currency=mxn&expected_price=6421",
    "title": "Flight deals from Mexico City to Paris",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-paris-20270125-25edac4c/"
-  },
-  {
-   "id": "48b14b687bff4de21d1ba4d49637ecd9",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "SAO",
-   "destination_name": "São Paulo",
-   "airline": "DM",
-   "airline_title": "Arajet",
-   "logo": "https://pics.avs.io/600/232/DM.png",
-   "logo_tipo": "lockup",
-   "price": 6559.0,
-   "currency": "MXN",
-   "departure_at": "2027-03-02T23:36:00-06:00",
-   "return_at": "",
-   "duration": 1189,
-   "link": "https://www.aviasales.com/search/MEX0203SAO1?t=DM18040305601804112700001189NLUPUJGRU_48b14b687bff4de21d1ba4d49637ecd9_27100&search_date=24122026&expected_price_uuid=01a2a987-590b-8030-ad3d-a3eb6a1a3f60&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=d6k3p-B3sp7l1ZaJklQIhQ&expected_price_source=share&expected_price_currency=mxn&expected_price=6559",
-   "title": "Flight deals from Mexico City to Sao Paulo",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-sao-paulo-20270302-48b14b68/"
   },
   {
    "id": "36d230f6dda819717efc3baf4b23aecd",

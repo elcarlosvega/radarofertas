@@ -1,6 +1,6 @@
 {
- "generated_at": 1798196642.8282835,
- "generated_at_str": "25/12/2026 05:04",
+ "generated_at": 1798200243.1397161,
+ "generated_at_str": "25/12/2026 06:04",
  "origins": [
   "MEX",
   "GDL",
@@ -48,6 +48,26 @@
    "link": "https://www.aviasales.com/search/MEX1901LAP1?t=Y418003721201800376740000137NLULAP_0286a7538a39138e53a8f53512bdf3c2_4655&search_date=25122026&expected_price_uuid=01a2ac89-b27b-8030-643d-517ac3249907&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CeQLGjtxb9mXwudvYeeM6Q&expected_price_source=share&expected_price_currency=mxn&expected_price=1127",
    "title": "Flight deals from Mexico City to La Paz",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-paz-20270119-0286a753/"
+  },
+  {
+   "id": "37c81d5dc6beb62d9ed1b1f2607ce450",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "TGZ",
+   "destination_name": "Tuxtla Gutiérrez",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 1681.0,
+   "currency": "MXN",
+   "departure_at": "2027-02-19T06:30:00-06:00",
+   "return_at": "",
+   "duration": 490,
+   "link": "https://www.aviasales.com/search/MEX1902TGZ1?t=Y418030186001803048000000490TLCCUNTGZ_37c81d5dc6beb62d9ed1b1f2607ce450_6944&search_date=25122026&expected_price_uuid=01a2acf9-e95d-8030-eb6d-5f290bc86cc3&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH1%7CR0%7CTBC1&itinerary_key=OB3lKaUP7Pj5F_H9ialwpA&expected_price_source=share&expected_price_currency=mxn&expected_price=1681",
+   "title": "Flight deals from Mexico City to Tuxtla Gutierrez",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tuxtla-gutierrez-20270219-37c81d5d/"
   },
   {
    "id": "7cfe94c2e6625493a6d4a7b92bc316c0",
@@ -130,6 +150,46 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-habana-20270110-bfef8129/"
   },
   {
+   "id": "8b75cb9fec8714bce4b25ce92b02d919",
+   "kind": "flight",
+   "origin": "MTY",
+   "origin_name": "Monterrey",
+   "destination": "MAD",
+   "destination_name": "Ciudad de Madrid",
+   "airline": "AM",
+   "airline_title": "Aeromexico",
+   "logo": "https://pics.avs.io/600/106/AM.png",
+   "logo_tipo": "",
+   "price": 8325.0,
+   "currency": "MXN",
+   "departure_at": "2027-02-23T11:50:00-06:00",
+   "return_at": "",
+   "duration": 605,
+   "link": "https://www.aviasales.com/search/MTY2302MAD1?t=AM18033834001803444900000605MTYMAD_8b75cb9fec8714bce4b25ce92b02d919_34393&search_date=25122026&expected_price_uuid=01a2acdf-782d-8031-6aee-b937c8b5682c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WSu08xXeS-q4ZWA0UzoV1Q&expected_price_source=share&expected_price_currency=mxn&expected_price=8325",
+   "title": "Flight deals from Monterrey to Madrid",
+   "micro": "/oferta/vuelos/vuelo-monterrey-ciudad-de-madrid-20270223-8b75cb9f/"
+  },
+  {
+   "id": "d4a6dedd4b3b9f3a794224e2616125c1",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "CUZ",
+   "destination_name": "Cusco",
+   "airline": "AM",
+   "airline_title": "Aeromexico",
+   "logo": "https://pics.avs.io/600/106/AM.png",
+   "logo_tipo": "",
+   "price": 10894.0,
+   "currency": "MXN",
+   "departure_at": "2027-03-01T10:50:00-06:00",
+   "return_at": "",
+   "duration": 580,
+   "link": "https://www.aviasales.com/search/MEX0103CUZ1?t=AM18038982001803936600000580MEXLIMCUZ_d4a6dedd4b3b9f3a794224e2616125c1_45004&search_date=25122026&expected_price_uuid=01a2ace9-1db2-8030-253e-6c3c0e0be223&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=pu8SQ2ysZ_h74ymgUPluMw&expected_price_source=share&expected_price_currency=mxn&expected_price=10894",
+   "title": "Flight deals from Mexico City to Cusco",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cusco-20270301-d4a6dedd/"
+  },
+  {
    "id": "ea066f972e0c114264b063fb6d2729b4",
    "kind": "flight",
    "origin": "MEX",
@@ -148,26 +208,6 @@
    "link": "https://www.aviasales.com/search/MEX2602MAD1?t=IB18036462001803708000000610MEXMAD_ea066f972e0c114264b063fb6d2729b4_47035&search_date=25122026&expected_price_uuid=01a2aca3-fcda-8030-a1e4-f77e53538361&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=XyvrW2fF-cMSMCDg2qmKVw&expected_price_source=share&expected_price_currency=mxn&expected_price=11385",
    "title": "Flight deals from Mexico City to Madrid",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ciudad-de-madrid-20270226-ea066f97/"
-  },
-  {
-   "id": "7d5107f038f54cddd634377e1b954f19",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "SZX",
-   "destination_name": "Shenzhen",
-   "airline": "3U",
-   "airline_title": "Sichuan Airlines",
-   "logo": "https://pics.avs.io/600/150/3U.png",
-   "logo_tipo": "",
-   "price": 12502.0,
-   "currency": "MXN",
-   "departure_at": "2027-02-28T05:30:00-06:00",
-   "return_at": "",
-   "duration": 2320,
-   "link": "https://www.aviasales.com/search/MEX2802SZX1?t=3U18037926001803982200002320MEXLAXTFUSZX_7d5107f038f54cddd634377e1b954f19_51649&search_date=25122026&expected_price_uuid=01a2abaa-0f84-8030-25fa-946b7494e7e6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2u9fV754Rt-XpBM7DtEOIw&expected_price_source=share&expected_price_currency=mxn&expected_price=12502",
-   "title": "Flight deals from Mexico City to Shenzhen",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-shenzhen-20270228-7d5107f0/"
   }
  ]
 }

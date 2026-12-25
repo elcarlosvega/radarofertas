@@ -1,6 +1,6 @@
 {
- "generated_at": 1798193043.0085218,
- "generated_at_str": "25/12/2026 04:04",
+ "generated_at": 1798196642.8282835,
+ "generated_at_str": "25/12/2026 05:04",
  "origins": [
   "MEX",
   "GDL",
@@ -110,26 +110,6 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-bogota-20270810-50f52876/"
   },
   {
-   "id": "f837011817736447087b99d9264120c6",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "PUJ",
-   "destination_name": "Punta Cana",
-   "airline": "DM",
-   "airline_title": "Arajet",
-   "logo": "https://pics.avs.io/600/232/DM.png",
-   "logo_tipo": "lockup",
-   "price": 4252.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-21T10:06:00-06:00",
-   "return_at": "",
-   "duration": 264,
-   "link": "https://www.aviasales.com/search/MEX2101PUJ1?t=DM18005259601800549000000264NLUPUJ_f837011817736447087b99d9264120c6_17565&search_date=25122026&expected_price_uuid=01a2ab63-38d7-8040-298b-c9bd68bb3067&static_fare_key=TY%7CP0%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=pLCc7J-BpS3YHjQY3L1nlg&expected_price_source=share&expected_price_currency=mxn&expected_price=4252",
-   "title": "Flight deals from Mexico City to Punta Cana",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-punta-cana-20270121-f8370118/"
-  },
-  {
    "id": "bfef812950006f5e1a743ca77f04ed4e",
    "kind": "flight",
    "origin": "MEX",
@@ -148,6 +128,26 @@
    "link": "https://www.aviasales.com/search/MEX1001HAV1?t=VB17996032201799657100000838TLCCUNHAV_bfef812950006f5e1a743ca77f04ed4e_30511&search_date=25122026&expected_price_uuid=01a2ac15-ca17-8030-60f3-9f82f8cfe011&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=-qV5kI0zXhjzsQL7QPmsgw&expected_price_source=share&expected_price_currency=mxn&expected_price=7386",
    "title": "Flight deals from Mexico City to Havana",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-habana-20270110-bfef8129/"
+  },
+  {
+   "id": "ea066f972e0c114264b063fb6d2729b4",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "MAD",
+   "destination_name": "Ciudad de Madrid",
+   "airline": "IB",
+   "airline_title": "Iberia",
+   "logo": "https://pics.avs.io/600/150/IB.png",
+   "logo_tipo": "",
+   "price": 11385.0,
+   "currency": "MXN",
+   "departure_at": "2027-02-26T12:50:00-06:00",
+   "return_at": "",
+   "duration": 610,
+   "link": "https://www.aviasales.com/search/MEX2602MAD1?t=IB18036462001803708000000610MEXMAD_ea066f972e0c114264b063fb6d2729b4_47035&search_date=25122026&expected_price_uuid=01a2aca3-fcda-8030-a1e4-f77e53538361&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=XyvrW2fF-cMSMCDg2qmKVw&expected_price_source=share&expected_price_currency=mxn&expected_price=11385",
+   "title": "Flight deals from Mexico City to Madrid",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ciudad-de-madrid-20270226-ea066f97/"
   },
   {
    "id": "7d5107f038f54cddd634377e1b954f19",

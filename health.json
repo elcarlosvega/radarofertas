@@ -54,10 +54,10 @@
    "micro_pages": 30
   },
   "elektra": {
-   "last_attempt": 1798167841.9141905,
+   "last_attempt": 1798171442.3607092,
    "items": 0,
    "status": "down",
-   "reason": "HTTP Error 500: Internal Server Error",
+   "reason": "HTTP Error 403: Forbidden",
    "host": "pc",
    "last_complete_sweep": 1798164242.0160794,
    "micro_pages": 15
@@ -72,5 +72,5 @@
    "host": "pc"
   }
  },
- "updated_at": 1798168148.1671798
+ "updated_at": 1798171444.0613503
 }

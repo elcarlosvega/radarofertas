@@ -1,6 +1,6 @@
 {
- "generated_at": 1798164242.9601142,
- "generated_at_str": "24/12/2026 20:04",
+ "generated_at": 1798167843.1216445,
+ "generated_at_str": "24/12/2026 21:04",
  "origins": [
   "MEX",
   "GDL",
@@ -28,6 +28,26 @@
    "link": "https://www.aviasales.com/search/MEX0801OAX1?t=AM17994300001799434200000070NLUOAX_85021f15f17289d6af568b4413e203cb_3362&search_date=24122026&expected_price_uuid=01a2aa64-f297-8031-2e50-8f82562070c7&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AHOuNbwa459YJfzSE6kgfg&expected_price_source=share&expected_price_currency=mxn&expected_price=814",
    "title": "Flight deals from Mexico City to Oaxaca",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-oaxaca-de-juarez-20270108-85021f15/"
+  },
+  {
+   "id": "46d153849802e04e621dc044e7987219",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "GDL",
+   "destination_name": "Guadalajara",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 863.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-25T22:12:00-06:00",
+   "return_at": "",
+   "duration": 78,
+   "link": "https://www.aviasales.com/search/MEX2512GDL1?t=VB17982367201798241400000078NLUGDL_46d153849802e04e621dc044e7987219_3564&search_date=24122026&expected_price_uuid=01a2a9d5-9600-8030-2310-97041400c8b3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YqqDRo1DxNKJV7B0Aew0Yw&expected_price_source=share&expected_price_currency=mxn&expected_price=863",
+   "title": "Flight deals from Mexico City to Guadalajara",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guadalajara-20261225-46d15384/"
   },
   {
    "id": "0c6316adc388cb2e6c52bab8ebd0c261",
@@ -90,26 +110,6 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-paz-20270228-967ca2ae/"
   },
   {
-   "id": "9431c7533a9bf61c0416e202e13e87af",
-   "kind": "flight",
-   "origin": "GDL",
-   "origin_name": "Guadalajara",
-   "destination": "CUN",
-   "destination_name": "Cancún",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 2062.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-06T17:44:00-06:00",
-   "return_at": "",
-   "duration": 161,
-   "link": "https://www.aviasales.com/search/GDL0601CUN1?t=VB17992574401799270700000161GDLCUN_9431c7533a9bf61c0416e202e13e87af_8519&search_date=24122026&expected_price_uuid=01a2a9af-b1ee-8030-a6a5-6a8cdf7e0c8f&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=8gLAsTg13tVn65R946T3dA&expected_price_source=share&expected_price_currency=mxn&expected_price=2062",
-   "title": "Flight deals from Guadalajara to Cancun",
-   "micro": "/oferta/vuelos/vuelo-guadalajara-cancun-20270106-9431c753/"
-  },
-  {
    "id": "b305a0db751adc1a1bc2f10928eef7a0",
    "kind": "flight",
    "origin": "MEX",
@@ -148,26 +148,6 @@
    "link": "https://www.aviasales.com/search/MEX2812SDQ1?t=W117985008401798523340000255NLUSDQ_c5484824b28df9c5fe60bbbbf2a63c2e_25273&search_date=24122026&expected_price_uuid=01a2aa58-6e07-8030-af3d-6f7cedffbbe1&static_fare_key=TY%7CP0%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=91hErHrsBudZm5hN4vEAyQ&expected_price_source=share&expected_price_currency=mxn&expected_price=6117",
    "title": "Flight deals from Mexico City to Santo Domingo",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-santo-domingo-20261228-c5484824/"
-  },
-  {
-   "id": "25edac4cd7ba6f1fe379450018880e2a",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "PAR",
-   "destination_name": "París",
-   "airline": "WS",
-   "airline_title": "WestJet",
-   "logo": "https://pics.avs.io/600/150/WS.png",
-   "logo_tipo": "",
-   "price": 6421.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-25T00:25:00-06:00",
-   "return_at": "",
-   "duration": 3125,
-   "link": "https://www.aviasales.com/search/MEX2501PAR1?t=WS18008367001801049400003125MEXYVRYYCCDG_25edac4cd7ba6f1fe379450018880e2a_26529&search_date=24122026&expected_price_uuid=01a2a9a9-ad72-8040-6f1f-2f449c10a162&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VzZafxk3GDK0L1g9lh_vZQ&expected_price_source=share&expected_price_currency=mxn&expected_price=6421",
-   "title": "Flight deals from Mexico City to Paris",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-paris-20270125-25edac4c/"
   },
   {
    "id": "36d230f6dda819717efc3baf4b23aecd",

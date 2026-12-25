@@ -1,6 +1,6 @@
 {
- "generated_at": 1798167843.1216445,
- "generated_at_str": "24/12/2026 21:04",
+ "generated_at": 1798171443.5207515,
+ "generated_at_str": "24/12/2026 22:04",
  "origins": [
   "MEX",
   "GDL",
@@ -28,26 +28,6 @@
    "link": "https://www.aviasales.com/search/MEX0801OAX1?t=AM17994300001799434200000070NLUOAX_85021f15f17289d6af568b4413e203cb_3362&search_date=24122026&expected_price_uuid=01a2aa64-f297-8031-2e50-8f82562070c7&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AHOuNbwa459YJfzSE6kgfg&expected_price_source=share&expected_price_currency=mxn&expected_price=814",
    "title": "Flight deals from Mexico City to Oaxaca",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-oaxaca-de-juarez-20270108-85021f15/"
-  },
-  {
-   "id": "46d153849802e04e621dc044e7987219",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "GDL",
-   "destination_name": "Guadalajara",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 863.0,
-   "currency": "MXN",
-   "departure_at": "2026-12-25T22:12:00-06:00",
-   "return_at": "",
-   "duration": 78,
-   "link": "https://www.aviasales.com/search/MEX2512GDL1?t=VB17982367201798241400000078NLUGDL_46d153849802e04e621dc044e7987219_3564&search_date=24122026&expected_price_uuid=01a2a9d5-9600-8030-2310-97041400c8b3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YqqDRo1DxNKJV7B0Aew0Yw&expected_price_source=share&expected_price_currency=mxn&expected_price=863",
-   "title": "Flight deals from Mexico City to Guadalajara",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guadalajara-20261225-46d15384/"
   },
   {
    "id": "0c6316adc388cb2e6c52bab8ebd0c261",
@@ -128,6 +108,26 @@
    "link": "https://www.aviasales.com/search/MEX2512QRO1?t=Y417982252001798240500000255MEXMTYQRO_b305a0db751adc1a1bc2f10928eef7a0_10464&search_date=24122026&expected_price_uuid=01a2aa39-588c-8030-2eb7-281ddef664da&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=Cx3CVffCeEsrcpmnvOyP6Q&expected_price_source=share&expected_price_currency=mxn&expected_price=2533",
    "title": "Flight deals from Mexico City to Queretaro",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-municipio-de-queretaro-20261225-b305a0db/"
+  },
+  {
+   "id": "7b693d69b9bbd4952adef0e418eb18eb",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "LIM",
+   "destination_name": "Lima",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 5037.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-30T22:00:00-06:00",
+   "return_at": "",
+   "duration": 355,
+   "link": "https://www.aviasales.com/search/MEX3001LIM1?t=Y418013464001801371300000355MEXLIM_7b693d69b9bbd4952adef0e418eb18eb_20811&search_date=24122026&expected_price_uuid=01a2aa5b-ed0c-8030-aae9-ee5b36c92dac&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=AfVV86GkYWKy9Hv5LaMWAA&expected_price_source=share&expected_price_currency=mxn&expected_price=5037",
+   "title": "Flight deals from Mexico City to Lima",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-lima-20270130-7b693d69/"
   },
   {
    "id": "c5484824b28df9c5fe60bbbbf2a63c2e",

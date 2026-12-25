@@ -54,10 +54,10 @@
    "micro_pages": 30
   },
   "elektra": {
-   "last_attempt": 1798164242.0160794,
-   "items": 3160,
-   "status": "ok",
-   "reason": "",
+   "last_attempt": 1798167841.9141905,
+   "items": 0,
+   "status": "down",
+   "reason": "HTTP Error 500: Internal Server Error",
    "host": "pc",
    "last_complete_sweep": 1798164242.0160794,
    "micro_pages": 15
@@ -72,5 +72,5 @@
    "host": "pc"
   }
  },
- "updated_at": 1798167856.645027
+ "updated_at": 1798167863.2078116
 }

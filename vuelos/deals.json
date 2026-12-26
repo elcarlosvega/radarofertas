@@ -1,6 +1,6 @@
 {
- "generated_at": 1798257843.3942168,
- "generated_at_str": "25/12/2026 22:04",
+ "generated_at": 1798261452.3652983,
+ "generated_at_str": "25/12/2026 23:04",
  "origins": [
   "MEX",
   "GDL",
@@ -50,7 +50,7 @@
    "micro": "/oferta/vuelos/vuelo-guadalajara-ciudad-de-mexico-20270125-c0f1e464/"
   },
   {
-   "id": "3c96d4ab81812312270a3b3f2e4a2212",
+   "id": "ca4e4a6912b38ae7ccb94e91f473cb30",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -62,32 +62,12 @@
    "logo_tipo": "",
    "price": 2283.0,
    "currency": "MXN",
-   "departure_at": "2027-01-26T12:05:00-06:00",
+   "departure_at": "2027-01-27T12:05:00-06:00",
    "return_at": "",
    "duration": 233,
-   "link": "https://www.aviasales.com/search/MEX2601LAS1?t=Y418009651001800971880000233MEXLAS_3c96d4ab81812312270a3b3f2e4a2212_9431&search_date=25122026&expected_price_uuid=01a2af3d-ac9a-8040-aca6-4c55bfe39e53&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=25P_QIwO_QX2wkEZ6bYFGA&expected_price_source=share&expected_price_currency=mxn&expected_price=2283",
+   "link": "https://www.aviasales.com/search/MEX2701LAS1?t=Y418010515001801058280000233MEXLAS_ca4e4a6912b38ae7ccb94e91f473cb30_9411&search_date=25122026&expected_price_uuid=01a2af72-2ff3-8040-a989-49d48dc9a90d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=25P_QIwO_QX2wkEZ6bYFGA&expected_price_source=share&expected_price_currency=mxn&expected_price=2283",
    "title": "Flight deals from Mexico City to Las Vegas",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-las-vegas-20270126-3c96d4ab/"
-  },
-  {
-   "id": "4deee219c19dc290f118df7783e28884",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "YVR",
-   "destination_name": "Vancouver",
-   "airline": "F8",
-   "airline_title": "Flair Airlines",
-   "logo": "https://pics.avs.io/600/150/F8.png",
-   "logo_tipo": "",
-   "price": 3079.0,
-   "currency": "MXN",
-   "departure_at": "2027-02-01T00:25:00-06:00",
-   "return_at": "",
-   "duration": 365,
-   "link": "https://www.aviasales.com/search/MEX0102YVR1?t=F818014415001801459800000365MEXYVR_4deee219c19dc290f118df7783e28884_12721&search_date=25122026&expected_price_uuid=01a2af3e-caa0-8040-2ef8-b24d938160a3&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SDsRrw5-cM-1e8hBo6Ek6Q&expected_price_source=share&expected_price_currency=mxn&expected_price=3079",
-   "title": "Flight deals from Mexico City to Vancouver",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-vancouver-20270201-4deee219/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-las-vegas-20270127-ca4e4a69/"
   },
   {
    "id": "bcd811a9f1986471debd03a1ed1464a4",
@@ -130,6 +110,26 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-lima-20270121-c0ae7108/"
   },
   {
+   "id": "962b38a9b98f70d992fd7f54ae7d40d2",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "CTG",
+   "destination_name": "Cartagena de Indias",
+   "airline": "CM",
+   "airline_title": "Copa Airlines",
+   "logo": "https://pics.avs.io/600/150/CM.png",
+   "logo_tipo": "",
+   "price": 3720.0,
+   "currency": "MXN",
+   "departure_at": "2026-12-31T15:30:00-06:00",
+   "return_at": "",
+   "duration": 390,
+   "link": "https://www.aviasales.com/search/MEX3112CTG1?t=CM17987310001798758000000390MEXPTYCTG_962b38a9b98f70d992fd7f54ae7d40d2_15330&search_date=26122026&expected_price_uuid=01a2b02e-def6-8030-e5b0-381e4a0481d6&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=n_OKM1cyp1hlOb1pnwUCuA&expected_price_source=share&expected_price_currency=mxn&expected_price=3720",
+   "title": "Flight deals from Mexico City to Cartagena",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cartagena-de-indias-20261231-962b38a9/"
+  },
+  {
    "id": "480174572b740f96f340b261b48e4e1f",
    "kind": "flight",
    "origin": "MEX",
@@ -165,7 +165,7 @@
    "departure_at": "2026-12-31T15:30:00-06:00",
    "return_at": "",
    "duration": 631,
-   "link": "https://www.aviasales.com/search/MEX3112HAV1?t=CM17987310001798772460000631MEXPTYHAV_cfb75d742c8c61ea23bd8c43053e171e_23686&search_date=26122026&expected_price_uuid=01a2b02f-409b-8031-6936-fde4f8b25fe8&static_fare_key=TY%7CP0%7CH1%7CL1_1_0%7CCH1%7CR0%7CTBC1&itinerary_key=Pmwm40TKd78yrZPdBCFrPg&expected_price_source=share&expected_price_currency=mxn&expected_price=5747",
+   "link": "https://www.aviasales.com/search/MEX3112HAV1?t=CM17987310001798772460000631MEXPTYHAV_cfb75d742c8c61ea23bd8c43053e171e_23686&search_date=26122026&expected_price_uuid=01a2b096-6665-8040-67bb-822e4c29f11c&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH1%7CR0%7CTBC1&itinerary_key=Pmwm40TKd78yrZPdBCFrPg&expected_price_source=share&expected_price_currency=mxn&expected_price=5747",
    "title": "Flight deals from Mexico City to Havana",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-habana-20261231-cfb75d74/"
   },

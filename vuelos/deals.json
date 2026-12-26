@@ -1,6 +1,6 @@
 {
- "generated_at": 1798322643.7355905,
- "generated_at_str": "26/12/2026 16:04",
+ "generated_at": 1798326243.3191943,
+ "generated_at_str": "26/12/2026 17:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,26 +9,6 @@
   "VER"
  ],
  "deals": [
-  {
-   "id": "f0bbbd1511a10093c83c246edcdeebf4",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "GDL",
-   "destination_name": "Guadalajara",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
-   "logo_tipo": "",
-   "price": 506.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-19T19:52:00-06:00",
-   "return_at": "",
-   "duration": 67,
-   "link": "https://www.aviasales.com/search/MEX1901GDL1?t=Y418003883201800392340000067TLCGDL_f0bbbd1511a10093c83c246edcdeebf4_2086&search_date=26122026&expected_price_uuid=01a2b33d-76d7-8030-efe2-01d67090d11d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=s_nJnOQxjwwPl2AIRhp5Jw&expected_price_source=share&expected_price_currency=mxn&expected_price=506",
-   "title": "Flight deals from Mexico City to Guadalajara",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guadalajara-20270119-f0bbbd15/"
-  },
   {
    "id": "e15176b880cbda6c97d8e24a0b6df62e",
    "kind": "flight",
@@ -128,6 +108,26 @@
    "link": "https://www.aviasales.com/search/MEX0502SDQ1?t=DM18018471001801870140000264NLUSDQ_48190f1c4593720a5866c0379047dcab_11121&search_date=26122026&expected_price_uuid=01a2b376-5549-8031-6e28-fe0565c16c1a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rnc-JWh6wwWO9C2eO_ghYg&expected_price_source=share&expected_price_currency=mxn&expected_price=2698",
    "title": "Flight deals from Mexico City to Santo Domingo",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-santo-domingo-20270205-48190f1c/"
+  },
+  {
+   "id": "f9a9da1664eb4a9e1a14e91ffdfab21d",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "GUA",
+   "destination_name": "Guatemala",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 3488.0,
+   "currency": "MXN",
+   "departure_at": "2027-04-01T06:35:00-06:00",
+   "return_at": "",
+   "duration": 399,
+   "link": "https://www.aviasales.com/search/MEX0104GUA1?t=Y418065613001806585240000399TLCCUNGUA_f9a9da1664eb4a9e1a14e91ffdfab21d_14374&search_date=26122026&expected_price_uuid=01a2b384-3424-8031-27f4-b1d0ef65debf&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH1%7CR0%7CTBC1&itinerary_key=vCak092vTFiDww4Y9dE35g&expected_price_source=share&expected_price_currency=mxn&expected_price=3488",
+   "title": "Flight deals from Mexico City to Guatemala City",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guatemala-20270401-f9a9da16/"
   },
   {
    "id": "4a03ad12e8db994a91fcb23b3bdca136",

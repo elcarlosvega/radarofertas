@@ -1,6 +1,6 @@
 {
- "generated_at": 1798319116.5071404,
- "generated_at_str": "26/12/2026 15:05",
+ "generated_at": 1798322686.9424899,
+ "generated_at_str": "26/12/2026 16:04",
  "thresholds": {
   "min_pct": 25.0,
   "min_amount": 1500.0
@@ -3329,7 +3329,7 @@
    "starts": "2026-12-26T06:00:00.000Z",
    "ends": "2026-12-29T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1798319116.5071404,
+   "first_seen": 1798319124.3501787,
    "h_dias": 14,
    "h_min": 2799.0,
    "h_min7": 3099.0
@@ -3832,26 +3832,6 @@
    "h_min": 6599.0,
    "h_ayer": 6999.0,
    "h_min7": 6999.0
-  },
-  {
-   "id": "652707",
-   "name": "Whirlpool Centro de lavado Eléctrico 20Kg/10Kg",
-   "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Linea-Blanca/Lavadoras-y-Secadoras/Whirlpool-Centro-de-lavado-Electrico-20Kg10Kg/p/652707",
-   "img": "https://www.costco.com.mx/medias/sys_master/products/h03/hef/365808515317790.jpg",
-   "category": "Linea Blanca y Cocina",
-   "price_old": 30499.0,
-   "price_new": 22499.0,
-   "pct": 26.2,
-   "amount": 8000.0,
-   "starts": "2026-12-21T06:00:00.000Z",
-   "ends": "2026-12-28T05:59:59.999Z",
-   "in_stock": true,
-   "first_seen": 1797840319.2937095,
-   "h_dias": 99,
-   "h_min": 21499.0,
-   "h_ayer": 22499.0,
-   "h_min7": 22499.0,
-   "h_min90": 21499.0
   },
   {
    "id": "682698",
@@ -11053,6 +11033,26 @@
    "h_min": 10999.0,
    "h_ayer": 11999.0,
    "h_min7": 11999.0
+  },
+  {
+   "id": "696990",
+   "name": "Philips, 3300 Series Full Auto Cafetera Espresso Automática",
+   "url": "https://www.costco.com.mx/Electrodomesticos/Electrodomesticos-de-Cocina/Maquinas-de-Espresso/Philips-3300-Series-Full-Auto-Cafetera-Espresso-Automatica/p/696990",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h53/h9b/385219891658782.jpg",
+   "category": "Electrodomesticos",
+   "price_old": 12399.0,
+   "price_new": 9999.0,
+   "pct": 19.4,
+   "amount": 2400.0,
+   "starts": "2026-12-21T06:00:00.000Z",
+   "ends": "2027-01-04T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797836710.699885,
+   "h_dias": 114,
+   "h_min": 8679.0,
+   "h_ayer": 9999.0,
+   "h_min7": 9299.0,
+   "h_min90": 8679.0
   },
   {
    "id": "705981",

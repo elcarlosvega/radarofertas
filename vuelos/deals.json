@@ -1,6 +1,6 @@
 {
- "generated_at": 1798265043.6374583,
- "generated_at_str": "26/12/2026 00:04",
+ "generated_at": 1798268643.3433459,
+ "generated_at_str": "26/12/2026 01:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,6 +9,26 @@
   "VER"
  ],
  "deals": [
+  {
+   "id": "708f14091122745dc3113f105814f154",
+   "kind": "flight",
+   "origin": "GDL",
+   "origin_name": "Guadalajara",
+   "destination": "MEX",
+   "destination_name": "Ciudad de México",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 1316.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-22T18:00:00-06:00",
+   "return_at": "",
+   "duration": 79,
+   "link": "https://www.aviasales.com/search/GDL2201MEX1?t=VB18006408001800645540000079GDLNLU_708f14091122745dc3113f105814f154_5424&search_date=26122026&expected_price_uuid=01a2b11a-f2e4-8030-2df3-01c0c64d4dde&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=ad5FpavdNgGHoYb5bsHd0w&expected_price_source=share&expected_price_currency=mxn&expected_price=1316",
+   "title": "Flight deals from Guadalajara to Mexico City",
+   "micro": "/oferta/vuelos/vuelo-guadalajara-ciudad-de-mexico-20270122-708f1409/"
+  },
   {
    "id": "954cb5efda761a7e77c7d448c73e7313",
    "kind": "flight",

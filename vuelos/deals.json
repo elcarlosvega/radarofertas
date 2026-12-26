@@ -1,6 +1,6 @@
 {
- "generated_at": 1798315443.721217,
- "generated_at_str": "26/12/2026 14:04",
+ "generated_at": 1798319043.600784,
+ "generated_at_str": "26/12/2026 15:04",
  "origins": [
   "MEX",
   "GDL",
@@ -28,6 +28,46 @@
    "link": "https://www.aviasales.com/search/MEX1901GDL1?t=Y418003883201800392340000067TLCGDL_f0bbbd1511a10093c83c246edcdeebf4_2086&search_date=26122026&expected_price_uuid=01a2b33d-76d7-8030-efe2-01d67090d11d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=s_nJnOQxjwwPl2AIRhp5Jw&expected_price_source=share&expected_price_currency=mxn&expected_price=506",
    "title": "Flight deals from Mexico City to Guadalajara",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guadalajara-20270119-f0bbbd15/"
+  },
+  {
+   "id": "e15176b880cbda6c97d8e24a0b6df62e",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "CUN",
+   "destination_name": "Cancún",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 854.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-16T15:50:00-06:00",
+   "return_at": "",
+   "duration": 130,
+   "link": "https://www.aviasales.com/search/MEX1601CUN1?t=VB18001146001800126000000130NLUCUN_e15176b880cbda6c97d8e24a0b6df62e_3518&search_date=26122026&expected_price_uuid=01a2b412-b7a1-8040-a727-4e7371c74f09&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zewZhhAWLknVDSh5QKA2ww&expected_price_source=share&expected_price_currency=mxn&expected_price=854",
+   "title": "Flight deals from Mexico City to Cancun",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270116-e15176b8/"
+  },
+  {
+   "id": "255269b756691d4f0084edade8535c8a",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "HUX",
+   "destination_name": "Santa María",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 1171.0,
+   "currency": "MXN",
+   "departure_at": "2027-09-26T13:35:00-05:00",
+   "return_at": "",
+   "duration": 80,
+   "link": "https://www.aviasales.com/search/MEX2609HUX1?t=Y418219657001821970500000080MEXHUX_255269b756691d4f0084edade8535c8a_4827&search_date=26122026&expected_price_uuid=01a2b3f9-a11e-8040-6fe4-fa3cc13c7baf&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LykddeLwdVBtcJj648mepg&expected_price_source=share&expected_price_currency=mxn&expected_price=1171",
+   "title": "Flight deals from Mexico City to Huatulco",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-santa-maria-20270926-255269b7/"
   },
   {
    "id": "692fd620279446910b8b70b3b249f8a2",
@@ -90,26 +130,6 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-santo-domingo-20270205-48190f1c/"
   },
   {
-   "id": "f9a9da1664eb4a9e1a14e91ffdfab21d",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "GUA",
-   "destination_name": "Guatemala",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
-   "logo_tipo": "",
-   "price": 3488.0,
-   "currency": "MXN",
-   "departure_at": "2027-04-01T06:35:00-06:00",
-   "return_at": "",
-   "duration": 399,
-   "link": "https://www.aviasales.com/search/MEX0104GUA1?t=Y418065613001806585240000399TLCCUNGUA_f9a9da1664eb4a9e1a14e91ffdfab21d_14374&search_date=26122026&expected_price_uuid=01a2b384-3424-8031-27f4-b1d0ef65debf&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH1%7CR0%7CTBC1&itinerary_key=vCak092vTFiDww4Y9dE35g&expected_price_source=share&expected_price_currency=mxn&expected_price=3488",
-   "title": "Flight deals from Mexico City to Guatemala City",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guatemala-20270401-f9a9da16/"
-  },
-  {
    "id": "4a03ad12e8db994a91fcb23b3bdca136",
    "kind": "flight",
    "origin": "MEX",
@@ -130,7 +150,7 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-santiago-de-chile-20261231-4a03ad12/"
   },
   {
-   "id": "d0b1136fa944c358d6cf3cffa9c4d069",
+   "id": "99a59eb70e1d19694f5752247b702f8c",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -140,14 +160,14 @@
    "airline_title": "Arajet",
    "logo": "https://pics.avs.io/600/232/DM.png",
    "logo_tipo": "lockup",
-   "price": 6318.0,
+   "price": 6628.0,
    "currency": "MXN",
-   "departure_at": "2027-06-07T16:46:00-05:00",
+   "departure_at": "2027-04-14T16:51:00-05:00",
    "return_at": "",
-   "duration": 854,
-   "link": "https://www.aviasales.com/search/MEX0706BUE1?t=DM18123867601812448800000854NLUPUJEZE_d0b1136fa944c358d6cf3cffa9c4d069_26040&search_date=26122026&expected_price_uuid=01a2b3d1-769d-8031-27c4-4f9a5c064ba0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7LPHbWXo6ig0cFoStxcMhA&expected_price_source=share&expected_price_currency=mxn&expected_price=6318",
+   "duration": 849,
+   "link": "https://www.aviasales.com/search/MEX1404BUE1?t=DM18077214601807783200000849NLUPUJEZE_99a59eb70e1d19694f5752247b702f8c_27317&search_date=26122026&expected_price_uuid=01a2b3fc-e76e-8030-29ac-04ec6463e4fa&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ht5Poqx-VAi8yt2PprY6UA&expected_price_source=share&expected_price_currency=mxn&expected_price=6628",
    "title": "Flight deals from Mexico City to Buenos Aires",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-buenos-aires-20270607-d0b1136f/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-buenos-aires-20270414-99a59eb7/"
   },
   {
    "id": "4c33926bcc165695592d943e273baaac",
@@ -168,26 +188,6 @@
    "link": "https://www.aviasales.com/search/MEX2101HAV1?t=VB18005115001800527700000210NLUHAV_4c33926bcc165695592d943e273baaac_36052&search_date=26122026&expected_price_uuid=01a2b3c1-0e0d-8030-6d47-59337e21ae8e&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=ji0KJsA1MazZ4LNt_FRqfQ&expected_price_source=share&expected_price_currency=mxn&expected_price=8748",
    "title": "Flight deals from Mexico City to Havana",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-habana-20270121-4c33926b/"
-  },
-  {
-   "id": "7c9fdbf8c3be7879b152c0cd2e2a1806",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "IST",
-   "destination_name": "Estambul",
-   "airline": "KL",
-   "airline_title": "KLM",
-   "logo": "https://pics.avs.io/600/150/KL.png",
-   "logo_tipo": "",
-   "price": 16332.0,
-   "currency": "MXN",
-   "departure_at": "2026-12-30T21:50:00-06:00",
-   "return_at": "",
-   "duration": 1050,
-   "link": "https://www.aviasales.com/search/MEX3012IST1?t=KL17986674001798762800001050MEXAMSSAW_7c9fdbf8c3be7879b152c0cd2e2a1806_67312&search_date=26122026&expected_price_uuid=01a2b2ca-7590-8040-a77c-06d292945131&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OQDgTH8eqmHOy3BCwihQSg&expected_price_source=share&expected_price_currency=mxn&expected_price=16332",
-   "title": "Flight deals from Mexico City to Istanbul",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20261230-7c9fdbf8/"
   },
   {
    "id": "8a3f77cac0407963e8d9cb2482d2ca1d",

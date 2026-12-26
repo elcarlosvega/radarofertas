@@ -1,6 +1,6 @@
 {
- "generated_at": 1798275843.4030044,
- "generated_at_str": "26/12/2026 03:04",
+ "generated_at": 1798279443.4614384,
+ "generated_at_str": "26/12/2026 04:04",
  "origins": [
   "MEX",
   "GDL",
@@ -50,24 +50,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-los-cabos-20270124-615ac9dc/"
   },
   {
-   "id": "6bf4b24f343e6e5c9f74cce3cd1528b8",
+   "id": "dcc6a5645ba3170a92ef675e6d2968af",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
    "destination": "CUN",
    "destination_name": "Cancún",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
-   "logo_tipo": "",
-   "price": 788.0,
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 942.0,
    "currency": "MXN",
-   "departure_at": "2027-01-26T10:40:00-06:00",
+   "departure_at": "2027-01-26T20:25:00-06:00",
    "return_at": "",
-   "duration": 138,
-   "link": "https://www.aviasales.com/search/MEX2601CUN1?t=Y418009600001800971880000138NLUCUN_6bf4b24f343e6e5c9f74cce3cd1528b8_3249&search_date=26122026&expected_price_uuid=01a2b127-790f-8030-2eda-d03eb09d6aea&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bPwXfFaQTUfs0mD8aiMcgA&expected_price_source=share&expected_price_currency=mxn&expected_price=788",
+   "duration": 130,
+   "link": "https://www.aviasales.com/search/MEX2601CUN1?t=VB18009951001801006500000130NLUCUN_dcc6a5645ba3170a92ef675e6d2968af_3881&search_date=26122026&expected_price_uuid=01a2b19e-df6d-8040-a49b-8900e79a505a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Vr_uD2BiDRNQPfl-6eUFlw&expected_price_source=share&expected_price_currency=mxn&expected_price=942",
    "title": "Flight deals from Mexico City to Cancun",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270126-6bf4b24f/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270126-dcc6a564/"
   },
   {
    "id": "708f14091122745dc3113f105814f154",
@@ -128,26 +128,6 @@
    "link": "https://www.aviasales.com/search/MEX3112HAV1?t=CM17987310001798772460000631MEXPTYHAV_cfb75d742c8c61ea23bd8c43053e171e_23686&search_date=26122026&expected_price_uuid=01a2b096-6665-8040-67bb-822e4c29f11c&static_fare_key=TY%7CP1%7CH1%7CL1_1_0%7CCH1%7CR0%7CTBC1&itinerary_key=Pmwm40TKd78yrZPdBCFrPg&expected_price_source=share&expected_price_currency=mxn&expected_price=5747",
    "title": "Flight deals from Mexico City to Havana",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-habana-20261231-cfb75d74/"
-  },
-  {
-   "id": "ea066f972e0c114264b063fb6d2729b4",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "MAD",
-   "destination_name": "Ciudad de Madrid",
-   "airline": "IB",
-   "airline_title": "Iberia",
-   "logo": "https://pics.avs.io/600/150/IB.png",
-   "logo_tipo": "",
-   "price": 11411.0,
-   "currency": "MXN",
-   "departure_at": "2027-02-26T12:50:00-06:00",
-   "return_at": "",
-   "duration": 610,
-   "link": "https://www.aviasales.com/search/MEX2602MAD1?t=IB18036462001803708000000610MEXMAD_ea066f972e0c114264b063fb6d2729b4_47025&search_date=26122026&expected_price_uuid=01a2b05e-3009-8030-6304-587cce992703&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=XyvrW2fF-cMSMCDg2qmKVw&expected_price_source=share&expected_price_currency=mxn&expected_price=11411",
-   "title": "Flight deals from Mexico City to Madrid",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ciudad-de-madrid-20270226-ea066f97/"
   },
   {
    "id": "0864d8417fc83c05cfaeb19485dd656c",

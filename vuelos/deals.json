@@ -1,6 +1,6 @@
 {
- "generated_at": 1798380243.3468328,
- "generated_at_str": "27/12/2026 08:04",
+ "generated_at": 1798383843.7146082,
+ "generated_at_str": "27/12/2026 09:04",
  "origins": [
   "MEX",
   "GDL",
@@ -70,24 +70,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tapachula-de-cordova-y-ordonez-20270915-47b5aaca/"
   },
   {
-   "id": "784b0fbd447c8545ca720026a45eb393",
+   "id": "17373e75d7442479bc8f3d7f9cd46562",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "MIA",
-   "destination_name": "Miami",
+   "destination": "LAP",
+   "destination_name": "La Paz",
    "airline": "Y4",
    "airline_title": "Volaris",
    "logo": "https://pics.avs.io/600/136/Y4.png",
    "logo_tipo": "",
-   "price": 3144.0,
+   "price": 2068.0,
    "currency": "MXN",
-   "departure_at": "2027-02-10T09:45:00-06:00",
+   "departure_at": "2027-01-16T15:22:00-06:00",
    "return_at": "",
-   "duration": 183,
-   "link": "https://www.aviasales.com/search/MEX1002MIA1?t=Y418022527001802267280000183MEXMIA_784b0fbd447c8545ca720026a45eb393_12952&search_date=27122026&expected_price_uuid=01a2b693-04fd-8030-2d87-0c917a649840&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Zwsn7JqY9wzFg-Qh9fao2w&expected_price_source=share&expected_price_currency=mxn&expected_price=3144",
-   "title": "Flight deals from Mexico City to Miami",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-miami-20270210-784b0fbd/"
+   "duration": 137,
+   "link": "https://www.aviasales.com/search/MEX1601LAP1?t=Y418001129201800117540000137NLULAP_17373e75d7442479bc8f3d7f9cd46562_8518&search_date=27122026&expected_price_uuid=01a2b7ce-47f0-8030-a0ce-93225bc18102&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH1%7CR0%7CTBC1&itinerary_key=CeQLGjtxb9mXwudvYeeM6Q&expected_price_source=share&expected_price_currency=mxn&expected_price=2068",
+   "title": "Flight deals from Mexico City to La Paz",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-paz-20270116-17373e75/"
   },
   {
    "id": "e599dc7b8791d796d4b7913ad23d5a2c",
@@ -148,26 +148,6 @@
    "link": "https://www.aviasales.com/search/MEX2803PAR1?t=IB18062328001806312000000840MEXMADORY_0a2a7e260b65eabaa94cefc265063581_44852&search_date=27122026&expected_price_uuid=01a2b6dc-cb5b-8031-6bbf-f872683c80ef&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=j_v6b7uLKtMo2D0LX99bxg&expected_price_source=share&expected_price_currency=mxn&expected_price=10887",
    "title": "Flight deals from Mexico City to Paris",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-paris-20270328-0a2a7e26/"
-  },
-  {
-   "id": "97b4f2b46fa4b0df5dcb981533fbdab2",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "SEL",
-   "destination_name": "Seúl",
-   "airline": "AM",
-   "airline_title": "Aeromexico",
-   "logo": "https://pics.avs.io/600/106/AM.png",
-   "logo_tipo": "",
-   "price": 12078.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-17T20:05:00-06:00",
-   "return_at": "",
-   "duration": 1145,
-   "link": "https://www.aviasales.com/search/MEX1701SEL1?t=AM18002163001800339000001145MEXICN_97b4f2b46fa4b0df5dcb981533fbdab2_49757&search_date=27122026&expected_price_uuid=01a2b680-6ce8-8040-a7e6-cd56fdfc2ef4&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=3ylSEfNKyOlF26jsHh6iug&expected_price_source=share&expected_price_currency=mxn&expected_price=12078",
-   "title": "Flight deals from Mexico City to Seoul",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-seul-20270117-97b4f2b4/"
   },
   {
    "id": "574a208560fd6f2c561eff8240f3499f",

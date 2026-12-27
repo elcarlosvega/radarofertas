@@ -1,6 +1,6 @@
 {
- "generated_at": 1798329843.59135,
- "generated_at_str": "26/12/2026 18:04",
+ "generated_at": 1798333443.6528904,
+ "generated_at_str": "26/12/2026 19:04",
  "origins": [
   "MEX",
   "GDL",
@@ -45,7 +45,7 @@
    "departure_at": "2027-02-26T12:08:00-06:00",
    "return_at": "",
    "duration": 99,
-   "link": "https://www.aviasales.com/search/GDL2602LAP1?t=VB18036436801803646020000099GDLLAP_a2055b63ae10946d4ac9baddef428fa1_4304&search_date=26122026&expected_price_uuid=01a2b4c9-d659-8030-ad03-079fb59a3dc1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lWrNOtAmToL987FzrBX-zg&expected_price_source=share&expected_price_currency=mxn&expected_price=1044",
+   "link": "https://www.aviasales.com/search/GDL2602LAP1?t=VB18036436801803646020000099GDLLAP_a2055b63ae10946d4ac9baddef428fa1_4304&search_date=27122026&expected_price_uuid=01a2b4ea-c34b-8030-ed00-89a92f9c1467&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lWrNOtAmToL987FzrBX-zg&expected_price_source=share&expected_price_currency=mxn&expected_price=1044",
    "title": "Flight deals from Guadalajara to La Paz",
    "micro": "/oferta/vuelos/vuelo-guadalajara-la-paz-20270226-a2055b63/"
   },
@@ -90,6 +90,26 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270206-11962886/"
   },
   {
+   "id": "b250b995e728b6e1f8f4e71bf1d4ed00",
+   "kind": "flight",
+   "origin": "MTY",
+   "origin_name": "Monterrey",
+   "destination": "GDL",
+   "destination_name": "Guadalajara",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 1956.0,
+   "currency": "MXN",
+   "departure_at": "2027-08-01T11:25:00-05:00",
+   "return_at": "",
+   "duration": 88,
+   "link": "https://www.aviasales.com/search/MTY0108GDL1?t=VB18171195001817124780000088MTYGDL_b250b995e728b6e1f8f4e71bf1d4ed00_8061&search_date=27122026&expected_price_uuid=01a2b4e9-9ee9-8030-e458-13b76c244e80&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=c_PUgwJ0tz8efEtkt34rHQ&expected_price_source=share&expected_price_currency=mxn&expected_price=1956",
+   "title": "Flight deals from Monterrey to Guadalajara",
+   "micro": "/oferta/vuelos/vuelo-monterrey-guadalajara-20270801-b250b995/"
+  },
+  {
    "id": "b702ae52a7677d9a0378a4b82cadb47b",
    "kind": "flight",
    "origin": "MEX",
@@ -108,6 +128,26 @@
    "link": "https://www.aviasales.com/search/MEX1101GUA1?t=Y417996937001799700540000114MEXGUA_b702ae52a7677d9a0378a4b82cadb47b_9963&search_date=26122026&expected_price_uuid=01a2b498-ce6a-8040-2b8c-2bf997f588b9&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cK71aofVtl7V8UW2Xwg63A&expected_price_source=share&expected_price_currency=mxn&expected_price=2417",
    "title": "Flight deals from Mexico City to Guatemala City",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guatemala-20270111-b702ae52/"
+  },
+  {
+   "id": "e56835d69d09321e3597ceda9391842a",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "NYC",
+   "destination_name": "Nueva York",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 2958.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-23T11:10:00-06:00",
+   "return_at": "",
+   "duration": 529,
+   "link": "https://www.aviasales.com/search/MEX2301NYC1?t=Y418007026001800737940000529MEXMCOLGA_e56835d69d09321e3597ceda9391842a_12189&search_date=27122026&expected_price_uuid=01a2b4da-9c7f-8040-af31-80b9a65f70b4&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mZS8GNXw5lFvcy8MDQgICw&expected_price_source=share&expected_price_currency=mxn&expected_price=2957",
+   "title": "Flight deals from Mexico City to New York",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-nueva-york-20270123-e56835d6/"
   },
   {
    "id": "4a03ad12e8db994a91fcb23b3bdca136",
@@ -168,26 +208,6 @@
    "link": "https://www.aviasales.com/search/MEX2101HAV1?t=VB18005115001800527700000210NLUHAV_4c33926bcc165695592d943e273baaac_36052&search_date=26122026&expected_price_uuid=01a2b3c1-0e0d-8030-6d47-59337e21ae8e&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=ji0KJsA1MazZ4LNt_FRqfQ&expected_price_source=share&expected_price_currency=mxn&expected_price=8748",
    "title": "Flight deals from Mexico City to Havana",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-habana-20270121-4c33926b/"
-  },
-  {
-   "id": "20b0ed719f8f9a045c48936de0449b8b",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "LPB",
-   "destination_name": "La Paz",
-   "airline": "AM",
-   "airline_title": "Aeromexico",
-   "logo": "https://pics.avs.io/600/106/AM.png",
-   "logo_tipo": "",
-   "price": 10739.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-05T10:50:00-06:00",
-   "return_at": "",
-   "duration": 910,
-   "link": "https://www.aviasales.com/search/MEX0501LPB1?t=AM17991462001799208000000910MEXLIMLPB_20b0ed719f8f9a045c48936de0449b8b_44260&search_date=26122026&expected_price_uuid=01a2b4bc-f731-8040-abfc-537fee087275&static_fare_key=TY%7CP1%7CH0%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=CLkF_s5tFk626E0vw2s3DQ&expected_price_source=share&expected_price_currency=mxn&expected_price=10739",
-   "title": "Flight deals from Mexico City to La Paz",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-paz-20270105-20b0ed71/"
   },
   {
    "id": "8a3f77cac0407963e8d9cb2482d2ca1d",

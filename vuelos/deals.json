@@ -1,6 +1,6 @@
 {
- "generated_at": 1798391051.787918,
- "generated_at_str": "27/12/2026 11:04",
+ "generated_at": 1798394643.368446,
+ "generated_at_str": "27/12/2026 12:04",
  "origins": [
   "MEX",
   "GDL",
@@ -50,26 +50,6 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270131-a9961008/"
   },
   {
-   "id": "47b5aacac3fe67bbca156248c399a8d0",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "TAP",
-   "destination_name": "Tapachula de Córdova y Ordóñez",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 1461.0,
-   "currency": "MXN",
-   "departure_at": "2027-09-15T15:05:00-05:00",
-   "return_at": "",
-   "duration": 1094,
-   "link": "https://www.aviasales.com/search/MEX1509TAP1?t=VB18210207001821086340001094TLCMTYTAP_47b5aacac3fe67bbca156248c399a8d0_6020&search_date=27122026&expected_price_uuid=01a2b762-3b74-8031-20a0-2cd011dabec7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CXbkLRsNSLxESUJ8jqM2-A&expected_price_source=share&expected_price_currency=mxn&expected_price=1461",
-   "title": "Flight deals from Mexico City to Tapachula",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tapachula-de-cordova-y-ordonez-20270915-47b5aaca/"
-  },
-  {
    "id": "aed4be386c92e02bd394a48e03e7a065",
    "kind": "flight",
    "origin": "MEX",
@@ -108,6 +88,26 @@
    "link": "https://www.aviasales.com/search/MEX1601LAP1?t=Y418001129201800117540000137NLULAP_17373e75d7442479bc8f3d7f9cd46562_8518&search_date=27122026&expected_price_uuid=01a2b7ce-47f0-8030-a0ce-93225bc18102&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH1%7CR0%7CTBC1&itinerary_key=CeQLGjtxb9mXwudvYeeM6Q&expected_price_source=share&expected_price_currency=mxn&expected_price=2068",
    "title": "Flight deals from Mexico City to La Paz",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-paz-20270116-17373e75/"
+  },
+  {
+   "id": "cba48ca3d25af47d7b683465ce7118a9",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "CPE",
+   "destination_name": "San Francisco de Campeche",
+   "airline": "AM",
+   "airline_title": "Aeromexico",
+   "logo": "https://pics.avs.io/600/106/AM.png",
+   "logo_tipo": "",
+   "price": 4551.0,
+   "currency": "MXN",
+   "departure_at": "2027-10-16T17:10:00-05:00",
+   "return_at": "",
+   "duration": 110,
+   "link": "https://www.aviasales.com/search/MEX1610CPE1?t=AM18237066001823713200000110MEXCPE_cba48ca3d25af47d7b683465ce7118a9_18749&search_date=27122026&expected_price_uuid=01a2b875-1223-8040-adf6-278052eaf0bd&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=3vONK_2_em1-M8Q8HGXDDg&expected_price_source=share&expected_price_currency=mxn&expected_price=4551",
+   "title": "Flight deals from Mexico City to Campeche",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-san-francisco-de-campeche-20271016-cba48ca3/"
   },
   {
    "id": "ae1f0f5ff5705306abdab1a2e7dc3871",

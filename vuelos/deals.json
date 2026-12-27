@@ -1,6 +1,6 @@
 {
- "generated_at": 1798351443.7321904,
- "generated_at_str": "27/12/2026 00:04",
+ "generated_at": 1798355043.4535077,
+ "generated_at_str": "27/12/2026 01:04",
  "origins": [
   "MEX",
   "GDL",
@@ -210,6 +210,26 @@
    "micro": "/oferta/vuelos/vuelo-guadalajara-ciudad-de-mexico-20270111-973b1e4c/"
   },
   {
+   "id": "ecec9e3e60c46f8b8de06ece7935d511",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "GUA",
+   "destination_name": "Guatemala",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 2134.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-20T18:55:00-06:00",
+   "return_at": "",
+   "duration": 114,
+   "link": "https://www.aviasales.com/search/MEX2001GUA1?t=Y418004713001800478140000114MEXGUA_ecec9e3e60c46f8b8de06ece7935d511_8792&search_date=27122026&expected_price_uuid=01a2b55b-47f3-8040-a193-f9923ac637f2&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cK71aofVtl7V8UW2Xwg63A&expected_price_source=share&expected_price_currency=mxn&expected_price=2134",
+   "title": "Flight deals from Mexico City to Guatemala City",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guatemala-20270120-ecec9e3e/"
+  },
+  {
    "id": "7057569d23fd72e03a7546ef02c7b383",
    "kind": "flight",
    "origin": "MEX",
@@ -228,26 +248,6 @@
    "link": "https://www.aviasales.com/search/MEX1404SJO1?t=VB18077403001807839000001645NLUMTYSJO_7057569d23fd72e03a7546ef02c7b383_11857&search_date=27122026&expected_price_uuid=01a2b55b-aa34-8040-aca0-4e5329253c63&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=hHBMJWj7BwH0qCFBmI97fw&expected_price_source=share&expected_price_currency=mxn&expected_price=2878",
    "title": "Flight deals from Mexico City to San Jose",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-san-jose-20270414-7057569d/"
-  },
-  {
-   "id": "e56835d69d09321e3597ceda9391842a",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "NYC",
-   "destination_name": "Nueva York",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
-   "logo_tipo": "",
-   "price": 2958.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-23T11:10:00-06:00",
-   "return_at": "",
-   "duration": 529,
-   "link": "https://www.aviasales.com/search/MEX2301NYC1?t=Y418007026001800737940000529MEXMCOLGA_e56835d69d09321e3597ceda9391842a_12189&search_date=27122026&expected_price_uuid=01a2b4da-9c7f-8040-af31-80b9a65f70b4&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mZS8GNXw5lFvcy8MDQgICw&expected_price_source=share&expected_price_currency=mxn&expected_price=2957",
-   "title": "Flight deals from Mexico City to New York",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-nueva-york-20270123-e56835d6/"
   },
   {
    "id": "e599dc7b8791d796d4b7913ad23d5a2c",

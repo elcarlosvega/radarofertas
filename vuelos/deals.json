@@ -1,6 +1,6 @@
 {
- "generated_at": 1798373053.1924522,
- "generated_at_str": "27/12/2026 06:04",
+ "generated_at": 1798376642.9281824,
+ "generated_at_str": "27/12/2026 07:04",
  "origins": [
   "MEX",
   "GDL",
@@ -108,6 +108,26 @@
    "link": "https://www.aviasales.com/search/MEX0101CTG1?t=VB17988318601798849800000239NLUCTG_e599dc7b8791d796d4b7913ad23d5a2c_13610&search_date=27122026&expected_price_uuid=01a2b6cf-ce20-8040-6222-e3c7585f4202&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=m_IpztswlLd7ewAM0J43mA&expected_price_source=share&expected_price_currency=mxn&expected_price=3304",
    "title": "Flight deals from Mexico City to Cartagena",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cartagena-de-indias-20270101-e599dc7b/"
+  },
+  {
+   "id": "d1cba587a7cdd4bb2eff05321104a6fa",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "HAV",
+   "destination_name": "La Habana",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 7205.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-20T13:15:00-06:00",
+   "return_at": "",
+   "duration": 395,
+   "link": "https://www.aviasales.com/search/MEX2001HAV1?t=VB18004509001800478200000395MEXMIDHAV_d1cba587a7cdd4bb2eff05321104a6fa_29681&search_date=27122026&expected_price_uuid=01a2b767-f305-8030-a13c-d58d2173d3a6&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=UnUzbf2bF0wjFZxeqI5tkQ&expected_price_source=share&expected_price_currency=mxn&expected_price=7205",
+   "title": "Flight deals from Mexico City to Havana",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-la-habana-20270120-d1cba587/"
   },
   {
    "id": "0a2a7e260b65eabaa94cefc265063581",

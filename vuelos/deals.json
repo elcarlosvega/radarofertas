@@ -1,6 +1,6 @@
 {
- "generated_at": 1798387444.92095,
- "generated_at_str": "27/12/2026 10:04",
+ "generated_at": 1798391051.787918,
+ "generated_at_str": "27/12/2026 11:04",
  "origins": [
   "MEX",
   "GDL",
@@ -10,7 +10,7 @@
  ],
  "deals": [
   {
-   "id": "01b8ec2ebc322338d034d50591611850",
+   "id": "1b2ba0c7bf52beb2e0ed210065aa2143",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -22,12 +22,12 @@
    "logo_tipo": "",
    "price": 526.0,
    "currency": "MXN",
-   "departure_at": "2027-01-20T19:52:00-06:00",
+   "departure_at": "2027-01-21T13:40:00-06:00",
    "return_at": "",
    "duration": 67,
-   "link": "https://www.aviasales.com/search/MEX2001GDL1?t=Y418004747201800478740000067TLCGDL_01b8ec2ebc322338d034d50591611850_2167&search_date=27122026&expected_price_uuid=01a2b706-e0b6-8030-eb91-ce6f91e40ee7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=s_nJnOQxjwwPl2AIRhp5Jw&expected_price_source=share&expected_price_currency=mxn&expected_price=526",
+   "link": "https://www.aviasales.com/search/MEX2101GDL1?t=Y418005388001800542820000067TLCGDL_1b2ba0c7bf52beb2e0ed210065aa2143_2167&search_date=27122026&expected_price_uuid=01a2b831-4687-8030-a700-86d12c122aed&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bVmlK0PjMbwRiwcb8fKAWA&expected_price_source=share&expected_price_currency=mxn&expected_price=526",
    "title": "Flight deals from Mexico City to Guadalajara",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guadalajara-20270120-01b8ec2e/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guadalajara-20270121-1b2ba0c7/"
   },
   {
    "id": "a9961008fba3c3c66e9781a483c132e1",
@@ -85,7 +85,7 @@
    "departure_at": "2027-01-21T18:55:00-06:00",
    "return_at": "",
    "duration": 114,
-   "link": "https://www.aviasales.com/search/MEX2101GUA1?t=Y418005577001800564540000114MEXGUA_aed4be386c92e02bd394a48e03e7a065_7344&search_date=27122026&expected_price_uuid=01a2b806-3df6-8040-a238-348b842591b4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cK71aofVtl7V8UW2Xwg63A&expected_price_source=share&expected_price_currency=mxn&expected_price=1783",
+   "link": "https://www.aviasales.com/search/MEX2101GUA1?t=Y418005577001800564540000114MEXGUA_aed4be386c92e02bd394a48e03e7a065_7344&search_date=27122026&expected_price_uuid=01a2b84d-997f-8031-23b4-419027d19649&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cK71aofVtl7V8UW2Xwg63A&expected_price_source=share&expected_price_currency=mxn&expected_price=1783",
    "title": "Flight deals from Mexico City to Guatemala City",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guatemala-20270121-aed4be38/"
   },

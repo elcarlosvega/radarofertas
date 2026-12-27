@@ -1,6 +1,6 @@
 {
- "generated_at": 1798355043.4535077,
- "generated_at_str": "27/12/2026 01:04",
+ "generated_at": 1798358643.4444404,
+ "generated_at_str": "27/12/2026 02:04",
  "origins": [
   "MEX",
   "GDL",
@@ -110,7 +110,7 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ixtapa-20270101-72895645/"
   },
   {
-   "id": "6f9a750fb688760b4a726f6ff9e4784c",
+   "id": "a9961008fba3c3c66e9781a483c132e1",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -120,34 +120,14 @@
    "airline_title": "Viva Aerobus",
    "logo": "https://pics.avs.io/600/310/VB.png",
    "logo_tipo": "lockup",
-   "price": 993.0,
+   "price": 1205.0,
    "currency": "MXN",
-   "departure_at": "2027-02-22T17:42:00-06:00",
+   "departure_at": "2027-01-31T17:47:00-06:00",
    "return_at": "",
    "duration": 133,
-   "link": "https://www.aviasales.com/search/MEX2202CUN1?t=VB18033181201803329700000133TLCCUN_6f9a750fb688760b4a726f6ff9e4784c_4089&search_date=27122026&expected_price_uuid=01a2b5f6-e7cb-8040-a86d-53c5584264e5&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=bFhvq8tY2kGzLRLq_iTBxQ&expected_price_source=share&expected_price_currency=mxn&expected_price=993",
+   "link": "https://www.aviasales.com/search/MEX3101CUN1?t=VB18014176201801429200000133TLCCUN_a9961008fba3c3c66e9781a483c132e1_4966&search_date=27122026&expected_price_uuid=01a2b645-2865-8030-aa4c-ae75c4ec7463&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=-GX-4sSIC5i5zEQJgyjDQQ&expected_price_source=share&expected_price_currency=mxn&expected_price=1205",
    "title": "Flight deals from Mexico City to Cancun",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270222-6f9a750f/"
-  },
-  {
-   "id": "a2055b63ae10946d4ac9baddef428fa1",
-   "kind": "flight",
-   "origin": "GDL",
-   "origin_name": "Guadalajara",
-   "destination": "LAP",
-   "destination_name": "La Paz",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 1044.0,
-   "currency": "MXN",
-   "departure_at": "2027-02-26T12:08:00-06:00",
-   "return_at": "",
-   "duration": 99,
-   "link": "https://www.aviasales.com/search/GDL2602LAP1?t=VB18036436801803646020000099GDLLAP_a2055b63ae10946d4ac9baddef428fa1_4304&search_date=27122026&expected_price_uuid=01a2b4ea-c34b-8030-ed00-89a92f9c1467&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lWrNOtAmToL987FzrBX-zg&expected_price_source=share&expected_price_currency=mxn&expected_price=1044",
-   "title": "Flight deals from Guadalajara to La Paz",
-   "micro": "/oferta/vuelos/vuelo-guadalajara-la-paz-20270226-a2055b63/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270131-a9961008/"
   },
   {
    "id": "e1a83720dcdb6c9049fe2c31b94541b9",

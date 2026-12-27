@@ -1,6 +1,6 @@
 {
- "generated_at": 1798365843.3901422,
- "generated_at_str": "27/12/2026 04:04",
+ "generated_at": 1798369447.1811442,
+ "generated_at_str": "27/12/2026 05:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,6 +9,26 @@
   "VER"
  ],
  "deals": [
+  {
+   "id": "01b8ec2ebc322338d034d50591611850",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "GDL",
+   "destination_name": "Guadalajara",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 526.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-20T19:52:00-06:00",
+   "return_at": "",
+   "duration": 67,
+   "link": "https://www.aviasales.com/search/MEX2001GDL1?t=Y418004747201800478740000067TLCGDL_01b8ec2ebc322338d034d50591611850_2167&search_date=27122026&expected_price_uuid=01a2b706-e0b6-8030-eb91-ce6f91e40ee7&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=s_nJnOQxjwwPl2AIRhp5Jw&expected_price_source=share&expected_price_currency=mxn&expected_price=526",
+   "title": "Flight deals from Mexico City to Guadalajara",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guadalajara-20270120-01b8ec2e/"
+  },
   {
    "id": "fa8db7dac359b4a2e80ed9792002550b",
    "kind": "flight",
@@ -50,7 +70,7 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-monterrey-20270122-84612824/"
   },
   {
-   "id": "a9961008fba3c3c66e9781a483c132e1",
+   "id": "6f9a750fb688760b4a726f6ff9e4784c",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -60,14 +80,14 @@
    "airline_title": "Viva Aerobus",
    "logo": "https://pics.avs.io/600/310/VB.png",
    "logo_tipo": "lockup",
-   "price": 1205.0,
+   "price": 993.0,
    "currency": "MXN",
-   "departure_at": "2027-01-31T17:47:00-06:00",
+   "departure_at": "2027-02-22T17:42:00-06:00",
    "return_at": "",
    "duration": 133,
-   "link": "https://www.aviasales.com/search/MEX3101CUN1?t=VB18014176201801429200000133TLCCUN_a9961008fba3c3c66e9781a483c132e1_4966&search_date=27122026&expected_price_uuid=01a2b645-2865-8030-aa4c-ae75c4ec7463&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=-GX-4sSIC5i5zEQJgyjDQQ&expected_price_source=share&expected_price_currency=mxn&expected_price=1205",
+   "link": "https://www.aviasales.com/search/MEX2202CUN1?t=VB18033181201803329700000133TLCCUN_6f9a750fb688760b4a726f6ff9e4784c_4089&search_date=27122026&expected_price_uuid=01a2b5f6-e7cb-8040-a86d-53c5584264e5&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=bFhvq8tY2kGzLRLq_iTBxQ&expected_price_source=share&expected_price_currency=mxn&expected_price=993",
    "title": "Flight deals from Mexico City to Cancun",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270131-a9961008/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270222-6f9a750f/"
   },
   {
    "id": "e1a83720dcdb6c9049fe2c31b94541b9",
@@ -168,26 +188,6 @@
    "link": "https://www.aviasales.com/search/MTY2904LAS1?t=VB18089998801809007440000186MTYLAS_de2424ddeb45d212ff2d03469a09a080_19461&search_date=27122026&expected_price_uuid=01a2b5d5-364f-8040-67a4-a380403dfe63&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=_3K3bKSKGtYGWmq6zr-oyA&expected_price_source=share&expected_price_currency=mxn&expected_price=4724",
    "title": "Flight deals from Monterrey to Las Vegas",
    "micro": "/oferta/vuelos/vuelo-monterrey-las-vegas-20270429-de2424dd/"
-  },
-  {
-   "id": "cb2bf537225ab6e864dda3e5eb7c915e",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "MVD",
-   "destination_name": "Montevideo",
-   "airline": "AR",
-   "airline_title": "Aerolineas Argentinas",
-   "logo": "https://pics.avs.io/600/150/AR.png",
-   "logo_tipo": "",
-   "price": 7798.0,
-   "currency": "MXN",
-   "departure_at": "2027-05-01T06:21:00-05:00",
-   "return_at": "",
-   "duration": 1629,
-   "link": "https://www.aviasales.com/search/MEX0105MVD1?t=AR18091524601809261000001629TLCCUNEZEAEPMVD_cb2bf537225ab6e864dda3e5eb7c915e_32125&search_date=27122026&expected_price_uuid=01a2b5c4-e1da-8030-6f91-100f0dbf7a90&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GVu9NXEdswcwDtbugj48Tw&expected_price_source=share&expected_price_currency=mxn&expected_price=7798",
-   "title": "Flight deals from Mexico City to Montevideo",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-montevideo-20270501-cb2bf537/"
   },
   {
    "id": "0a2a7e260b65eabaa94cefc265063581",

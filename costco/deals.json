@@ -1,6 +1,6 @@
 {
- "generated_at": 1798470300.69088,
- "generated_at_str": "28/12/2026 09:05",
+ "generated_at": 1798473899.4308357,
+ "generated_at_str": "28/12/2026 10:04",
  "thresholds": {
   "min_pct": 25.0,
   "min_amount": 1500.0
@@ -882,7 +882,7 @@
    "starts": "2026-12-28T06:00:00.000Z",
    "ends": "2026-12-29T05:59:59.999Z",
    "in_stock": true,
-   "first_seen": 1798470300.69088,
+   "first_seen": 1798470309.9281132,
    "h_dias": 97,
    "h_min": 27999.0,
    "h_min7": 27999.0,
@@ -18437,6 +18437,26 @@
    "h_min7": 18999.0
   },
   {
+   "id": "694482",
+   "name": "Bertazzoni Estufa de Piso de Gas de 91cm con 6 Quemadores",
+   "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Linea-Blanca/Estufas-y-Campanas/Bertazzoni-Estufa-de-Piso-de-Gas-de-91cm-con-6-Quemadores/p/694482",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h71/h4b/363624469200926.jpg",
+   "category": "Linea Blanca y Cocina",
+   "price_old": 159999.0,
+   "price_new": 144999.0,
+   "pct": 9.4,
+   "amount": 15000.0,
+   "starts": "2026-12-28T06:00:00.000Z",
+   "ends": "2026-12-29T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1798445119.1808565,
+   "h_dias": 90,
+   "h_min": 119999.0,
+   "h_ayer": 144999.0,
+   "h_min7": 144999.0,
+   "h_min90": 119999.0
+  },
+  {
    "id": "706543",
    "name": "Vento Motocicleta 2027 Hipster 200cc Blanca",
    "url": "https://www.costco.com.mx/Deportes/Motociclismo/Motocicletas/Vento-Motocicleta-2027-Hipster-200cc-Blanca/p/706543",
@@ -19284,6 +19304,25 @@
    "first_seen": 1798445119.1808565,
    "h_dias": 34,
    "h_min": 80999.0,
+   "h_ayer": 94999.0,
+   "h_min7": 94999.0
+  },
+  {
+   "id": "694480",
+   "name": "Bertazzoni Estufa de Gas 5 Quemadores 91 cm",
+   "url": "https://www.costco.com.mx/Linea-Blanca-y-Cocina/Linea-Blanca/Estufas-y-Campanas/Bertazzoni-Estufa-de-Gas-5-Quemadores-91-cm/p/694480",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h3f/he6/363624468742174.jpg",
+   "category": "Linea Blanca y Cocina",
+   "price_old": 99999.0,
+   "price_new": 94999.0,
+   "pct": 5.0,
+   "amount": 5000.0,
+   "starts": "2026-12-28T06:00:00.000Z",
+   "ends": "2026-12-29T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1798445119.1808565,
+   "h_dias": 89,
+   "h_min": 74999.0,
    "h_ayer": 94999.0,
    "h_min7": 94999.0
   },

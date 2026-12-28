@@ -1,6 +1,6 @@
 {
- "generated_at": 1798423443.5007422,
- "generated_at_str": "27/12/2026 20:04",
+ "generated_at": 1798427046.8982792,
+ "generated_at_str": "27/12/2026 21:04",
  "origins": [
   "MEX",
   "GDL",
@@ -88,6 +88,26 @@
    "link": "https://www.aviasales.com/search/GDL0802CUN1?t=VB18021099001802123100000160GDLCUN_1014cf20cf15ede24f7a1f66a745dba6_7222&search_date=27122026&expected_price_uuid=01a2b97c-1fe5-8040-246b-36c1ac233d6a&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=TrXG_Q9UadOiCV9SN00bOg&expected_price_source=share&expected_price_currency=mxn&expected_price=1748",
    "title": "Flight deals from Guadalajara to Cancun",
    "micro": "/oferta/vuelos/vuelo-guadalajara-cancun-20270208-1014cf20/"
+  },
+  {
+   "id": "4c3d39a15ba6414f348d05a06fbbb702",
+   "kind": "flight",
+   "origin": "GDL",
+   "origin_name": "Guadalajara",
+   "destination": "ORL",
+   "destination_name": "Orlando",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 2901.0,
+   "currency": "MXN",
+   "departure_at": "2027-02-05T09:00:00-06:00",
+   "return_at": "",
+   "duration": 208,
+   "link": "https://www.aviasales.com/search/GDL0502ORL1?t=Y418018180001801834080000208GDLMCO_4c3d39a15ba6414f348d05a06fbbb702_11967&search_date=28122026&expected_price_uuid=01a2ba5d-d218-8040-aed4-7c274ec06326&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3yu9G9HUj18vQABQiYdFEw&expected_price_source=share&expected_price_currency=mxn&expected_price=2901",
+   "title": "Flight deals from Guadalajara to Orlando",
+   "micro": "/oferta/vuelos/vuelo-guadalajara-orlando-20270205-4c3d39a1/"
   },
   {
    "id": "72ce1605b1d0677674083b922f118f85",
@@ -220,12 +240,12 @@
    "airline_title": "Air France",
    "logo": "https://pics.avs.io/600/150/AF.png",
    "logo_tipo": "",
-   "price": 11123.0,
+   "price": 11122.0,
    "currency": "MXN",
    "departure_at": "2027-04-01T22:05:00-06:00",
    "return_at": "",
    "duration": 990,
-   "link": "https://www.aviasales.com/search/MEX0104TLL1?t=AF18066171001806708900000990MEXCDGTLL_864766bfde2f719393c7f9fbf7d591bb_45887&search_date=28122026&expected_price_uuid=01a2ba51-84c5-8030-6297-66af4114e575&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tWhbwaUaC2B8uSXDwGxeDA&expected_price_source=share&expected_price_currency=mxn&expected_price=11123",
+   "link": "https://www.aviasales.com/search/MEX0104TLL1?t=AF18066171001806708900000990MEXCDGTLL_864766bfde2f719393c7f9fbf7d591bb_45887&search_date=28122026&expected_price_uuid=01a2ba51-84c5-8030-6297-66af4114e575&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tWhbwaUaC2B8uSXDwGxeDA&expected_price_source=share&expected_price_currency=mxn&expected_price=11122",
    "title": "Flight deals from Mexico City to Tallinn",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tallin-20270401-864766bf/"
   }

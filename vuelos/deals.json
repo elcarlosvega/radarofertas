@@ -1,6 +1,6 @@
 {
- "generated_at": 1798502644.050828,
- "generated_at_str": "28/12/2026 18:04",
+ "generated_at": 1798506243.4145086,
+ "generated_at_str": "28/12/2026 19:04",
  "origins": [
   "MEX",
   "GDL",
@@ -30,7 +30,7 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guadalajara-20270302-9bebd415/"
   },
   {
-   "id": "88e6ccdfb401cb3308329087d889df86",
+   "id": "aeb8578385d0520cb955c9d9016dd53d",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -40,14 +40,34 @@
    "airline_title": "Volaris",
    "logo": "https://pics.avs.io/600/136/Y4.png",
    "logo_tipo": "",
-   "price": 768.0,
+   "price": 767.0,
    "currency": "MXN",
-   "departure_at": "2027-01-17T08:25:00-06:00",
+   "departure_at": "2027-01-11T08:25:00-06:00",
    "return_at": "",
    "duration": 137,
-   "link": "https://www.aviasales.com/search/MEX1701CUN1?t=Y418001743001800186120000137TLCCUN_88e6ccdfb401cb3308329087d889df86_3161&search_date=28122026&expected_price_uuid=01a2bf05-d2c2-8030-2587-fa5505d19cb2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9tUdYUMRCx3WyeCWXQuYAw&expected_price_source=share&expected_price_currency=mxn&expected_price=768",
+   "link": "https://www.aviasales.com/search/MEX1101CUN1?t=Y417996559001799667720000137TLCCUN_aeb8578385d0520cb955c9d9016dd53d_3160&search_date=29122026&expected_price_uuid=01a2bf31-06f2-8030-2869-157d3d16a37c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9tUdYUMRCx3WyeCWXQuYAw&expected_price_source=share&expected_price_currency=mxn&expected_price=767",
    "title": "Flight deals from Mexico City to Cancun",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270117-88e6ccdf/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270111-aeb85783/"
+  },
+  {
+   "id": "77e1044f95e635d6e9c22e9e90b0201b",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "OAX",
+   "destination_name": "Oaxaca de Juárez",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 807.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-15T18:54:00-06:00",
+   "return_at": "",
+   "duration": 68,
+   "link": "https://www.aviasales.com/search/MEX1501OAX1?t=VB18000392401800043320000068NLUOAX_77e1044f95e635d6e9c22e9e90b0201b_3322&search_date=28122026&expected_price_uuid=01a2bef9-9986-8031-293b-403cc4c045d7&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gbNcgTAB5mV20RCb8mRp9w&expected_price_source=share&expected_price_currency=mxn&expected_price=807",
+   "title": "Flight deals from Mexico City to Oaxaca",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-oaxaca-de-juarez-20270115-77e1044f/"
   },
   {
    "id": "9ab84c680d6681186bdd7252b07ca5b3",
@@ -88,26 +108,6 @@
    "link": "https://www.aviasales.com/search/MEX1401TQO1?t=VB17999376001799948100000115NLUTQO_dd497d264d74427e3f094ee90fe71e95_3764&search_date=28122026&expected_price_uuid=01a2be18-a5ff-8031-614c-168cad1e4ba8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Wg-AIrdV9TI11IiTXnducQ&expected_price_source=share&expected_price_currency=mxn&expected_price=914",
    "title": "Flight deals from Mexico City to Tulum",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-municipio-de-tulum-20270114-dd497d26/"
-  },
-  {
-   "id": "abbbb86cbc934db4a5787dd7c52c1f81",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "OAX",
-   "destination_name": "Oaxaca de Juárez",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 1068.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-18T18:54:00-06:00",
-   "return_at": "",
-   "duration": 68,
-   "link": "https://www.aviasales.com/search/MEX1801OAX1?t=VB18002984401800302520000068NLUOAX_abbbb86cbc934db4a5787dd7c52c1f81_4398&search_date=28122026&expected_price_uuid=01a2bdd8-f230-8040-669f-11900b7f9517&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=gbNcgTAB5mV20RCb8mRp9w&expected_price_source=share&expected_price_currency=mxn&expected_price=1068",
-   "title": "Flight deals from Mexico City to Oaxaca",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-oaxaca-de-juarez-20270118-abbbb86c/"
   },
   {
    "id": "fff580b8bfbbeca1178f2d2561c83c58",
@@ -190,26 +190,6 @@
    "micro": "/oferta/vuelos/vuelo-monterrey-cancun-20270105-84b96859/"
   },
   {
-   "id": "5326f4f479bd57e52049795e9b63260a",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "GUA",
-   "destination_name": "Guatemala",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
-   "logo_tipo": "",
-   "price": 3153.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-15T06:33:00-06:00",
-   "return_at": "",
-   "duration": 465,
-   "link": "https://www.aviasales.com/search/MEX1501GUA1?t=Y417999947801800022680000465NLUGDLGUA_5326f4f479bd57e52049795e9b63260a_12985&search_date=28122026&expected_price_uuid=01a2bdd5-2716-8040-65e7-d869f0884a8a&static_fare_key=TY%7CP1%7CH0%7CL1_1_15%7CCH1%7CR0%7CTBC1&itinerary_key=Dzpj4GhSr8TwO7prCPtgcA&expected_price_source=share&expected_price_currency=mxn&expected_price=3153",
-   "title": "Flight deals from Mexico City to Guatemala City",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guatemala-20270115-5326f4f4/"
-  },
-  {
    "id": "9b6594743b0152c217d55fc82fd56c6f",
    "kind": "flight",
    "origin": "GDL",
@@ -248,6 +228,26 @@
    "link": "https://www.aviasales.com/search/MEX2201SDQ1?t=DM18006608401800683340000255NLUSDQ_425d824794ae6c0a5d2d1f43f6cefe72_14617&search_date=28122026&expected_price_uuid=01a2bef5-c7e8-8031-2f9e-b5b52554e7a0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PP9fLdOXS8nq6PBWJdtZ1w&expected_price_source=share&expected_price_currency=mxn&expected_price=3550",
    "title": "Flight deals from Mexico City to Santo Domingo",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-santo-domingo-20270122-425d8247/"
+  },
+  {
+   "id": "bcd811a9f1986471debd03a1ed1464a4",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "PUJ",
+   "destination_name": "Punta Cana",
+   "airline": "DM",
+   "airline_title": "Arajet",
+   "logo": "https://pics.avs.io/600/232/DM.png",
+   "logo_tipo": "lockup",
+   "price": 3767.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-22T17:05:00-06:00",
+   "return_at": "",
+   "duration": 264,
+   "link": "https://www.aviasales.com/search/MEX2201PUJ1?t=DM18006375001800660540000264NLUPUJ_bcd811a9f1986471debd03a1ed1464a4_15512&search_date=28122026&expected_price_uuid=01a2bef0-7c94-8030-2373-77faa64788b0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wzttcNdMf_OV4faXbkV3Zg&expected_price_source=share&expected_price_currency=mxn&expected_price=3767",
+   "title": "Flight deals from Mexico City to Punta Cana",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-punta-cana-20270122-bcd811a9/"
   },
   {
    "id": "ec49fabfb9e4462067046da00fc163af",

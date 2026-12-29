@@ -1,13 +1,13 @@
 {
  "stores": {
   "costco": {
-   "last_attempt": 1798560290.788829,
-   "last_complete_sweep": 1798560290.788829,
-   "items": 980,
+   "last_attempt": 1798564189.607279,
+   "last_complete_sweep": 1798564189.607279,
+   "items": 950,
    "status": "ok",
    "reason": "",
    "host": "pc",
-   "micro_pages": 0
+   "micro_pages": 33
   },
   "palacio": {
    "last_attempt": 1798560394.122007,
@@ -72,5 +72,5 @@
    "host": "pc"
   }
  },
- "updated_at": 1798563871.6387622
+ "updated_at": 1798564193.017945
 }

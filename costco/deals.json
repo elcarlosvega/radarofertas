@@ -1,6 +1,6 @@
 {
- "generated_at": 1798643089.2102664,
- "generated_at_str": "30/12/2026 09:04",
+ "generated_at": 1798646708.5090785,
+ "generated_at_str": "30/12/2026 10:05",
  "thresholds": {
   "min_pct": 25.0,
   "min_amount": 1500.0
@@ -7138,6 +7138,25 @@
    "h_min7": 1499.25
   },
   {
+   "id": "707224",
+   "name": "Steve Madden VSD.05063.0BRN.55 Armazón Oftálmico",
+   "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Steve-Madden-VSD050630BRN55-Armazon-Oftalmico/p/707224",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h78/h64/486353241341982.jpg",
+   "category": "Optica",
+   "price_old": 1999.0,
+   "price_new": 1499.25,
+   "pct": 25.0,
+   "amount": 499.75,
+   "starts": "2026-12-21T06:00:00.000Z",
+   "ends": "2027-01-19T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797840319.2937095,
+   "h_dias": 74,
+   "h_min": 1499.25,
+   "h_ayer": 1499.25,
+   "h_min7": 1499.25
+  },
+  {
    "id": "706979",
    "name": "Steve Madden VSD.50191.0PNK.55 Armazón Oftálmico",
    "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Steve-Madden-VSD501910PNK55-Armazon-Oftalmico/p/706979",
@@ -7475,6 +7494,44 @@
    "in_stock": true,
    "first_seen": 1797836710.699885,
    "h_dias": 25,
+   "h_min": 1124.25,
+   "h_ayer": 1124.25,
+   "h_min7": 1124.25
+  },
+  {
+   "id": "705950",
+   "name": "Bulova Gisela Armazón Oftálmico",
+   "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Bulova-Gisela-Armazon-Oftalmico/p/705950",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h43/h91/519183120302110.jpg",
+   "category": "Optica",
+   "price_old": 1499.0,
+   "price_new": 1124.25,
+   "pct": 25.0,
+   "amount": 374.75,
+   "starts": "2026-12-21T06:00:00.000Z",
+   "ends": "2027-01-19T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797840319.2937095,
+   "h_dias": 44,
+   "h_min": 1124.25,
+   "h_ayer": 1124.25,
+   "h_min7": 1124.25
+  },
+  {
+   "id": "705949",
+   "name": "Bulova Desert Hills Armazón Oftálmico",
+   "url": "https://www.costco.com.mx/Optica/Optica/Armazones-Oftalmicos/Bulova-Desert-Hills-Armazon-Oftalmico/p/705949",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h77/ha1/519183121481758.jpg",
+   "category": "Optica",
+   "price_old": 1499.0,
+   "price_new": 1124.25,
+   "pct": 25.0,
+   "amount": 374.75,
+   "starts": "2026-12-21T06:00:00.000Z",
+   "ends": "2027-01-19T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797840319.2937095,
+   "h_dias": 44,
    "h_min": 1124.25,
    "h_ayer": 1124.25,
    "h_min7": 1124.25
@@ -14375,6 +14432,23 @@
    "h_min": 13999.0,
    "h_ayer": 16999.0,
    "h_min7": 16999.0
+  },
+  {
+   "id": "703093",
+   "name": "NordicTrack Caminadora T Series 10.5",
+   "url": "https://www.costco.com.mx/Deportes/Aparatos-de-Ejercicio/Caminadoras/NordicTrack-Caminadora-T-Series-105/p/703093",
+   "img": "https://www.costco.com.mx/medias/sys_master/products/h82/h60/520288637386782.jpg",
+   "category": "Deportes",
+   "price_old": 19999.0,
+   "price_new": 16999.0,
+   "pct": 15.0,
+   "amount": 3000.0,
+   "starts": "2026-12-21T06:00:00.000Z",
+   "ends": "2027-01-19T05:59:59.999Z",
+   "in_stock": true,
+   "first_seen": 1797836710.699885,
+   "h_dias": 6,
+   "h_min": 16999.0
   },
   {
    "id": "680747",

@@ -1,6 +1,6 @@
 {
- "generated_at": 1798675442.8191702,
- "generated_at_str": "30/12/2026 18:04",
+ "generated_at": 1798679042.5212786,
+ "generated_at_str": "30/12/2026 19:04",
  "origins": [
   "MEX",
   "GDL",
@@ -30,7 +30,7 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-monterrey-20270114-e278171b/"
   },
   {
-   "id": "d6389e28bfa9c9002a48a30ea0d3f335",
+   "id": "b549cf2dceff8178a05913754e2abac0",
    "kind": "flight",
    "origin": "MTY",
    "origin_name": "Monterrey",
@@ -42,12 +42,12 @@
    "logo_tipo": "",
    "price": 781.0,
    "currency": "MXN",
-   "departure_at": "2027-01-09T18:30:00-06:00",
+   "departure_at": "2027-01-02T06:00:00-06:00",
    "return_at": "",
    "duration": 85,
-   "link": "https://www.aviasales.com/search/MTY0901MEX1?t=Y417995194001799524500000085MTYTLC_d6389e28bfa9c9002a48a30ea0d3f335_3237&search_date=30122026&expected_price_uuid=01a2c92c-61fe-8040-63c1-09e32b4dc465&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-XG5huhvouT8cdwMANhKgA&expected_price_source=share&expected_price_currency=mxn&expected_price=781",
+   "link": "https://www.aviasales.com/search/MTY0201MEX1?t=Y417988696001798874700000085MTYTLC_b549cf2dceff8178a05913754e2abac0_3237&search_date=30122026&expected_price_uuid=01a2c940-457d-8040-2350-a9895ed80dc6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=prvqeMEI5nwTmrXYRiQsQg&expected_price_source=share&expected_price_currency=mxn&expected_price=781",
    "title": "Flight deals from Monterrey to Mexico City",
-   "micro": "/oferta/vuelos/vuelo-monterrey-ciudad-de-mexico-20270109-d6389e28/"
+   "micro": "/oferta/vuelos/vuelo-monterrey-ciudad-de-mexico-20270102-b549cf2d/"
   },
   {
    "id": "0c6316adc388cb2e6c52bab8ebd0c261",
@@ -250,26 +250,6 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-municipio-de-cozumel-20270103-375dd45f/"
   },
   {
-   "id": "6d7aa7df53d14f0f511f3cb4f0a3977a",
-   "kind": "flight",
-   "origin": "GDL",
-   "origin_name": "Guadalajara",
-   "destination": "CHI",
-   "destination_name": "Chicago",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
-   "logo_tipo": "",
-   "price": 3366.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-25T10:21:00-06:00",
-   "return_at": "",
-   "duration": 860,
-   "link": "https://www.aviasales.com/search/GDL2501CHI1?t=Y418008724601800924060000860GDLPBCORD_6d7aa7df53d14f0f511f3cb4f0a3977a_13945&search_date=30122026&expected_price_uuid=01a2c81e-345e-8040-26dd-05c82eff1863&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1rLE_uAhwT5lpvHQXL1PsA&expected_price_source=share&expected_price_currency=mxn&expected_price=3366",
-   "title": "Flight deals from Guadalajara to Chicago",
-   "micro": "/oferta/vuelos/vuelo-guadalajara-chicago-20270125-6d7aa7df/"
-  },
-  {
    "id": "f11a704be24927968df060fd557da44f",
    "kind": "flight",
    "origin": "MEX",
@@ -328,6 +308,26 @@
    "link": "https://www.aviasales.com/search/MEX2102SAO1?t=DM18032113201803270000000798NLUPUJGRU_6202973b55b5fd6aec6e7143375b2606_28255&search_date=30122026&expected_price_uuid=01a2c89f-5693-8030-accf-64f5aa785e87&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=G9xgzDgx3zqHtPhtjPRdcA&expected_price_source=share&expected_price_currency=mxn&expected_price=6820",
    "title": "Flight deals from Mexico City to Sao Paulo",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-sao-paulo-20270221-6202973b/"
+  },
+  {
+   "id": "94921a05aa309fc3b533f14bd31942f0",
+   "kind": "flight",
+   "origin": "MTY",
+   "origin_name": "Monterrey",
+   "destination": "SEL",
+   "destination_name": "Seúl",
+   "airline": "AM",
+   "airline_title": "Aeromexico",
+   "logo": "https://pics.avs.io/600/106/AM.png",
+   "logo_tipo": "",
+   "price": 13259.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-03T23:25:00-06:00",
+   "return_at": "",
+   "duration": 945,
+   "link": "https://www.aviasales.com/search/MTY0301SEL1?t=AM17990187001799129400000945MTYICN_94921a05aa309fc3b533f14bd31942f0_54925&search_date=30122026&expected_price_uuid=01a2c942-fc52-8030-668f-a1e986141c01&static_fare_key=TY%7CP0%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=6HN-jJPVU9Bn4pvn1LbPCg&expected_price_source=share&expected_price_currency=mxn&expected_price=13259",
+   "title": "Flight deals from Monterrey to Seoul",
+   "micro": "/oferta/vuelos/vuelo-monterrey-seul-20270103-94921a05/"
   },
   {
    "id": "dc64b156c2e72c42febc688b2cf6eb7d",

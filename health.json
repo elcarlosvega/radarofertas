@@ -54,12 +54,12 @@
    "micro_pages": 31
   },
   "elektra": {
-   "last_attempt": 1798675441.6107662,
-   "items": 0,
-   "status": "down",
-   "reason": "HTTP Error 500: Internal Server Error",
+   "last_attempt": 1798679041.6890585,
+   "items": 1304,
+   "status": "ok",
+   "reason": "rotacion: 11/23 categorias frescas",
    "host": "pc",
-   "last_complete_sweep": 1798671841.602716,
+   "last_complete_sweep": 1798679041.6890585,
    "micro_pages": 250
   },
   "liverpool": {
@@ -72,5 +72,5 @@
    "host": "pc"
   }
  },
- "updated_at": 1798679058.6142044
+ "updated_at": 1798679087.0007904
 }

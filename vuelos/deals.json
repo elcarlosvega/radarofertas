@@ -1,6 +1,6 @@
 {
- "generated_at": 1798671842.8076863,
- "generated_at_str": "30/12/2026 17:04",
+ "generated_at": 1798675442.8191702,
+ "generated_at_str": "30/12/2026 18:04",
  "origins": [
   "MEX",
   "GDL",
@@ -10,7 +10,7 @@
  ],
  "deals": [
   {
-   "id": "da0f4b36cfe43146ceec4b78f53f248e",
+   "id": "e278171bacaba75c099d5596370af503",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -20,14 +20,14 @@
    "airline_title": "Volaris",
    "logo": "https://pics.avs.io/600/136/Y4.png",
    "logo_tipo": "",
-   "price": 361.0,
+   "price": 335.0,
    "currency": "MXN",
-   "departure_at": "2027-01-14T07:59:00-06:00",
+   "departure_at": "2027-01-14T18:30:00-06:00",
    "return_at": "",
-   "duration": 225,
-   "link": "https://www.aviasales.com/search/MEX1401MTY1?t=Y417999135401799927040000225TLCGDLMTY_da0f4b36cfe43146ceec4b78f53f248e_1495&search_date=30122026&expected_price_uuid=01a2c88b-0f2b-8040-2244-376282e8c1b1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aZ1y7TlMqoVyUJlBdL5SPg&expected_price_source=share&expected_price_currency=mxn&expected_price=361",
+   "duration": 94,
+   "link": "https://www.aviasales.com/search/MEX1401MTY1?t=Y417999514001799957040000094TLCMTY_e278171bacaba75c099d5596370af503_1386&search_date=30122026&expected_price_uuid=01a2c944-ea5f-8031-2831-6d351f043fa9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=vthz8f0f50PAbCkrRFkEQA&expected_price_source=share&expected_price_currency=mxn&expected_price=335",
    "title": "Flight deals from Mexico City to Monterrey",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-monterrey-20270114-da0f4b36/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-monterrey-20270114-e278171b/"
   },
   {
    "id": "d6389e28bfa9c9002a48a30ea0d3f335",
@@ -50,7 +50,7 @@
    "micro": "/oferta/vuelos/vuelo-monterrey-ciudad-de-mexico-20270109-d6389e28/"
   },
   {
-   "id": "d2f7df474341053089e0a5ee72e507a4",
+   "id": "0c6316adc388cb2e6c52bab8ebd0c261",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -60,14 +60,14 @@
    "airline_title": "Viva Aerobus",
    "logo": "https://pics.avs.io/600/310/VB.png",
    "logo_tipo": "lockup",
-   "price": 1062.0,
+   "price": 1174.0,
    "currency": "MXN",
-   "departure_at": "2027-03-06T06:17:00-06:00",
+   "departure_at": "2027-02-20T06:17:00-06:00",
    "return_at": "",
    "duration": 133,
-   "link": "https://www.aviasales.com/search/MEX0603CUN1?t=VB18043138201804325400000133TLCCUN_d2f7df474341053089e0a5ee72e507a4_4400&search_date=30122026&expected_price_uuid=01a2c8fa-4369-8040-2c08-e9ba249e0c00&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=wQHOrEQYvjk9bZfHdgS-Ew&expected_price_source=share&expected_price_currency=mxn&expected_price=1062",
+   "link": "https://www.aviasales.com/search/MEX2002CUN1?t=VB18031042201803115800000133TLCCUN_0c6316adc388cb2e6c52bab8ebd0c261_4865&search_date=30122026&expected_price_uuid=01a2c93f-28b2-8030-2da7-8d01793162cc&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=wQHOrEQYvjk9bZfHdgS-Ew&expected_price_source=share&expected_price_currency=mxn&expected_price=1174",
    "title": "Flight deals from Mexico City to Cancun",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270306-d2f7df47/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270220-0c6316ad/"
   },
   {
    "id": "e3fa99174106f25a5b4414bba78bf1ba",
@@ -190,6 +190,26 @@
    "micro": "/oferta/vuelos/vuelo-monterrey-leon-20270129-233531ec/"
   },
   {
+   "id": "aed4be386c92e02bd394a48e03e7a065",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "GUA",
+   "destination_name": "Guatemala",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 1483.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-21T18:55:00-06:00",
+   "return_at": "",
+   "duration": 114,
+   "link": "https://www.aviasales.com/search/MEX2101GUA1?t=Y418005577001800564540000114MEXGUA_aed4be386c92e02bd394a48e03e7a065_6143&search_date=30122026&expected_price_uuid=01a2c94d-e48d-8040-63ce-c9557cc7519c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cK71aofVtl7V8UW2Xwg63A&expected_price_source=share&expected_price_currency=mxn&expected_price=1483",
+   "title": "Flight deals from Mexico City to Guatemala City",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guatemala-20270121-aed4be38/"
+  },
+  {
    "id": "a06d244e8f59efc1ad05c7ee8d1dfcee",
    "kind": "flight",
    "origin": "MTY",
@@ -248,26 +268,6 @@
    "link": "https://www.aviasales.com/search/GDL2501CHI1?t=Y418008724601800924060000860GDLPBCORD_6d7aa7df53d14f0f511f3cb4f0a3977a_13945&search_date=30122026&expected_price_uuid=01a2c81e-345e-8040-26dd-05c82eff1863&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1rLE_uAhwT5lpvHQXL1PsA&expected_price_source=share&expected_price_currency=mxn&expected_price=3366",
    "title": "Flight deals from Guadalajara to Chicago",
    "micro": "/oferta/vuelos/vuelo-guadalajara-chicago-20270125-6d7aa7df/"
-  },
-  {
-   "id": "9a249b8955b3e72ef2513201bf910f67",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "SDQ",
-   "destination_name": "Santo Domingo",
-   "airline": "DM",
-   "airline_title": "Arajet",
-   "logo": "https://pics.avs.io/600/232/DM.png",
-   "logo_tipo": "lockup",
-   "price": 4521.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-25T23:34:00-06:00",
-   "return_at": "",
-   "duration": 255,
-   "link": "https://www.aviasales.com/search/MEX2501SDQ1?t=DM18009200401800942540000255NLUSDQ_9a249b8955b3e72ef2513201bf910f67_18732&search_date=30122026&expected_price_uuid=01a2c8a1-23a7-8030-a1e2-bbe7901a5298&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=PP9fLdOXS8nq6PBWJdtZ1w&expected_price_source=share&expected_price_currency=mxn&expected_price=4521",
-   "title": "Flight deals from Mexico City to Santo Domingo",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-santo-domingo-20270125-9a249b89/"
   },
   {
    "id": "f11a704be24927968df060fd557da44f",
@@ -330,24 +330,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-sao-paulo-20270221-6202973b/"
   },
   {
-   "id": "49828133ed4dd698d369915e54dadee2",
+   "id": "dc64b156c2e72c42febc688b2cf6eb7d",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "TYO",
-   "destination_name": "Tokio",
-   "airline": "ZG",
-   "airline_title": "ZIPAIR",
-   "logo": "https://pics.avs.io/600/150/ZG.png",
+   "destination": "SEL",
+   "destination_name": "Seúl",
+   "airline": "AM",
+   "airline_title": "Aeromexico",
+   "logo": "https://pics.avs.io/600/106/AM.png",
    "logo_tipo": "",
-   "price": 10238.0,
+   "price": 14144.0,
    "currency": "MXN",
-   "departure_at": "2027-02-08T05:30:00-06:00",
+   "departure_at": "2027-01-07T20:05:00-06:00",
    "return_at": "",
-   "duration": 1075,
-   "link": "https://www.aviasales.com/search/MEX0802TYO1?t=ZG18020646001802183100001075MEXLAXNRT_49828133ed4dd698d369915e54dadee2_42414&search_date=30122026&expected_price_uuid=01a2c861-f07e-8030-e48f-231a14cfd116&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7RW4LRUYeOvEW8-jtdSG0A&expected_price_source=share&expected_price_currency=mxn&expected_price=10238",
-   "title": "Flight deals from Mexico City to Tokyo",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tokio-20270208-49828133/"
+   "duration": 1145,
+   "link": "https://www.aviasales.com/search/MEX0701SEL1?t=AM17993523001799475000001145MEXICN_dc64b156c2e72c42febc688b2cf6eb7d_58593&search_date=30122026&expected_price_uuid=01a2c943-f9af-8030-a6af-6e2b3035f328&static_fare_key=TY%7CP0%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=3ylSEfNKyOlF26jsHh6iug&expected_price_source=share&expected_price_currency=mxn&expected_price=14144",
+   "title": "Flight deals from Mexico City to Seoul",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-seul-20270107-dc64b156/"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "generated_at": 1798794242.6877193,
- "generated_at_str": "01/01/2027 03:04",
+ "generated_at": 1798797842.8426232,
+ "generated_at_str": "01/01/2027 04:04",
  "origins": [
   "MEX",
   "GDL",
@@ -30,6 +30,26 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-monterrey-20270301-0e2c383b/"
   },
   {
+   "id": "775ce9e672c041baadc87fb5b0dea7fe",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "CUN",
+   "destination_name": "Cancún",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 802.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-23T17:48:00-06:00",
+   "return_at": "",
+   "duration": 130,
+   "link": "https://www.aviasales.com/search/MEX2301CUN1?t=VB18007264801800737880000130NLUCUN_775ce9e672c041baadc87fb5b0dea7fe_3356&search_date=01012027&expected_price_uuid=01a2d06e-f200-8030-aab9-375c3558689d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ng5NMmppgUqjJgu0N_xtlA&expected_price_source=share&expected_price_currency=mxn&expected_price=802",
+   "title": "Flight deals from Mexico City to Cancun",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270123-775ce9e6/"
+  },
+  {
    "id": "f63c10c1dcb3a0c6c3e66774fbd99832",
    "kind": "flight",
    "origin": "GDL",
@@ -48,6 +68,46 @@
    "link": "https://www.aviasales.com/search/GDL0201MTY1?t=Y417988696001798875000000090GDLMTY_f63c10c1dcb3a0c6c3e66774fbd99832_3766&search_date=01012027&expected_price_uuid=01a2cfc3-24b5-8040-af95-54044d0b1f94&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mM9MHMNTE216Jgefcy_lZw&expected_price_source=share&expected_price_currency=mxn&expected_price=900",
    "title": "Flight deals from Guadalajara to Monterrey",
    "micro": "/oferta/vuelos/vuelo-guadalajara-monterrey-20270102-f63c10c1/"
+  },
+  {
+   "id": "7d07e4ae1e04a5e948a5897c5f22f98c",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "GDL",
+   "destination_name": "Guadalajara",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 1002.0,
+   "currency": "MXN",
+   "departure_at": "2027-02-25T06:02:00-06:00",
+   "return_at": "",
+   "duration": 72,
+   "link": "https://www.aviasales.com/search/MEX2502GDL1?t=VB18035353201803539640000072NLUGDL_7d07e4ae1e04a5e948a5897c5f22f98c_4195&search_date=01012027&expected_price_uuid=01a2d053-60d9-8040-2276-db4ee9089ae6&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=hDDsTR7wRbiiUZAxg1C9Ug&expected_price_source=share&expected_price_currency=mxn&expected_price=1002",
+   "title": "Flight deals from Mexico City to Guadalajara",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guadalajara-20270225-7d07e4ae/"
+  },
+  {
+   "id": "3e3f25ab648fe1f09856c7ef32b60207",
+   "kind": "flight",
+   "origin": "MTY",
+   "origin_name": "Monterrey",
+   "destination": "GDL",
+   "destination_name": "Guadalajara",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 1043.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-02T06:00:00-06:00",
+   "return_at": "",
+   "duration": 95,
+   "link": "https://www.aviasales.com/search/MTY0201GDL1?t=VB17988696001798875300000095MTYGDL_3e3f25ab648fe1f09856c7ef32b60207_4364&search_date=01012027&expected_price_uuid=01a2d064-7f28-8030-68d7-f6cf6475e442&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=h-mp4x53nDz224EicGxS4Q&expected_price_source=share&expected_price_currency=mxn&expected_price=1043",
+   "title": "Flight deals from Monterrey to Guadalajara",
+   "micro": "/oferta/vuelos/vuelo-monterrey-guadalajara-20270102-3e3f25ab/"
   },
   {
    "id": "fe505e477b319029513005cb2ff40ed4",
@@ -170,26 +230,6 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-denver-20270301-9884ffbe/"
   },
   {
-   "id": "24d27a72cbff89ea740a417e9362be63",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "ONT",
-   "destination_name": "Ontario",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
-   "logo_tipo": "",
-   "price": 4768.0,
-   "currency": "MXN",
-   "departure_at": "2027-05-01T17:12:00-05:00",
-   "return_at": "",
-   "duration": 420,
-   "link": "https://www.aviasales.com/search/MEX0105ONT1?t=Y418091915201809213120000420NLUGDLONT_24d27a72cbff89ea740a417e9362be63_19955&search_date=01012027&expected_price_uuid=01a2cff5-6dc4-8030-e40b-106e32fc12fc&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH1%7CR0%7CTBC1&itinerary_key=PULIJolOqSWodOItgK6Mmw&expected_price_source=share&expected_price_currency=mxn&expected_price=4768",
-   "title": "Flight deals from Mexico City to Ontario",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-ontario-20270501-24d27a72/"
-  },
-  {
    "id": "ca3278d89c66eae70eb237192b64179d",
    "kind": "flight",
    "origin": "MEX",
@@ -228,6 +268,26 @@
    "link": "https://www.aviasales.com/search/MEX0106IST1?t=AM18118692001811961900001005MEXCDGIST_0709566549ba0e37b6e3b7130cecea7a_95007&search_date=01012027&expected_price_uuid=01a2cfd5-42fe-8031-6776-fa653ccacb76&static_fare_key=TY%7CP0%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=_J85_ZMWtPnO41jZaqLYwg&expected_price_source=share&expected_price_currency=mxn&expected_price=22700",
    "title": "Flight deals from Mexico City to Istanbul",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-estambul-20270601-07095665/"
+  },
+  {
+   "id": "46d8b342373c28c578c506db358fbf83",
+   "kind": "flight",
+   "origin": "MTY",
+   "origin_name": "Monterrey",
+   "destination": "IST",
+   "destination_name": "Estambul",
+   "airline": "TK",
+   "airline_title": "Turkish Airlines",
+   "logo": "https://pics.avs.io/600/150/TK.png",
+   "logo_tipo": "",
+   "price": 26485.0,
+   "currency": "MXN",
+   "departure_at": "2027-04-01T08:17:00-06:00",
+   "return_at": "",
+   "duration": 1018,
+   "link": "https://www.aviasales.com/search/MTY0104IST1?t=TK18065674201806660900001018MTYCUNIST_46d8b342373c28c578c506db358fbf83_110850&search_date=01012027&expected_price_uuid=01a2d05e-a808-8031-644e-13be9ea6db3e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-Ph_Ce4fVYjVTGukSPfQxg&expected_price_source=share&expected_price_currency=mxn&expected_price=26485",
+   "title": "Flight deals from Monterrey to Istanbul",
+   "micro": "/oferta/vuelos/vuelo-monterrey-estambul-20270401-46d8b342/"
   }
  ]
 }

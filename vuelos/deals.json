@@ -1,6 +1,6 @@
 {
- "generated_at": 1798823042.9403398,
- "generated_at_str": "01/01/2027 11:04",
+ "generated_at": 1798826643.9299023,
+ "generated_at_str": "01/01/2027 12:04",
  "origins": [
   "MEX",
   "GDL",
@@ -128,6 +128,26 @@
    "link": "https://www.aviasales.com/search/MEX1301CUN1?t=VB17998210201799832600000133TLCCUN_d73a6d1b5b935167ae9af3a9d258a4f2_4622&search_date=01012027&expected_price_uuid=01a2d1cb-cde5-8040-2ab8-f10060c3907f&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=wQHOrEQYvjk9bZfHdgS-Ew&expected_price_source=share&expected_price_currency=mxn&expected_price=1104",
    "title": "Flight deals from Mexico City to Cancun",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270113-d73a6d1b/"
+  },
+  {
+   "id": "546c9b69eb7d14bf4b433732adba7414",
+   "kind": "flight",
+   "origin": "GDL",
+   "origin_name": "Guadalajara",
+   "destination": "PVR",
+   "destination_name": "Puerto Vallarta",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 1163.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-07T14:29:00-06:00",
+   "return_at": "",
+   "duration": 53,
+   "link": "https://www.aviasales.com/search/GDL0701PVR1?t=VB17993321401799335320000053GDLPVR_546c9b69eb7d14bf4b433732adba7414_4867&search_date=01012027&expected_price_uuid=01a2d24e-d3b3-8040-226d-cbad2c5765fa&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=8SvvS4J3bb88byf6oxfgmA&expected_price_source=share&expected_price_currency=mxn&expected_price=1163",
+   "title": "Flight deals from Guadalajara to Puerto Vallarta",
+   "micro": "/oferta/vuelos/vuelo-guadalajara-puerto-vallarta-20270107-546c9b69/"
   },
   {
    "id": "96a1fdc1513a84bba24ca549125761ec",

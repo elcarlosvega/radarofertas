@@ -1,6 +1,6 @@
 {
- "generated_at": 1798765442.9877663,
- "generated_at_str": "31/12/2026 19:04",
+ "generated_at": 1798769042.9266915,
+ "generated_at_str": "31/12/2026 20:04",
  "origins": [
   "MEX",
   "GDL",
@@ -28,6 +28,26 @@
    "link": "https://www.aviasales.com/search/MEX0901MTY1?t=Y417995068001799512500000095MEXMTY_5edf4c4923e82efff7b9ae5b50085acf_2734&search_date=31122026&expected_price_uuid=01a2ce64-143f-8030-6cf3-cdb9d20373a7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Ap5vWZ1NZVykejfFpSB28g&expected_price_source=share&expected_price_currency=mxn&expected_price=653",
    "title": "Flight deals from Mexico City to Monterrey",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-monterrey-20270109-5edf4c49/"
+  },
+  {
+   "id": "fec77dcec2215cb994ebffef28b8651d",
+   "kind": "flight",
+   "origin": "MTY",
+   "origin_name": "Monterrey",
+   "destination": "GDL",
+   "destination_name": "Guadalajara",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 822.0,
+   "currency": "MXN",
+   "departure_at": "2027-02-06T18:30:00-06:00",
+   "return_at": "",
+   "duration": 91,
+   "link": "https://www.aviasales.com/search/MTY0602GDL1?t=Y418019386001801944060000091MTYGDL_fec77dcec2215cb994ebffef28b8651d_3440&search_date=01012027&expected_price_uuid=01a2ceca-3954-8040-2068-3746c61e2e5c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PBLcP8Sn2_FElT7udKLzMg&expected_price_source=share&expected_price_currency=mxn&expected_price=822",
+   "title": "Flight deals from Monterrey to Guadalajara",
+   "micro": "/oferta/vuelos/vuelo-monterrey-guadalajara-20270206-fec77dce/"
   },
   {
    "id": "a9961008fba3c3c66e9781a483c132e1",

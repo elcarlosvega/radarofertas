@@ -1,6 +1,6 @@
 {
- "generated_at": 1798769042.9266915,
- "generated_at_str": "31/12/2026 20:04",
+ "generated_at": 1798772643.3183873,
+ "generated_at_str": "31/12/2026 21:04",
  "origins": [
   "MEX",
   "GDL",
@@ -90,27 +90,7 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-merida-20270105-fe505e47/"
   },
   {
-   "id": "e47972613d66bfc1540d6cab696f6e98",
-   "kind": "flight",
-   "origin": "GDL",
-   "origin_name": "Guadalajara",
-   "destination": "CUN",
-   "destination_name": "Cancún",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
-   "logo_tipo": "",
-   "price": 1323.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-08T06:00:00-06:00",
-   "return_at": "",
-   "duration": 161,
-   "link": "https://www.aviasales.com/search/GDL0801CUN1?t=Y417993880001799401260000161GDLCUN_e47972613d66bfc1540d6cab696f6e98_5538&search_date=31122026&expected_price_uuid=01a2cdd2-4ae2-8040-68ab-0b70ac7ea05c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1Cvjwwql8nXwcyU0UG-8VA&expected_price_source=share&expected_price_currency=mxn&expected_price=1323",
-   "title": "Flight deals from Guadalajara to Cancun",
-   "micro": "/oferta/vuelos/vuelo-guadalajara-cancun-20270108-e4797261/"
-  },
-  {
-   "id": "973b1e4c3130ba7b238da0c6504b6a6e",
+   "id": "80b6bcba9d3158eab468b28db92616d6",
    "kind": "flight",
    "origin": "GDL",
    "origin_name": "Guadalajara",
@@ -120,14 +100,14 @@
    "airline_title": "Viva Aerobus",
    "logo": "https://pics.avs.io/600/310/VB.png",
    "logo_tipo": "lockup",
-   "price": 1343.0,
+   "price": 1303.0,
    "currency": "MXN",
-   "departure_at": "2027-01-11T18:00:00-06:00",
+   "departure_at": "2027-01-15T16:41:00-06:00",
    "return_at": "",
    "duration": 79,
-   "link": "https://www.aviasales.com/search/GDL1101MEX1?t=VB17996904001799695140000079GDLNLU_973b1e4c3130ba7b238da0c6504b6a6e_5622&search_date=31122026&expected_price_uuid=01a2cdbd-4146-8040-6c98-99be6c95fd2f&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=ad5FpavdNgGHoYb5bsHd0w&expected_price_source=share&expected_price_currency=mxn&expected_price=1343",
+   "link": "https://www.aviasales.com/search/GDL1501MEX1?t=VB18000312601800036000000079GDLNLU_80b6bcba9d3158eab468b28db92616d6_5454&search_date=31122026&expected_price_uuid=01a2cde7-952c-8040-2ec5-374e89045d07&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=hF9UwbLy_6r4_8U9WfbR4w&expected_price_source=share&expected_price_currency=mxn&expected_price=1303",
    "title": "Flight deals from Guadalajara to Mexico City",
-   "micro": "/oferta/vuelos/vuelo-guadalajara-ciudad-de-mexico-20270111-973b1e4c/"
+   "micro": "/oferta/vuelos/vuelo-guadalajara-ciudad-de-mexico-20270115-80b6bcba/"
   },
   {
    "id": "fa565f8ef9229bd5cea717df892e2881",
@@ -168,6 +148,26 @@
    "link": "https://www.aviasales.com/search/MEX2701GUA1?t=Y418010761001801082940000114MEXGUA_ae74594f9c633463f87e4a2887c91d80_7342&search_date=31122026&expected_price_uuid=01a2ce65-5d7d-8030-23c9-5195862b9291&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cK71aofVtl7V8UW2Xwg63A&expected_price_source=share&expected_price_currency=mxn&expected_price=1754",
    "title": "Flight deals from Mexico City to Guatemala City",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guatemala-20270127-ae74594f/"
+  },
+  {
+   "id": "9642614f743b0780e09b475ab0eb1147",
+   "kind": "flight",
+   "origin": "GDL",
+   "origin_name": "Guadalajara",
+   "destination": "CUN",
+   "destination_name": "Cancún",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 1804.0,
+   "currency": "MXN",
+   "departure_at": "2027-02-26T18:05:00-06:00",
+   "return_at": "",
+   "duration": 160,
+   "link": "https://www.aviasales.com/search/GDL2602CUN1?t=VB18036651001803678300000160GDLCUN_9642614f743b0780e09b475ab0eb1147_7552&search_date=31122026&expected_price_uuid=01a2cdfb-d7d6-8040-a0dc-af98f931c7e8&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=TrXG_Q9UadOiCV9SN00bOg&expected_price_source=share&expected_price_currency=mxn&expected_price=1804",
+   "title": "Flight deals from Guadalajara to Cancun",
+   "micro": "/oferta/vuelos/vuelo-guadalajara-cancun-20270226-9642614f/"
   },
   {
    "id": "80bbc652a64491de1454da2ee7b3302c",

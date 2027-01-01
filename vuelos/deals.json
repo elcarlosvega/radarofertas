@@ -1,6 +1,6 @@
 {
- "generated_at": 1798841042.9964147,
- "generated_at_str": "01/01/2027 16:04",
+ "generated_at": 1798844643.1546571,
+ "generated_at_str": "01/01/2027 17:04",
  "origins": [
   "MEX",
   "GDL",
@@ -145,29 +145,9 @@
    "departure_at": "2027-02-06T08:26:00-06:00",
    "return_at": "",
    "duration": 94,
-   "link": "https://www.aviasales.com/search/MTY0602GDL1?t=VB18019023601801908000000094MTYGDL_c8c3c25f010d08b2aacd8ada51789d39_5370&search_date=01012027&expected_price_uuid=01a2d2cb-eca3-8040-6bc6-a3b498eaf958&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=b4TDsFcyb1OzBkCA0HeFBg&expected_price_source=share&expected_price_currency=mxn&expected_price=1283",
+   "link": "https://www.aviasales.com/search/MTY0602GDL1?t=VB18019023601801908000000094MTYGDL_c8c3c25f010d08b2aacd8ada51789d39_5370&search_date=01012027&expected_price_uuid=01a2d322-c8a4-8040-64e6-32d2572a5c99&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=b4TDsFcyb1OzBkCA0HeFBg&expected_price_source=share&expected_price_currency=mxn&expected_price=1283",
    "title": "Flight deals from Monterrey to Guadalajara",
    "micro": "/oferta/vuelos/vuelo-monterrey-guadalajara-20270206-c8c3c25f/"
-  },
-  {
-   "id": "13e2cfa1fcabf63b9fb23755786de722",
-   "kind": "flight",
-   "origin": "MTY",
-   "origin_name": "Monterrey",
-   "destination": "CUU",
-   "destination_name": "Chihuahua",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 1403.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-26T22:15:00-06:00",
-   "return_at": "",
-   "duration": 85,
-   "link": "https://www.aviasales.com/search/MTY2601CUU1?t=VB18010017001801006800000085MTYCUU_13e2cfa1fcabf63b9fb23755786de722_5873&search_date=01012027&expected_price_uuid=01a2d1f7-0c98-8040-af7b-d152772a7766&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=mnL_TtVXWVLpaFElnH-vxw&expected_price_source=share&expected_price_currency=mxn&expected_price=1403",
-   "title": "Flight deals from Monterrey to Chihuahua",
-   "micro": "/oferta/vuelos/vuelo-monterrey-chihuahua-20270126-13e2cfa1/"
   },
   {
    "id": "aed4be386c92e02bd394a48e03e7a065",

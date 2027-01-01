@@ -1,6 +1,6 @@
 {
- "generated_at": 1798826643.9299023,
- "generated_at_str": "01/01/2027 12:04",
+ "generated_at": 1798830255.5950866,
+ "generated_at_str": "01/01/2027 13:04",
  "origins": [
   "MEX",
   "GDL",
@@ -50,24 +50,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-monterrey-20270109-22956c22/"
   },
   {
-   "id": "23ad5accd1261098999bbc3e4690eb55",
+   "id": "e1eb366d4d9b4bbc6330d6d938e7676b",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
    "destination": "MID",
    "destination_name": "Mérida",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 742.0,
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 719.0,
    "currency": "MXN",
-   "departure_at": "2027-03-02T22:32:00-06:00",
+   "departure_at": "2027-01-12T06:03:00-06:00",
    "return_at": "",
-   "duration": 105,
-   "link": "https://www.aviasales.com/search/MEX0203MID1?t=VB18040267201804033020000105NLUMID_23ad5accd1261098999bbc3e4690eb55_3105&search_date=01012027&expected_price_uuid=01a2d202-dedf-8040-a23c-09c28d42daf4&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Hs0zVZo6KwV8ualFiCsPjw&expected_price_source=share&expected_price_currency=mxn&expected_price=742",
+   "duration": 103,
+   "link": "https://www.aviasales.com/search/MEX1201MID1?t=Y417997337801799739960000103NLUMID_e1eb366d4d9b4bbc6330d6d938e7676b_3009&search_date=01012027&expected_price_uuid=01a2d263-b2bd-8040-6b94-f1108bc20132&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Fogc0YNAfwJYYieZMajHag&expected_price_source=share&expected_price_currency=mxn&expected_price=719",
    "title": "Flight deals from Mexico City to Merida",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-merida-20270302-23ad5acc/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-merida-20270112-e1eb366d/"
   },
   {
    "id": "5d020d09ee1e080c1930fe810620d4cd",
@@ -170,6 +170,26 @@
    "micro": "/oferta/vuelos/vuelo-monterrey-ciudad-de-mexico-20270111-96a1fdc1/"
   },
   {
+   "id": "9fe4a47ab0da0a8081045f3f64a8b3f0",
+   "kind": "flight",
+   "origin": "MTY",
+   "origin_name": "Monterrey",
+   "destination": "GDL",
+   "destination_name": "Guadalajara",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 1363.0,
+   "currency": "MXN",
+   "departure_at": "2027-05-16T17:18:00-05:00",
+   "return_at": "",
+   "duration": 89,
+   "link": "https://www.aviasales.com/search/MTY1605GDL1?t=VB18104878801810493220000089MTYGDL_9fe4a47ab0da0a8081045f3f64a8b3f0_5706&search_date=01012027&expected_price_uuid=01a2d150-24a5-8040-2b04-c472be5e9dd2&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=l_FI_IBgER7FnaiGcakr4Q&expected_price_source=share&expected_price_currency=mxn&expected_price=1363",
+   "title": "Flight deals from Monterrey to Guadalajara",
+   "micro": "/oferta/vuelos/vuelo-monterrey-guadalajara-20270516-9fe4a47a/"
+  },
+  {
    "id": "13e2cfa1fcabf63b9fb23755786de722",
    "kind": "flight",
    "origin": "MTY",
@@ -188,26 +208,6 @@
    "link": "https://www.aviasales.com/search/MTY2601CUU1?t=VB18010017001801006800000085MTYCUU_13e2cfa1fcabf63b9fb23755786de722_5873&search_date=01012027&expected_price_uuid=01a2d1f7-0c98-8040-af7b-d152772a7766&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=mnL_TtVXWVLpaFElnH-vxw&expected_price_source=share&expected_price_currency=mxn&expected_price=1403",
    "title": "Flight deals from Monterrey to Chihuahua",
    "micro": "/oferta/vuelos/vuelo-monterrey-chihuahua-20270126-13e2cfa1/"
-  },
-  {
-   "id": "52584eb21e4e5ea953d4234e5df0aee1",
-   "kind": "flight",
-   "origin": "MTY",
-   "origin_name": "Monterrey",
-   "destination": "GDL",
-   "destination_name": "Guadalajara",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 1443.0,
-   "currency": "MXN",
-   "departure_at": "2027-06-01T06:01:00-05:00",
-   "return_at": "",
-   "duration": 89,
-   "link": "https://www.aviasales.com/search/MTY0106GDL1?t=VB18118296601811835000000089MTYGDL_52584eb21e4e5ea953d4234e5df0aee1_6041&search_date=01012027&expected_price_uuid=01a2d0f3-35ba-8040-6813-0b147fd083cd&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=VSyYIf6o_J00DFjAkUtsvQ&expected_price_source=share&expected_price_currency=mxn&expected_price=1443",
-   "title": "Flight deals from Monterrey to Guadalajara",
-   "micro": "/oferta/vuelos/vuelo-monterrey-guadalajara-20270601-52584eb2/"
   },
   {
    "id": "a2055b63ae10946d4ac9baddef428fa1",

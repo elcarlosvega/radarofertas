@@ -1,6 +1,6 @@
 {
- "generated_at": 1798887848.9726946,
- "generated_at_str": "02/01/2027 05:04",
+ "generated_at": 1798891451.903815,
+ "generated_at_str": "02/01/2027 06:04",
  "origins": [
   "MEX",
   "GDL",
@@ -30,7 +30,7 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-monterrey-20270109-22956c22/"
   },
   {
-   "id": "5cf156f36b863d4cbe8a30382947d547",
+   "id": "fbe46fae56287d4558be722e38014e15",
    "kind": "flight",
    "origin": "MTY",
    "origin_name": "Monterrey",
@@ -40,14 +40,14 @@
    "airline_title": "Volaris",
    "logo": "https://pics.avs.io/600/136/Y4.png",
    "logo_tipo": "",
-   "price": 862.0,
+   "price": 798.0,
    "currency": "MXN",
-   "departure_at": "2027-01-11T08:16:00-06:00",
+   "departure_at": "2027-01-11T06:00:00-06:00",
    "return_at": "",
-   "duration": 94,
-   "link": "https://www.aviasales.com/search/MTY1101MEX1?t=Y417996553601799661000000094MTYMEX_5cf156f36b863d4cbe8a30382947d547_3605&search_date=02012027&expected_price_uuid=01a2d4d1-2518-8040-abd7-8cb7d2bdf2ad&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=unHGDYJB2yIdknVwf29K4A&expected_price_source=share&expected_price_currency=mxn&expected_price=862",
+   "duration": 85,
+   "link": "https://www.aviasales.com/search/MTY1101MEX1?t=Y417996472001799652300000085MTYTLC_fbe46fae56287d4558be722e38014e15_3335&search_date=02012027&expected_price_uuid=01a2d624-4a4f-8040-267e-61cbcb464d9b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=prvqeMEI5nwTmrXYRiQsQg&expected_price_source=share&expected_price_currency=mxn&expected_price=798",
    "title": "Flight deals from Monterrey to Mexico City",
-   "micro": "/oferta/vuelos/vuelo-monterrey-ciudad-de-mexico-20270111-5cf156f3/"
+   "micro": "/oferta/vuelos/vuelo-monterrey-ciudad-de-mexico-20270111-fbe46fae/"
   },
   {
    "id": "ff4b69829fe61a3f95b5a7c1f34c08f0",

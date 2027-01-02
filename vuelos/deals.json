@@ -1,6 +1,6 @@
 {
- "generated_at": 1798909443.1509593,
- "generated_at_str": "02/01/2027 11:04",
+ "generated_at": 1798913043.4575307,
+ "generated_at_str": "02/01/2027 12:04",
  "origins": [
   "MEX",
   "GDL",
@@ -68,26 +68,6 @@
    "link": "https://www.aviasales.com/search/MEX1801CUN1?t=Y418003093001800320820000132MEXCUN_daf0cf5dc4c261d4f129704a82ab74cd_3396&search_date=02012027&expected_price_uuid=01a2d6b9-5f72-8031-22d0-175da6512b72&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UT01UUMijzq6qmYlo7LU7A&expected_price_source=share&expected_price_currency=mxn&expected_price=812",
    "title": "Flight deals from Mexico City to Cancun",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270118-daf0cf5d/"
-  },
-  {
-   "id": "728cb3b4dc4b2842e65bfd86c238858b",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "PXM",
-   "destination_name": "Puerto Escondido",
-   "airline": "Y4",
-   "airline_title": "Volaris",
-   "logo": "https://pics.avs.io/600/136/Y4.png",
-   "logo_tipo": "",
-   "price": 883.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-05T10:55:00-06:00",
-   "return_at": "",
-   "duration": 74,
-   "link": "https://www.aviasales.com/search/MEX0501PXM1?t=Y417991465001799150940000074MEXPXM_728cb3b4dc4b2842e65bfd86c238858b_3694&search_date=02012027&expected_price_uuid=01a2d718-4e72-8031-2a19-60e3fab97642&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GnIstuInUZqblQwFJHiwgQ&expected_price_source=share&expected_price_currency=mxn&expected_price=883",
-   "title": "Flight deals from Mexico City to Puerto Escondido",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-puerto-escondido-20270105-728cb3b4/"
   },
   {
    "id": "d57c199ee61d11f979162d7e39f09627",
@@ -170,26 +150,6 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-punta-cana-20270125-c948ae0d/"
   },
   {
-   "id": "9a249b8955b3e72ef2513201bf910f67",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "SDQ",
-   "destination_name": "Santo Domingo",
-   "airline": "DM",
-   "airline_title": "Arajet",
-   "logo": "https://pics.avs.io/600/232/DM.png",
-   "logo_tipo": "lockup",
-   "price": 3982.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-25T23:34:00-06:00",
-   "return_at": "",
-   "duration": 255,
-   "link": "https://www.aviasales.com/search/MEX2501SDQ1?t=DM18009200401800942540000255NLUSDQ_9a249b8955b3e72ef2513201bf910f67_16650&search_date=02012027&expected_price_uuid=01a2d6f4-660a-8030-262d-93cd6d208322&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PP9fLdOXS8nq6PBWJdtZ1w&expected_price_source=share&expected_price_currency=mxn&expected_price=3982",
-   "title": "Flight deals from Mexico City to Santo Domingo",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-santo-domingo-20270125-9a249b89/"
-  },
-  {
    "id": "27191c52559b87f4d19debb40923a7d9",
    "kind": "flight",
    "origin": "MEX",
@@ -228,6 +188,46 @@
    "link": "https://www.aviasales.com/search/MEX0103RIO1?t=DM18039195601803999000001144NLUPUJGRUGIG_ff590f6fcb379c14498ee644da5f92cc_28103&search_date=02012027&expected_price_uuid=01a2d706-7fab-8031-2839-b7b2d976f453&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=04Gfdoqz9tTsLy4mYQZdOQ&expected_price_source=share&expected_price_currency=mxn&expected_price=6721",
    "title": "Flight deals from Mexico City to Rio de Janeiro",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-rio-de-janeiro-20270301-ff590f6f/"
+  },
+  {
+   "id": "119b87408d27c3aaac889b4ae2674376",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "TYO",
+   "destination_name": "Tokio",
+   "airline": "ZG",
+   "airline_title": "ZIPAIR",
+   "logo": "https://pics.avs.io/600/150/ZG.png",
+   "logo_tipo": "",
+   "price": 8852.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-18T00:25:00-06:00",
+   "return_at": "",
+   "duration": 1280,
+   "link": "https://www.aviasales.com/search/MEX1801TYO1?t=ZG18002319001800362700001280MEXYVRNRT_119b87408d27c3aaac889b4ae2674376_37014&search_date=02012027&expected_price_uuid=01a2d733-3002-8030-a6fb-a49f9e7b2411&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FSk-frJTCOYPSAnVz876nA&expected_price_source=share&expected_price_currency=mxn&expected_price=8852",
+   "title": "Flight deals from Mexico City to Tokyo",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tokio-20270118-119b8740/"
+  },
+  {
+   "id": "0822a4d639e361cf1dbdd60124e8a2a9",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "TPE",
+   "destination_name": "Taipéi",
+   "airline": "AM",
+   "airline_title": "Aeromexico",
+   "logo": "https://pics.avs.io/600/106/AM.png",
+   "logo_tipo": "",
+   "price": 17982.0,
+   "currency": "MXN",
+   "departure_at": "2027-03-16T20:10:00-06:00",
+   "return_at": "",
+   "duration": 1420,
+   "link": "https://www.aviasales.com/search/MEX1603TPE1?t=AM18052278001805363400001420MEXICNTPE_0822a4d639e361cf1dbdd60124e8a2a9_75190&search_date=02012027&expected_price_uuid=01a2d775-cd27-8030-28c4-210e6debb37d&static_fare_key=TY%7CP1%7CH1%7CL1_2_50%7CCH0%7CR0%7CTBC1&itinerary_key=PAlHi0BYp6lxzI2EwgWTdw&expected_price_source=share&expected_price_currency=mxn&expected_price=17982",
+   "title": "Flight deals from Mexico City to Taipei",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-taipei-20270316-0822a4d6/"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
- "generated_at": 1798869961.3432577,
- "generated_at_str": "02/01/2027 00:06",
+ "generated_at": 1798873448.3384511,
+ "generated_at_str": "02/01/2027 01:04",
  "origins": [
   "MEX",
   "GDL",
@@ -28,26 +28,6 @@
    "link": "https://www.aviasales.com/search/MEX1401MTY1?t=Y417999514001799957040000094TLCMTY_e278171bacaba75c099d5596370af503_1258&search_date=02012027&expected_price_uuid=01a2d41b-de7b-8040-6956-3fb9bd21eb5c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vthz8f0f50PAbCkrRFkEQA&expected_price_source=share&expected_price_currency=mxn&expected_price=301",
    "title": "Flight deals from Mexico City to Monterrey",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-monterrey-20270114-e278171b/"
-  },
-  {
-   "id": "23ad5accd1261098999bbc3e4690eb55",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "MID",
-   "destination_name": "Mérida",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 742.0,
-   "currency": "MXN",
-   "departure_at": "2027-03-02T22:32:00-06:00",
-   "return_at": "",
-   "duration": 105,
-   "link": "https://www.aviasales.com/search/MEX0203MID1?t=VB18040267201804033020000105NLUMID_23ad5accd1261098999bbc3e4690eb55_3102&search_date=02012027&expected_price_uuid=01a2d3d6-9d30-8040-6f01-57cdcfb3e208&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Hs0zVZo6KwV8ualFiCsPjw&expected_price_source=share&expected_price_currency=mxn&expected_price=742",
-   "title": "Flight deals from Mexico City to Merida",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-merida-20270302-23ad5acc/"
   },
   {
    "id": "58d4c76641c01a19f1170a9aa30ce409",
@@ -90,26 +70,6 @@
    "micro": "/oferta/vuelos/vuelo-monterrey-ciudad-de-mexico-20270111-5cf156f3/"
   },
   {
-   "id": "5ea853502b5969d67bd4b90d89760ca4",
-   "kind": "flight",
-   "origin": "GDL",
-   "origin_name": "Guadalajara",
-   "destination": "MEX",
-   "destination_name": "Ciudad de México",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 1524.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-04T19:26:00-06:00",
-   "return_at": "",
-   "duration": 79,
-   "link": "https://www.aviasales.com/search/GDL0401MEX1?t=VB17990907601799095500000079GDLNLU_5ea853502b5969d67bd4b90d89760ca4_6371&search_date=01012027&expected_price_uuid=01a2d37b-2ba7-8040-68d6-1e61a404aece&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=_n8uDQ7rYoItT7ZwL-ANSA&expected_price_source=share&expected_price_currency=mxn&expected_price=1524",
-   "title": "Flight deals from Guadalajara to Mexico City",
-   "micro": "/oferta/vuelos/vuelo-guadalajara-ciudad-de-mexico-20270104-5ea85350/"
-  },
-  {
    "id": "ae74594f9c633463f87e4a2887c91d80",
    "kind": "flight",
    "origin": "MEX",
@@ -128,6 +88,26 @@
    "link": "https://www.aviasales.com/search/MEX2701GUA1?t=Y418010761001801082940000114MEXGUA_ae74594f9c633463f87e4a2887c91d80_7342&search_date=02012027&expected_price_uuid=01a2d444-17ec-8040-294d-9d641c9cca68&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cK71aofVtl7V8UW2Xwg63A&expected_price_source=share&expected_price_currency=mxn&expected_price=1756",
    "title": "Flight deals from Mexico City to Guatemala City",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-guatemala-20270127-ae74594f/"
+  },
+  {
+   "id": "7057569d23fd72e03a7546ef02c7b383",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "SJO",
+   "destination_name": "San José",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 2386.0,
+   "currency": "MXN",
+   "departure_at": "2027-04-14T22:05:00-05:00",
+   "return_at": "",
+   "duration": 1645,
+   "link": "https://www.aviasales.com/search/MEX1404SJO1?t=VB18077403001807839000001645NLUMTYSJO_7057569d23fd72e03a7546ef02c7b383_9975&search_date=02012027&expected_price_uuid=01a2d522-fdac-8040-a8c6-fc47d306ac27&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hHBMJWj7BwH0qCFBmI97fw&expected_price_source=share&expected_price_currency=mxn&expected_price=2386",
+   "title": "Flight deals from Mexico City to San Jose",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-san-jose-20270414-7057569d/"
   },
   {
    "id": "3c96d4ab81812312270a3b3f2e4a2212",
@@ -208,26 +188,6 @@
    "link": "https://www.aviasales.com/search/MEX2101UIO1?t=CM18005454001800574440000424MEXPTYUIO_d4764dd330f05c6fa307cfeb8b7a3ad0_34627&search_date=02012027&expected_price_uuid=01a2d4cb-a5c5-8040-62dc-6fed1217524d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3OE1urQT85ZO8J1tGUytAA&expected_price_source=share&expected_price_currency=mxn&expected_price=8281",
    "title": "Flight deals from Mexico City to Quito",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-quito-20270121-d4764dd3/"
-  },
-  {
-   "id": "8b75cb9fec8714bce4b25ce92b02d919",
-   "kind": "flight",
-   "origin": "MTY",
-   "origin_name": "Monterrey",
-   "destination": "MAD",
-   "destination_name": "Ciudad de Madrid",
-   "airline": "AM",
-   "airline_title": "Aeromexico",
-   "logo": "https://pics.avs.io/600/106/AM.png",
-   "logo_tipo": "",
-   "price": 8352.0,
-   "currency": "MXN",
-   "departure_at": "2027-02-23T11:50:00-06:00",
-   "return_at": "",
-   "duration": 605,
-   "link": "https://www.aviasales.com/search/MTY2302MAD1?t=AM18033834001803444900000605MTYMAD_8b75cb9fec8714bce4b25ce92b02d919_34922&search_date=01012027&expected_price_uuid=01a2d3a8-dbca-8030-22cc-62110aa5828e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WSu08xXeS-q4ZWA0UzoV1Q&expected_price_source=share&expected_price_currency=mxn&expected_price=8352",
-   "title": "Flight deals from Monterrey to Madrid",
-   "micro": "/oferta/vuelos/vuelo-monterrey-ciudad-de-madrid-20270223-8b75cb9f/"
   },
   {
    "id": "d482ad2ce959698ebbb6a044024b7d9d",

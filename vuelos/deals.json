@@ -1,6 +1,6 @@
 {
- "generated_at": 1798898643.4265685,
- "generated_at_str": "02/01/2027 08:04",
+ "generated_at": 1798902243.565846,
+ "generated_at_str": "02/01/2027 09:04",
  "origins": [
   "MEX",
   "GDL",
@@ -65,7 +65,7 @@
    "departure_at": "2027-01-18T21:55:00-06:00",
    "return_at": "",
    "duration": 132,
-   "link": "https://www.aviasales.com/search/MEX1801CUN1?t=Y418003093001800320820000132MEXCUN_daf0cf5dc4c261d4f129704a82ab74cd_3396&search_date=02012027&expected_price_uuid=01a2d670-6297-8030-eda8-f42c63390d5a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UT01UUMijzq6qmYlo7LU7A&expected_price_source=share&expected_price_currency=mxn&expected_price=812",
+   "link": "https://www.aviasales.com/search/MEX1801CUN1?t=Y418003093001800320820000132MEXCUN_daf0cf5dc4c261d4f129704a82ab74cd_3396&search_date=02012027&expected_price_uuid=01a2d6b9-5f72-8031-22d0-175da6512b72&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UT01UUMijzq6qmYlo7LU7A&expected_price_source=share&expected_price_currency=mxn&expected_price=812",
    "title": "Flight deals from Mexico City to Cancun",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270118-daf0cf5d/"
   },
@@ -188,26 +188,6 @@
    "link": "https://www.aviasales.com/search/MEX0401BUE1?t=AM17990550001799099400000560MEXEZE_27191c52559b87f4d19debb40923a7d9_27985&search_date=02012027&expected_price_uuid=01a2d640-2713-8030-2a1b-14014d82c497&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SV4LsuwYF930N7pk8HpU1A&expected_price_source=share&expected_price_currency=mxn&expected_price=6693",
    "title": "Flight deals from Mexico City to Buenos Aires",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-buenos-aires-20270104-27191c52/"
-  },
-  {
-   "id": "debc0ed5c0c1a6de4739d53f4dff95ab",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "DXB",
-   "destination_name": "Dubái",
-   "airline": "AF",
-   "airline_title": "Air France",
-   "logo": "https://pics.avs.io/600/150/AF.png",
-   "logo_tipo": "",
-   "price": 12171.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-14T06:20:00-06:00",
-   "return_at": "",
-   "duration": 2440,
-   "link": "https://www.aviasales.com/search/MEX1401DXB1?t=AF17999076001800090000002440MEXIAHCDGDXB_debc0ed5c0c1a6de4739d53f4dff95ab_50892&search_date=02012027&expected_price_uuid=01a2d563-b05e-8040-6f91-9347d51c104d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oU0XtBwBBlHrBWX1wz4yCQ&expected_price_source=share&expected_price_currency=mxn&expected_price=12171",
-   "title": "Flight deals from Mexico City to Dubai",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-dubai-20270114-debc0ed5/"
   }
  ]
 }

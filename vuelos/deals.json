@@ -1,6 +1,6 @@
 {
- "generated_at": 1798877053.7114577,
- "generated_at_str": "02/01/2027 02:04",
+ "generated_at": 1798880643.4067817,
+ "generated_at_str": "02/01/2027 03:04",
  "origins": [
   "MEX",
   "GDL",
@@ -10,7 +10,7 @@
  ],
  "deals": [
   {
-   "id": "e278171bacaba75c099d5596370af503",
+   "id": "a01c2e2780e5a68943cd3be913ba2ba0",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -20,14 +20,14 @@
    "airline_title": "Volaris",
    "logo": "https://pics.avs.io/600/136/Y4.png",
    "logo_tipo": "",
-   "price": 301.0,
+   "price": 341.0,
    "currency": "MXN",
-   "departure_at": "2027-01-14T18:30:00-06:00",
+   "departure_at": "2027-01-25T18:30:00-06:00",
    "return_at": "",
    "duration": 94,
-   "link": "https://www.aviasales.com/search/MEX1401MTY1?t=Y417999514001799957040000094TLCMTY_e278171bacaba75c099d5596370af503_1258&search_date=02012027&expected_price_uuid=01a2d41b-de7b-8040-6956-3fb9bd21eb5c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vthz8f0f50PAbCkrRFkEQA&expected_price_source=share&expected_price_currency=mxn&expected_price=301",
+   "link": "https://www.aviasales.com/search/MEX2501MTY1?t=Y418009018001800907440000094TLCMTY_a01c2e2780e5a68943cd3be913ba2ba0_1425&search_date=02012027&expected_price_uuid=01a2d43a-25e8-8040-60fa-e73fe8e49de1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vthz8f0f50PAbCkrRFkEQA&expected_price_source=share&expected_price_currency=mxn&expected_price=341",
    "title": "Flight deals from Mexico City to Monterrey",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-monterrey-20270114-e278171b/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-monterrey-20270125-a01c2e27/"
   },
   {
    "id": "58d4c76641c01a19f1170a9aa30ce409",
@@ -130,7 +130,7 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-san-jose-20270414-7057569d/"
   },
   {
-   "id": "3c96d4ab81812312270a3b3f2e4a2212",
+   "id": "ca4e4a6912b38ae7ccb94e91f473cb30",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
@@ -142,12 +142,12 @@
    "logo_tipo": "",
    "price": 2506.0,
    "currency": "MXN",
-   "departure_at": "2027-01-26T12:05:00-06:00",
+   "departure_at": "2027-01-27T12:05:00-06:00",
    "return_at": "",
    "duration": 233,
-   "link": "https://www.aviasales.com/search/MEX2601LAS1?t=Y418009651001800971880000233MEXLAS_3c96d4ab81812312270a3b3f2e4a2212_10478&search_date=02012027&expected_price_uuid=01a2d429-c9b8-8040-2bbe-f645e256b7cb&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=25P_QIwO_QX2wkEZ6bYFGA&expected_price_source=share&expected_price_currency=mxn&expected_price=2506",
+   "link": "https://www.aviasales.com/search/MEX2701LAS1?t=Y418010515001801058280000233MEXLAS_ca4e4a6912b38ae7ccb94e91f473cb30_10478&search_date=02012027&expected_price_uuid=01a2d51e-405b-8040-60e7-3a71bc62b65b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=25P_QIwO_QX2wkEZ6bYFGA&expected_price_source=share&expected_price_currency=mxn&expected_price=2506",
    "title": "Flight deals from Mexico City to Las Vegas",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-las-vegas-20270126-3c96d4ab/"
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-las-vegas-20270127-ca4e4a69/"
   },
   {
    "id": "3e6032be09b3714116f380a8f7378dc0",
@@ -210,24 +210,24 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-quito-20270121-d4764dd3/"
   },
   {
-   "id": "d482ad2ce959698ebbb6a044024b7d9d",
+   "id": "6b9d61528e00f89d2a6c10242f143316",
    "kind": "flight",
    "origin": "MEX",
    "origin_name": "Ciudad de México",
-   "destination": "TYO",
-   "destination_name": "Tokio",
-   "airline": "ZG",
-   "airline_title": "ZIPAIR",
-   "logo": "https://pics.avs.io/600/150/ZG.png",
-   "logo_tipo": "",
-   "price": 8832.0,
+   "destination": "SCL",
+   "destination_name": "Santiago de Chile",
+   "airline": "DM",
+   "airline_title": "Arajet",
+   "logo": "https://pics.avs.io/600/232/DM.png",
+   "logo_tipo": "lockup",
+   "price": 8688.0,
    "currency": "MXN",
-   "departure_at": "2027-01-18T00:25:00-06:00",
+   "departure_at": "2027-02-06T11:06:00-06:00",
    "return_at": "",
-   "duration": 1280,
-   "link": "https://www.aviasales.com/search/MEX1801TYO1?t=ZG18002319001800362700001280MEXYVRNRT_d482ad2ce959698ebbb6a044024b7d9d_36930&search_date=02012027&expected_price_uuid=01a2d3ee-aeeb-8040-62a7-0a2db398f452&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Lxi_i1Ce2L__QDYzFKXOIQ&expected_price_source=share&expected_price_currency=mxn&expected_price=8832",
-   "title": "Flight deals from Mexico City to Tokyo",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tokio-20270118-d482ad2c/"
+   "duration": 822,
+   "link": "https://www.aviasales.com/search/MEX0602SCL1?t=DM18019119601801972080000822NLUPUJSCL_6b9d61528e00f89d2a6c10242f143316_36328&search_date=02012027&expected_price_uuid=01a2d47b-e990-8040-62dc-e40af4a20185&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=onTMS8TTVQcNmB-CO0JO6Q&expected_price_source=share&expected_price_currency=mxn&expected_price=8688",
+   "title": "Flight deals from Mexico City to Santiago",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-santiago-de-chile-20270206-6b9d6152/"
   }
  ]
 }

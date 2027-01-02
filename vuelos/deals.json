@@ -1,6 +1,6 @@
 {
- "generated_at": 1798902243.565846,
- "generated_at_str": "02/01/2027 09:04",
+ "generated_at": 1798905842.892167,
+ "generated_at_str": "02/01/2027 10:04",
  "origins": [
   "MEX",
   "GDL",
@@ -70,6 +70,26 @@
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-cancun-20270118-daf0cf5d/"
   },
   {
+   "id": "546c9b69eb7d14bf4b433732adba7414",
+   "kind": "flight",
+   "origin": "GDL",
+   "origin_name": "Guadalajara",
+   "destination": "PVR",
+   "destination_name": "Puerto Vallarta",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 1206.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-07T14:29:00-06:00",
+   "return_at": "",
+   "duration": 53,
+   "link": "https://www.aviasales.com/search/GDL0701PVR1?t=VB17993321401799335320000053GDLPVR_546c9b69eb7d14bf4b433732adba7414_5041&search_date=02012027&expected_price_uuid=01a2d6d3-3d92-8040-a9db-6c9be8e9fc8a&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=8SvvS4J3bb88byf6oxfgmA&expected_price_source=share&expected_price_currency=mxn&expected_price=1206",
+   "title": "Flight deals from Guadalajara to Puerto Vallarta",
+   "micro": "/oferta/vuelos/vuelo-guadalajara-puerto-vallarta-20270107-546c9b69/"
+  },
+  {
    "id": "3e09d309e24b1c72d2569a983d18e764",
    "kind": "flight",
    "origin": "MEX",
@@ -88,26 +108,6 @@
    "link": "https://www.aviasales.com/search/MEX1201TIJ1?t=VB17997337801799823660001618TLCMTYTIJ_3e09d309e24b1c72d2569a983d18e764_6364&search_date=02012027&expected_price_uuid=01a2d691-9037-8040-28d5-29d6e358be55&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JYHUZJrTWsZd6TH4WlwTXQ&expected_price_source=share&expected_price_currency=mxn&expected_price=1522",
    "title": "Flight deals from Mexico City to Tijuana",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-tijuana-20270112-3e09d309/"
-  },
-  {
-   "id": "9e2a76507f34a4032e559aae95ba0881",
-   "kind": "flight",
-   "origin": "MTY",
-   "origin_name": "Monterrey",
-   "destination": "TGZ",
-   "destination_name": "Tuxtla Gutiérrez",
-   "airline": "VB",
-   "airline_title": "Viva Aerobus",
-   "logo": "https://pics.avs.io/600/310/VB.png",
-   "logo_tipo": "lockup",
-   "price": 2369.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-06T06:15:00-06:00",
-   "return_at": "",
-   "duration": 134,
-   "link": "https://www.aviasales.com/search/MTY0601TGZ1?t=VB17992161001799224140000134MTYTGZ_9e2a76507f34a4032e559aae95ba0881_9908&search_date=02012027&expected_price_uuid=01a2d5a7-4139-8040-a2df-dc53892fb3ac&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=9MoVtBXThhRd8oxRdiO34A&expected_price_source=share&expected_price_currency=mxn&expected_price=2369",
-   "title": "Flight deals from Monterrey to Tuxtla Gutierrez",
-   "micro": "/oferta/vuelos/vuelo-monterrey-tuxtla-gutierrez-20270106-9e2a7650/"
   },
   {
    "id": "02f4ca2febb3187edbad1e76d004fbf7",

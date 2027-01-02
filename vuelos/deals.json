@@ -1,6 +1,6 @@
 {
- "generated_at": 1798873448.3384511,
- "generated_at_str": "02/01/2027 01:04",
+ "generated_at": 1798877053.7114577,
+ "generated_at_str": "02/01/2027 02:04",
  "origins": [
   "MEX",
   "GDL",
@@ -68,6 +68,26 @@
    "link": "https://www.aviasales.com/search/MTY1101MEX1?t=Y417996553601799661000000094MTYMEX_5cf156f36b863d4cbe8a30382947d547_3605&search_date=02012027&expected_price_uuid=01a2d4d1-2518-8040-abd7-8cb7d2bdf2ad&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=unHGDYJB2yIdknVwf29K4A&expected_price_source=share&expected_price_currency=mxn&expected_price=862",
    "title": "Flight deals from Monterrey to Mexico City",
    "micro": "/oferta/vuelos/vuelo-monterrey-ciudad-de-mexico-20270111-5cf156f3/"
+  },
+  {
+   "id": "afaf922ca1542e6daee865c8b201b619",
+   "kind": "flight",
+   "origin": "GDL",
+   "origin_name": "Guadalajara",
+   "destination": "MEX",
+   "destination_name": "Ciudad de México",
+   "airline": "VB",
+   "airline_title": "Viva Aerobus",
+   "logo": "https://pics.avs.io/600/310/VB.png",
+   "logo_tipo": "lockup",
+   "price": 1323.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-15T08:01:00-06:00",
+   "return_at": "",
+   "duration": 81,
+   "link": "https://www.aviasales.com/search/GDL1501MEX1?t=VB18000000601800004920000081GDLNLU_afaf922ca1542e6daee865c8b201b619_5533&search_date=02012027&expected_price_uuid=01a2d503-faca-8040-64c5-fdff488b9d04&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=AyGpq_EFAs3hvQfknEh4-g&expected_price_source=share&expected_price_currency=mxn&expected_price=1323",
+   "title": "Flight deals from Guadalajara to Mexico City",
+   "micro": "/oferta/vuelos/vuelo-guadalajara-ciudad-de-mexico-20270115-afaf922c/"
   },
   {
    "id": "ae74594f9c633463f87e4a2887c91d80",

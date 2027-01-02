@@ -1,6 +1,6 @@
 {
- "generated_at": 1798855442.739789,
- "generated_at_str": "01/01/2027 20:04",
+ "generated_at": 1798859043.8253736,
+ "generated_at_str": "01/01/2027 21:04",
  "origins": [
   "MEX",
   "GDL",
@@ -9,6 +9,26 @@
   "VER"
  ],
  "deals": [
+  {
+   "id": "e278171bacaba75c099d5596370af503",
+   "kind": "flight",
+   "origin": "MEX",
+   "origin_name": "Ciudad de México",
+   "destination": "MTY",
+   "destination_name": "Monterrey",
+   "airline": "Y4",
+   "airline_title": "Volaris",
+   "logo": "https://pics.avs.io/600/136/Y4.png",
+   "logo_tipo": "",
+   "price": 301.0,
+   "currency": "MXN",
+   "departure_at": "2027-01-14T18:30:00-06:00",
+   "return_at": "",
+   "duration": 94,
+   "link": "https://www.aviasales.com/search/MEX1401MTY1?t=Y417999514001799957040000094TLCMTY_e278171bacaba75c099d5596370af503_1258&search_date=02012027&expected_price_uuid=01a2d41b-de7b-8040-6956-3fb9bd21eb5c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vthz8f0f50PAbCkrRFkEQA&expected_price_source=share&expected_price_currency=mxn&expected_price=301",
+   "title": "Flight deals from Mexico City to Monterrey",
+   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-monterrey-20270114-e278171b/"
+  },
   {
    "id": "34dd3609305c39ba1b3986da8a373552",
    "kind": "flight",
@@ -188,26 +208,6 @@
    "link": "https://www.aviasales.com/search/MEX1404SJO1?t=VB18077403001807839000001645NLUMTYSJO_7057569d23fd72e03a7546ef02c7b383_12250&search_date=01012027&expected_price_uuid=01a2d336-baa2-8040-ac02-d706eeada601&static_fare_key=TY%7CP0%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=hHBMJWj7BwH0qCFBmI97fw&expected_price_source=share&expected_price_currency=mxn&expected_price=2927",
    "title": "Flight deals from Mexico City to San Jose",
    "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-san-jose-20270414-7057569d/"
-  },
-  {
-   "id": "fda46ed88e60f2024d92da0c29af760d",
-   "kind": "flight",
-   "origin": "MEX",
-   "origin_name": "Ciudad de México",
-   "destination": "SCL",
-   "destination_name": "Santiago de Chile",
-   "airline": "LA",
-   "airline_title": "LATAM Airlines Group",
-   "logo": "https://pics.avs.io/600/150/LA.png",
-   "logo_tipo": "",
-   "price": 6994.0,
-   "currency": "MXN",
-   "departure_at": "2027-01-01T19:50:00-06:00",
-   "return_at": "",
-   "duration": 480,
-   "link": "https://www.aviasales.com/search/MEX0101SCL1?t=LA17988330001798872600000480MEXSCL_fda46ed88e60f2024d92da0c29af760d_29271&search_date=01012027&expected_price_uuid=01a2d2b6-4fe7-8031-6858-3f43bfc1582d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MPTiukYGoZsb4_7ImTqvqw&expected_price_source=share&expected_price_currency=mxn&expected_price=6994",
-   "title": "Flight deals from Mexico City to Santiago",
-   "micro": "/oferta/vuelos/vuelo-ciudad-de-mexico-santiago-de-chile-20270101-fda46ed8/"
   },
   {
    "id": "8b75cb9fec8714bce4b25ce92b02d919",
